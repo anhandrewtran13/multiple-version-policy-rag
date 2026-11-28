@@ -266,7 +266,8 @@ class Retriever:
         if not chunks:
             if is_change_question(question):
                 raise RagError(
-                    "No change notes are indexed. Run: document-rag diff"
+                    "No change notes are indexed. Ask about an open chain in the "
+                    "Change Tracker, or run: document-rag diff"
                 )
             if file_ids:
                 raise RagError("No indexed text matches the selected files.")

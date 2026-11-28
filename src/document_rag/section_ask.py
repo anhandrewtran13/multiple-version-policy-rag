@@ -21,6 +21,8 @@ _TITLE_STOP = frozenset(
     }
 )
 NUMBER = re.compile(r"\b(?:BHIN[-\s]+)?(\d{2}-\d{3})\b", re.I)
+# A tracker document id is one folder name under site/data, nothing else.
+DOCUMENT_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
 
 def load_library(data_dir):
@@ -31,15 +33,35 @@ def load_library(data_dir):
     return [item for item in payload.get("documents") or [] if item.get("id")]
 
 
+def document_folder(data_dir, document_id):
+    """The document's own folder under data_dir, or None when the id is not a plain name.
+
+    Guards the tracker corpus. ``data_dir / document_id`` would otherwise read a
+    history.json anywhere on the host, since an id like ``../../..`` climbs out
+    and an absolute id replaces data_dir outright.
+    """
+    if not DOCUMENT_ID.match(document_id or ""):
+        return None
+    root = Path(data_dir).resolve()
+    folder = (root / document_id).resolve()
+    return folder if folder.parent == root else None
+
+
 def _history(data_dir, document_id):
-    path = Path(data_dir) / document_id / "history.json"
+    folder = document_folder(data_dir, document_id)
+    if folder is None:
+        return None
+    path = folder / "history.json"
     if not path.is_file():
         return None
     return json.loads(path.read_text())
 
 
 def _judgments(data_dir, document_id):
-    path = Path(data_dir) / document_id / "judgments.json"
+    folder = document_folder(data_dir, document_id)
+    if folder is None:
+        return {}
+    path = folder / "judgments.json"
     if not path.is_file():
         return {}
     payload = json.loads(path.read_text())
@@ -241,6 +263,8 @@ def ask_document(data_dir, models, question, document_id=None, cache_dir=None):
     if not question:
         raise RagError("Enter a question.")
     data_dir = Path(data_dir)
+    if document_id and document_folder(data_dir, document_id) is None:
+        raise RagError("Unknown document id.")
     documents = load_library(data_dir)
     if document_id:
         documents = [item for item in documents if item["id"] == document_id] or [{"id": document_id}]

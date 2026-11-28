@@ -18,8 +18,8 @@ from document_rag.config import CHAT_MODEL, HF_CHAT_MODEL, RagError, configured_
 from document_rag.index import Index, resolve_files
 from document_rag.models import ApiModels
 from document_rag.retrieve import Retriever
-from document_rag.section_ask import ask_document, load_library
-from document_rag.versions import scope_for_question
+from document_rag.section_ask import ask_document, document_folder, load_library
+from document_rag.versions import is_change_question, scope_for_question
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_INDEX = ROOT / "index"
@@ -78,12 +78,27 @@ def _chat_models(provider: ProviderName | None, model: str | None) -> ApiModels:
 def _tracker_available(site_data: Path, document_id: str | None) -> bool:
     if not document_id:
         return bool(load_library(site_data))
-    return (site_data / document_id / "history.json").is_file()
+    folder = document_folder(site_data, document_id)
+    return folder is not None and (folder / "history.json").is_file()
 
 
 def resolve_corpus(
-    corpus: CorpusName, document_id: str | None, site_data: Path
+    corpus: CorpusName,
+    document_id: str | None,
+    site_data: Path,
+    *,
+    question: str = "",
 ) -> CorpusName:
+    """The corpus to search, honoring the request except where it cannot answer.
+
+    A change question ("what changed between ...") is answered from the tracker's
+    section history. The Chroma index carries change notes only where
+    ``document-rag diff`` indexed them, which does not apply to BHIN notices, so
+    asking the index for one used to fail outright. The reply states the corpus
+    actually used.
+    """
+    if is_change_question(question) and _tracker_available(site_data, document_id):
+        return "tracker"
     if corpus in {"tracker", "index"}:
         return corpus
     if _tracker_available(site_data, document_id):
@@ -281,7 +296,9 @@ def create_app() -> FastAPI:
         """
         started = time.perf_counter()
         site_data = Path(request.app.state.site_data)
-        corpus = resolve_corpus(body.corpus, body.document_id, site_data)
+        corpus = resolve_corpus(
+            body.corpus, body.document_id, site_data, question=body.question
+        )
         models = _chat_models(body.provider, body.model)
         try:
             if corpus == "tracker":

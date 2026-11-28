@@ -16,7 +16,7 @@ The Change Tracker lists **every primary BHIN PDF** under `data/bhin/`: multi-ed
 
 **Change Tracker.** `site/index.html` loads extracted chain text from `site/data/bhin-*/` and marks additions, deletions, and edits between two notices. Search the header picker to open a chain.
 
-**Ask.** Default corpus is **All indexed PDFs (BHIN)** (Chroma under `index/`). Switch to **Open chain** to search only the tracker sections for the family on screen.
+**Ask.** Default corpus is **All indexed PDFs (BHIN)** (Chroma under `index/`). Switch to **Open chain** to search only the tracker sections for the family on screen. Questions about what changed are answered from the open chain's sections whichever corpus is selected, because the PDF index holds no change notes; the reply names the corpus it used.
 
 **Command line.** `document-rag` ingests PDFs, searches, asks with citations, and can summarize a file.
 

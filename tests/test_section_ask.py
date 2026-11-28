@@ -1,10 +1,18 @@
 """Ask over tracker sections, including manuals that store no page numbers."""
 
 import json
+
+import pytest
 from pathlib import Path
 
 from document_rag.config import RagError
-from document_rag.section_ask import _blend, comparison_href, passages_for
+from document_rag.section_ask import (
+    _blend,
+    ask_document,
+    comparison_href,
+    document_folder,
+    passages_for,
+)
 
 
 def test_manual_sections_without_pages_still_search(tmp_path):
@@ -72,3 +80,32 @@ def test_live_histories_can_be_searched():
         found = passages_for(data, document["id"], "What changed in the current version?")
         assert found, document["id"]
         assert all("page" in item for item in found)
+
+
+def test_document_id_cannot_escape_the_data_directory(tmp_path):
+    """A tracker id names one folder under site/data, never a path."""
+    data = tmp_path / "data"
+    (data / "bhin-26-004").mkdir(parents=True)
+    outside = tmp_path / "outside"
+    outside.mkdir()
+    (outside / "history.json").write_text(
+        json.dumps(
+            {
+                "versions": ["X-1"],
+                "texts": ["# Body\n\nSecret text that is not tracker data."],
+                "sections": [
+                    {"chapter": "notice", "label": "body", "title": "Body",
+                     "texts": [0], "pages": [1]}
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    assert document_folder(data, "bhin-26-004") == (data / "bhin-26-004").resolve()
+    for escape in ["..", "../outside", str(outside), "../../etc", "a/b", "", None]:
+        assert document_folder(data, escape) is None, escape
+        assert passages_for(data, escape, "What does this require?") == []
+
+    with pytest.raises(RagError):
+        ask_document(data, None, "What does this require?", document_id=str(outside))

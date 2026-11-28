@@ -268,3 +268,47 @@ def test_resolve_corpus_auto():
     site = Path("/tmp/does-not-exist-site-data")
     assert api.resolve_corpus("index", "bhin-26-023", site) == "index"
     assert api.resolve_corpus("tracker", None, site) == "tracker"
+
+
+def test_change_questions_use_the_tracker_even_when_the_index_is_asked(tmp_path):
+    """The index holds change notes only after document-rag diff, which BHINs never run."""
+    site_data = tmp_path / "data"
+    (site_data / "bhin-26-023").mkdir(parents=True)
+    (site_data / "bhin-26-023" / "history.json").write_text("{}", encoding="utf-8")
+
+    assert (
+        api.resolve_corpus(
+            "index", "bhin-26-023", site_data,
+            question="What changed between BHIN 26-015 and BHIN 26-023?",
+        )
+        == "tracker"
+    )
+    # A content question still goes where it was asked.
+    assert (
+        api.resolve_corpus(
+            "index", "bhin-26-023", site_data, question="What is the fee?"
+        )
+        == "index"
+    )
+    # With no tracker data there is nowhere else to send it.
+    assert (
+        api.resolve_corpus(
+            "index", "bhin-26-023", tmp_path / "empty", question="What changed?"
+        )
+        == "index"
+    )
+
+
+def test_api_ask_rejects_a_document_id_outside_site_data(client):
+    test_client, _ = client
+    for escape in ["/etc", "../../../../etc", "../bhin-26-023"]:
+        response = test_client.post(
+            "/api/ask",
+            json={
+                "question": "What does this require?",
+                "document_id": escape,
+                "corpus": "tracker",
+            },
+        )
+        assert response.status_code == 400, escape
+        assert "document id" in response.json()["error"].casefold()

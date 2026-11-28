@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.bhin-tracker</string>
+
+  <!-- uv resolves the project's own virtualenv; .env is read relative to
+       WorkingDirectory, so the API key never appears in this file. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>__UV__</string>
+    <string>run</string>
+    <string>document-rag-site</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__PROJECT_DIR__</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <!-- Stays on localhost: Cloudflare Tunnel connects locally, so binding
+         0.0.0.0 would only expose the app on the LAN, outside Access. -->
+    <key>HOST</key>
+    <string>127.0.0.1</string>
+    <key>PORT</key>
+    <string>8765</string>
+  </dict>
+
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>__PROJECT_DIR__/deploy/logs/tracker.log</string>
+  <key>StandardErrorPath</key>
+  <string>__PROJECT_DIR__/deploy/logs/tracker.log</string>
+</dict>
+</plist>

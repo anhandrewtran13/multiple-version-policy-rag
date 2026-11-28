@@ -21,3 +21,6 @@ data/bhin/download.log
 
 # Quality-pass and probe output
 eval/results/
+
+# Launch agent logs
+deploy/logs/

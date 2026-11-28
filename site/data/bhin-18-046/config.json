@@ -13,9 +13,9 @@
   "docTitle": "BHIN-18-046: Rescinds MHSUDS IN 17-035. American Society of Addiction Medicine (ASAM…",
   "topic": "Rescinds MHSUDS IN 17-035. American Society of Addiction Medicine (ASAM…",
   "issued": "Issued",
-  "chainLabel": "Notice",
+  "chainLabel": "Incomplete supersession chain",
   "fileStem": "bhin-18-046",
-  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. DHCS lists this notice as superseding BHIN-17-035, whose PDF is not in data/bhin, so only this edition is shown.",
   "judgedLabel": "none yet",
   "defaultPair": [
     "BHIN-18-046",
@@ -23,5 +23,8 @@
   ],
   "quick": [],
   "front": [],
-  "status": "current"
+  "status": "current",
+  "supersedesUnavailable": [
+    "BHIN-17-035"
+  ]
 }

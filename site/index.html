@@ -964,7 +964,7 @@ function summaryHTML() {
       <div class="eyebrow"><span>${vName(TO)} &middot; ${CFG.issued} ${vDate(TO)}${TO === cur ? ' &middot; current' : ` &middot; superseded by ${vName(TO + 1)}`}</span><a href="${esc(srcLink(TO))}" target="_blank" rel="noopener">${srcName}&#8599;</a></div>
       <h1>${esc(subject)}</h1>
       <div class="counts">${REVIEWED ? `<b>${subs.length}</b> substantive changes &middot; <b>${minors.length}</b> minor edits` : `<b>${subs.length}</b> changed sections`}</div>
-      <div class="chain" style="margin-top:6px">${esc(CFG.chainLabel)}: ${(CFG.before ? [esc(CFG.before.bhin)] : []).concat(V.map((v, vi) => vi === FROM || vi === TO ? `<b>${esc(vNum(vi))}</b>` : esc(vNum(vi)))).join(' → ')}</div>
+      <div class="chain" style="margin-top:6px">${esc(CFG.chainLabel)}: ${(CFG.before ? [esc(CFG.before.bhin)] : []).concat(V.map((v, vi) => vi === FROM || vi === TO ? `<b>${esc(vNum(vi))}</b>` : esc(vNum(vi)))).join(' → ')}${(CFG.supersedesUnavailable || []).length ? ` (${esc(CFG.supersedesUnavailable.join(', '))} not on file)` : ''}</div>
       <h2 class="sumh">${REVIEWED ? 'Summary of key changes <span class="ai">Example AI summary &middot; needs review</span>' : `Changed sections <span class="ai">Not reviewed for substance &middot; reviewed: ${esc(CFG.judgedLabel)}</span>`}</h2>
       <ul class="chg">${shown.map(item).join('')}</ul>
       ${subs.length > 3 ? `<button class="more" id="more">${st.showAll ? 'Show fewer' : `Show all ${subs.length} ${REVIEWED ? 'substantive changes' : 'changed sections'}`}</button>` : ''}

@@ -13,9 +13,9 @@
   "docTitle": "BHIN-20-022: Supersedes MHSUDS IN 18-049 . Delegation of Mental Health Program Appro…",
   "topic": "Supersedes MHSUDS IN 18-049 . Delegation of Mental Health Program Appro…",
   "issued": "Issued",
-  "chainLabel": "Notice",
+  "chainLabel": "Incomplete supersession chain",
   "fileStem": "bhin-20-022",
-  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. DHCS lists this notice as superseding BHIN-18-049, whose PDF is not in data/bhin, so only this edition is shown.",
   "judgedLabel": "none yet",
   "defaultPair": [
     "BHIN-20-022",
@@ -23,5 +23,8 @@
   ],
   "quick": [],
   "front": [],
-  "status": "current"
+  "status": "current",
+  "supersedesUnavailable": [
+    "BHIN-18-049"
+  ]
 }

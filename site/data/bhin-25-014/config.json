@@ -13,9 +13,9 @@
   "docTitle": "BHIN-25-014: Supersedes MHSUDS 18-010E . Mental Health Plan and Drug Medi-Cal Organi…",
   "topic": "Supersedes MHSUDS 18-010E . Mental Health Plan and Drug Medi-Cal Organi…",
   "issued": "Issued",
-  "chainLabel": "Notice",
+  "chainLabel": "Incomplete supersession chain",
   "fileStem": "bhin-25-014",
-  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. DHCS lists this notice as superseding BHIN-18-010E, whose PDF is not in data/bhin, so only this edition is shown.",
   "judgedLabel": "none yet",
   "defaultPair": [
     "BHIN-25-014",
@@ -23,5 +23,8 @@
   ],
   "quick": [],
   "front": [],
-  "status": "current"
+  "status": "current",
+  "supersedesUnavailable": [
+    "BHIN-18-010E"
+  ]
 }

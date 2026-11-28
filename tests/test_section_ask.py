@@ -74,7 +74,7 @@ def test_title_match_outranks_a_longer_unrelated_section(tmp_path):
 def test_live_histories_can_be_searched():
     data = Path("site/data")
     if not (data / "library.json").is_file():
-        return
+        pytest.skip("no built tracker data in site/data")
     library = json.loads((data / "library.json").read_text())
     for document in library["documents"]:
         found = passages_for(data, document["id"], "What changed in the current version?")

@@ -281,8 +281,19 @@ def build_config(family: dict, version_payloads: list[dict]) -> dict:
         "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / "
         "POLICY headings."
     )
+    # A single notice means one of two different things, and the tracker used
+    # to show them identically: DHCS lists no predecessor, or it lists one
+    # whose PDF is not on disk. Say which, so an incomplete chain does not
+    # read as a notice that stands alone.
+    missing = [catalog_version(nid) for nid in family.get("missing_predecessors") or []]
     if len(versions) >= 2:
         source_note += " Pairings follow DHCS supersession chains."
+    elif missing:
+        source_note += (
+            " DHCS lists this notice as superseding "
+            + ", ".join(missing)
+            + ", whose PDF is not in data/bhin, so only this edition is shown."
+        )
     else:
         source_note += " Single-notice edition (no supersession pair on file)."
     return {
@@ -296,7 +307,13 @@ def build_config(family: dict, version_payloads: list[dict]) -> dict:
         "docTitle": f"{current}: {subject}" if subject else current,
         "topic": subject or current,
         "issued": "Issued",
-        "chainLabel": "Supersession chain" if len(versions) >= 2 else "Notice",
+        "chainLabel": (
+            "Supersession chain"
+            if len(versions) >= 2
+            else "Incomplete supersession chain"
+            if missing
+            else "Notice"
+        ),
         "fileStem": f"bhin-{family['current'].lower()}",
         "sourceNote": source_note,
         "judgedLabel": "none yet",
@@ -304,6 +321,7 @@ def build_config(family: dict, version_payloads: list[dict]) -> dict:
         "quick": quick,
         "front": [],
         "status": status,
+        "supersedesUnavailable": missing,
     }
 
 
@@ -382,6 +400,7 @@ def main(argv: list[str] | None = None) -> int:
 
     library = []
     skipped = []
+    incomplete_chains: dict[str, list[str]] = {}
     written_ids: set[str] = set()
 
     for family in families:
@@ -406,6 +425,9 @@ def main(argv: list[str] | None = None) -> int:
                     "found": len(version_payloads),
                 }
             )
+            # The notice is still written below as a single edition; remember
+            # what its chain was missing so the page can say so.
+            incomplete_chains[family["current"]] = missing
             continue
         meta = catalog_meta.get(family["current"]) or {}
         if not family.get("subject"):
@@ -440,6 +462,7 @@ def main(argv: list[str] | None = None) -> int:
                 "date": meta.get("date") or payload.get("date") or "",
                 "url": meta.get("url") or "",
                 "status": meta.get("status") or "",
+                "missing_predecessors": incomplete_chains.get(nid) or [],
             }
             entry = write_family(args.out_dir, family, [payload])
             library.append(entry)

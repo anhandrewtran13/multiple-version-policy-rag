@@ -13,9 +13,9 @@
   "docTitle": "BHIN-21-034: Supersedes MHSUDS IN 15-015 . Dispute Resolution Process Between Mental…",
   "topic": "Supersedes MHSUDS IN 15-015 . Dispute Resolution Process Between Mental…",
   "issued": "Issued",
-  "chainLabel": "Notice",
+  "chainLabel": "Incomplete supersession chain",
   "fileStem": "bhin-21-034",
-  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. DHCS lists this notice as superseding BHIN-15-015, whose PDF is not in data/bhin, so only this edition is shown.",
   "judgedLabel": "none yet",
   "defaultPair": [
     "BHIN-21-034",
@@ -23,5 +23,8 @@
   ],
   "quick": [],
   "front": [],
-  "status": "current"
+  "status": "current",
+  "supersedesUnavailable": [
+    "BHIN-15-015"
+  ]
 }

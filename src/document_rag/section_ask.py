@@ -253,7 +253,11 @@ def _embed_shortlist(question, passages, models, cache_path):
     stored.update({key: cache[key] for key in keys})
     stored[query_key] = cache[query_key]
     cache_path.parent.mkdir(parents=True, exist_ok=True)
-    cache_path.write_text(json.dumps(stored))
+    # Replace, never truncate in place: a crash or a second request midway
+    # through the write would otherwise leave an unreadable cache behind.
+    tmp = cache_path.with_suffix(cache_path.suffix + ".tmp")
+    tmp.write_text(json.dumps(stored))
+    tmp.replace(cache_path)
     return cache[query_key], [cache[key] for key in keys]
 
 

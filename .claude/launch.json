@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tracker",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "document-rag-site"],
+      "port": 8765
+    }
+  ]
+}

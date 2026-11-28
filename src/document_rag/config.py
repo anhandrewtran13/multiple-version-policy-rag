@@ -15,6 +15,10 @@ OLLAMA_HOST = "http://localhost:11434"
 EMBED_INPUT_BYTES = 1900
 CHUNK_BYTES = 1400
 OVERLAP_BYTES = 250
+# Thinking tokens count against max_tokens, so a reply budget tuned for a
+# model that did not think now has to cover reasoning as well. Callers keep
+# setting the length they want; this is the floor the API request gets.
+ANTHROPIC_MAX_TOKENS_FLOOR = 8192
 EVIDENCE_CHAR_BUDGET = 80_000
 SUMMARY_CHAR_BUDGET = 80_000
 

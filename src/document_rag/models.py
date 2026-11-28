@@ -11,6 +11,7 @@ from langsmith import tracing_context
 from ollama import Client
 
 from document_rag.config import (
+    ANTHROPIC_MAX_TOKENS_FLOOR,
     CHAT_MODEL,
     EMBED_INPUT_BYTES,
     EMBED_MODEL,
@@ -140,7 +141,7 @@ class ApiModels:
         # ("`temperature` is deprecated for this model", HTTP 400).
         llm = ChatAnthropic(
             model=self.chat_model,
-            max_tokens=max_tokens,
+            max_tokens=max(max_tokens, ANTHROPIC_MAX_TOKENS_FLOOR),
         )
         # json_schema uses the API's structured outputs. The default method
         # coerces a forced tool call, which these models refuse outright

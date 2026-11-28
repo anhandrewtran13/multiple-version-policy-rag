@@ -53,6 +53,21 @@ hostname under it. A quick tunnel (`cloudflared tunnel --url`) gives a
 random `trycloudflare.com` address that Access cannot protect, so it is
 not a substitute here.
 
+### If you have no domain yet
+
+Register one in the Cloudflare dashboard under Domain Registration.
+Cloudflare Registrar sells at cost and a domain bought there is already
+in the account with its nameservers set, which skips the delegation
+step. A domain registered elsewhere works too: add it as a site in
+Cloudflare and point its nameservers at the ones Cloudflare gives you.
+
+A domain is only worth it if the app has to be reachable from anywhere.
+If every user is on the same network or already on a VPN, skip this
+section: leave the app on `127.0.0.1` and reach it over the network you
+already have. A device-based mesh VPN such as Tailscale also covers
+this without a domain, at the cost of asking each user to install a
+client.
+
     brew install cloudflared
     cloudflared tunnel login
     cloudflared tunnel create bhin-tracker

@@ -1,4 +1,4 @@
-# BHIN Change Tracker + Ask
+# Multiple-version Policy RAG (DHCS BHIN Example)
 
 A local reader for California DHCS **Behavioral Health Information Notices (BHINs)**. The Change Tracker compares notices along supersession chains. Ask answers from the indexed BHIN PDFs (and optionally from the open chain’s sections).
 

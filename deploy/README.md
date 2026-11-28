@@ -48,13 +48,30 @@ Check it:
 
 ## 4. Publish it with Cloudflare
 
-    brew install cloudflared
+This needs a domain already on Cloudflare; the tunnel publishes a
+hostname under it. A quick tunnel (`cloudflared tunnel --url`) gives a
+random `trycloudflare.com` address that Access cannot protect, so it is
+not a substitute here.
 
-Then, in the Cloudflare Zero Trust dashboard, create a tunnel, run the
-`cloudflared service install <token>` command it gives you, and point a
-public hostname at `http://127.0.0.1:8765`. Add an Access application for
-that hostname restricted to your team's email domain. Follow Cloudflare's
-current documentation for the exact dashboard steps.
+    brew install cloudflared
+    cloudflared tunnel login
+    cloudflared tunnel create bhin-tracker
+    cloudflared tunnel route dns bhin-tracker bhin.your-domain.com
+
+`create` prints a tunnel UUID and writes its credentials to
+`~/.cloudflared/<uuid>.json`. Render `cloudflared-config.yml.template`
+into `~/.cloudflared/config.yml` with that UUID and your hostname, then:
+
+    cloudflared tunnel run bhin-tracker
+
+Once that works, install it as a service so it starts on its own:
+
+    sudo cloudflared service install
+
+Last, in the Zero Trust dashboard, add an Access application for the
+hostname and a policy allowing your team's email domain. Until that
+policy exists the hostname is public, so add it before sharing the link.
+Follow Cloudflare's current documentation for the dashboard steps.
 
 Leave `HOST` at `127.0.0.1`. The tunnel connects to the app locally, so
 binding `0.0.0.0` would expose it on the LAN outside of Access without

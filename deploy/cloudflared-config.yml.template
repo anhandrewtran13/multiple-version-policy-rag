@@ -1,0 +1,17 @@
+# Cloudflare Tunnel config for the BHIN tracker.
+#
+# Copy to ~/.cloudflared/config.yml and fill in the two placeholders that
+# `cloudflared tunnel create` prints. Keep the credentials file where it
+# is written; it is a secret and does not belong in this repository.
+
+tunnel: __TUNNEL_UUID__
+credentials-file: __HOME__/.cloudflared/__TUNNEL_UUID__.json
+
+ingress:
+  # The app listens on localhost only. cloudflared reaches it from this
+  # same machine, so nothing needs to bind to the network.
+  - hostname: __HOSTNAME__
+    service: http://127.0.0.1:8765
+
+  # Anything else addressed to this tunnel is refused rather than routed.
+  - service: http_status:404

@@ -58,6 +58,28 @@ def parse_generated_json(text):
     return value
 
 
+def _response_text(result):
+    """The plain text of a reply, whether content is a string or content blocks.
+
+    Models that think return a list of blocks (a thinking block, then the text);
+    older ones returned the string directly. Keep only the text blocks, so a
+    summary never carries thinking signatures.
+    """
+    content = getattr(result, "content", result)
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        parts = []
+        for block in content:
+            if isinstance(block, dict):
+                if block.get("type") == "text":
+                    parts.append(block.get("text") or "")
+            elif getattr(block, "type", None) == "text":
+                parts.append(getattr(block, "text", "") or "")
+        return "".join(parts).strip()
+    return str(content)
+
+
 class ApiModels:
     """Chat through Anthropic or a local Hugging Face model. Embeddings stay on Ollama."""
 
@@ -114,12 +136,20 @@ class ApiModels:
         prompt = ChatPromptTemplate.from_messages(
             [("system", "{system}"), ("human", "{question}")]
         )
+        # No temperature: current models reject any non-default sampling value
+        # ("`temperature` is deprecated for this model", HTTP 400).
         llm = ChatAnthropic(
             model=self.chat_model,
-            temperature=0,
             max_tokens=max_tokens,
         )
-        runnable = llm.with_structured_output(schema) if schema else llm
+        # json_schema uses the API's structured outputs. The default method
+        # coerces a forced tool call, which these models refuse outright
+        # ('tool_choice: type "tool" and "any" are not supported').
+        runnable = (
+            llm.with_structured_output(schema, method="json_schema")
+            if schema
+            else llm
+        )
         try:
             with tracing_context(enabled=False):
                 result = (prompt | runnable).invoke(
@@ -140,7 +170,7 @@ class ApiModels:
                     "The model stopped before finishing its answer. Try the question again."
                 )
             return result
-        return result.content
+        return _response_text(result)
     def _chat_local(self, system, question, schema, max_tokens):
         if schema is not None:
             system = (

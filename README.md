@@ -27,7 +27,7 @@ The Change Tracker lists **every primary BHIN PDF** under `data/bhin/`: multi-ed
 - [Ollama](https://ollama.com/), for the local embedding model
 - An Anthropic API key, unless you generate text with a local Hugging Face model
 
-Embeddings always run locally (`embeddinggemma:300m` through Ollama). Answers use Claude Sonnet 4.5 by default.
+Embeddings always run locally (`embeddinggemma:300m` through Ollama). Answers use Claude Opus 5.5 by default (`CHAT_MODEL` in `src/document_rag/config.py`).
 
 ## Setup
 

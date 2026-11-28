@@ -124,7 +124,7 @@ def test_ask_returns_answer(client, monkeypatch):
         return {
             "answer": "Fees increase 15%. [S1]",
             "supported": True,
-            "chat_model": "claude-sonnet-4-5",
+            "chat_model": "claude-opus-5-5",
             "chat_provider": "anthropic",
             "embedding_model": "embeddinggemma:300m",
             "sources": [
@@ -187,7 +187,7 @@ def test_api_ask_routes_to_index(client, monkeypatch):
         return {
             "answer": "Service Function 01. [S1]",
             "supported": True,
-            "chat_model": "claude-sonnet-4-5",
+            "chat_model": "claude-opus-5-5",
             "chat_provider": "anthropic",
             "embedding_model": "embeddinggemma:300m",
             "sources": [
@@ -228,7 +228,7 @@ def test_api_ask_routes_to_tracker(client, monkeypatch):
         return {
             "answer": "From the chain. [S1]",
             "supported": True,
-            "chat_model": "claude-sonnet-4-5",
+            "chat_model": "claude-opus-5-5",
             "chat_provider": "anthropic",
             "embedding_model": "embeddinggemma:300m",
             "sources": [

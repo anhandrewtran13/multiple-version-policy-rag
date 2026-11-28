@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
-CHAT_MODEL = "claude-sonnet-4-5"
+CHAT_MODEL = "claude-opus-5-5"
 HF_CHAT_MODEL = os.environ.get("HF_CHAT_MODEL", "Qwen/Qwen2.5-3B-Instruct").strip()
 EMBED_MODEL = "embeddinggemma:300m"
 OLLAMA_HOST = "http://localhost:11434"

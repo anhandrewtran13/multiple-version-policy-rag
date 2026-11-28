@@ -268,6 +268,24 @@ def test_generate_answer_cites_a_supported_claim():
     assert result["sources"][0]["source_id"] == "S1"
 
 
+def test_response_text_keeps_only_the_text_blocks():
+    """A thinking model replies with content blocks, not a bare string."""
+    from types import SimpleNamespace
+
+    from document_rag.models import _response_text
+
+    assert _response_text(SimpleNamespace(content="plain reply")) == "plain reply"
+    blocks = SimpleNamespace(
+        content=[
+            {"type": "thinking", "thinking": "", "signature": "CAQS0gQKEAgUGAI4AU"},
+            {"type": "text", "text": "The fee rises fifteen percent."},
+        ]
+    )
+    assert _response_text(blocks) == "The fee rises fifteen percent."
+    assert "signature" not in _response_text(blocks)
+    assert _response_text(SimpleNamespace(content=[])) == ""
+
+
 def test_parse_generated_json_reads_fenced_objects():
     assert parse_generated_json('```json\n{"supported": false}\n```') == {
         "supported": False

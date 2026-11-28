@@ -32,10 +32,13 @@ def document_text(pages):
     return "\n\n".join(parts)
 
 
+def clean_body(text):
+    """Section text with page marks and DocuSign stamps removed."""
+    return re.sub(r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", text))).strip()
+
+
 def normalize_section(text):
-    cleaned = DOCUSIGN.sub("", text)
-    cleaned = PAGE_MARK.sub("", cleaned)
-    return re.sub(r"\s+", " ", cleaned).strip().casefold()
+    return clean_body(text).casefold()
 
 
 def split_sections(pages):
@@ -68,18 +71,25 @@ def split_sections(pages):
                 "section_id": section_id,
                 "title": re.sub(r"\s+", " ", match.group("title")).strip(),
                 "page": page,
-                "text": re.sub(r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", body))).strip(),
+                "text": clean_body(body),
             }
         )
     return sections
 
 
 def split_bhin_sections(pages):
-    """Split a BHIN notice on PURPOSE/BACKGROUND/POLICY (and similar) headings."""
+    """Split a BHIN notice on PURPOSE/BACKGROUND/POLICY (and similar) headings.
+
+    Text before the first heading is normally the agency letterhead, and is
+    dropped. When the headings capture no more text than that preamble they are
+    not the notice's structure — a lone trailing ATTACHMENT or REFERENCES line
+    leaves the whole notice ahead of it — so the preamble is kept as a leading
+    Body section instead of being lost.
+    """
     text = document_text(pages)
     matches = list(BHIN_HEADING.finditer(text))
     if not matches:
-        body = re.sub(r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", text))).strip()
+        body = clean_body(text)
         return (
             [
                 {
@@ -115,10 +125,20 @@ def split_bhin_sections(pages):
                 "section_id": section_id,
                 "title": title[:160],
                 "page": page,
-                "text": re.sub(
-                    r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", body))
-                ).strip(),
+                "text": clean_body(body),
             }
+        )
+
+    preamble = clean_body(text[: matches[0].start()])
+    if preamble and len(preamble) >= sum(len(item["text"]) for item in sections):
+        section_id = "body"
+        n = 2
+        while section_id in seen:
+            section_id = f"body-{n}"
+            n += 1
+        sections.insert(
+            0,
+            {"section_id": section_id, "title": "Body", "page": 1, "text": preamble},
         )
     return sections
 

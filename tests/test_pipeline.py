@@ -154,6 +154,34 @@ def test_bhin_sections_split_on_purpose_background_policy():
     assert changes == {"POLICY": "modified"}
 
 
+def test_bhin_notice_body_survives_a_lone_trailing_heading():
+    """A heading late in the notice must not discard everything ahead of it."""
+    notice = (
+        "December 13, 2019 BEHAVIORAL HEALTH INFORMATION NOTICE NO.: 19-053\n"
+        "The MOU should represent the aligned roles of local agencies serving\n"
+        "children and youth in foster care, and counties must execute one.\n"
+        "ATTACHMENT\n"
+    )
+    sections = split_bhin_sections([{"page": 1, "text": notice}])
+    assert [section["section_id"] for section in sections] == ["body", "ATTACHMENT"]
+    assert "children and youth in foster care" in sections[0]["text"]
+
+    # Letterhead ahead of real headings stays dropped: the headings hold the notice.
+    headed = split_bhin_sections(
+        [
+            {
+                "page": 1,
+                "text": (
+                    "State of California Department of Health Care Services\n"
+                    "PURPOSE:\nTell counties about the fee, which rises by fifteen\n"
+                    "percent for every residential and outpatient facility.\n"
+                ),
+            }
+        ]
+    )
+    assert [section["section_id"] for section in headed] == ["PURPOSE"]
+
+
 def test_chunks_stay_within_embedding_budget():
     doc = {"id": "notes", "title": "notes", "filename": "notes.pdf"}
     text = ("A method for retrieval. " * 400).strip()

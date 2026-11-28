@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-061": "/files/bhin/BHIN-22-061-V.22.61.0-20221216.pdf"
+  },
+  "dates": {
+    "BHIN-22-061": "2022-12-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-061: Medi-Cal Peer Support Specialist Areas of Specialization",
+  "topic": "Medi-Cal Peer Support Specialist Areas of Specialization",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-061",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-061",
+    "BHIN-22-061"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

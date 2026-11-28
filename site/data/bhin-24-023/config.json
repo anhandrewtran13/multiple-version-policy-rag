@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-24-023": "/files/bhin/BHIN-24-023-V.24.23.0-20240617.pdf"
+  },
+  "dates": {
+    "BHIN-24-023": "2024-06-17"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-023: Standards for Specific Behavioral Health Provider Types and Services; A…",
+  "topic": "Standards for Specific Behavioral Health Provider Types and Services; A…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-24-023",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-24-023",
+    "BHIN-24-023"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

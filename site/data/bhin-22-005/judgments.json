@@ -1,0 +1,27 @@
+{
+  "notice/PURPOSE|BHIN-20-056|BHIN-22-005": {
+    "level": "Substantive",
+    "why": "Changed from clarifying funding sources for peer support services to announcing that services by certified/registered AOD counselors and LPHAs are reimbursable effective January 1, 2022. This is a substantive change in who can provide reimbursable services and the effective date.",
+    "areas": []
+  },
+  "notice/REFERENCES|BHIN-20-056|BHIN-22-005": {
+    "level": "Minor",
+    "why": "Entire references section removed, including CMS State Medicaid Directors Letter #07-011, DHCS Information Notices 18-056 and 17-040, and all enclosures (1-5). This is a formatting/structural change removing cross-references without changing policy requirements.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-056|BHIN-22-005": {
+    "level": "Substantive",
+    "why": "Completely replaced content. Before: discussed peer support services, SB 803 implementation, and funding guidance. After: explains that DMC-ODS STCs expired December 31, 2021, replaced by CalAIM Section 1115, 1915(b) waiver, SPA 21-0058, and BHIN 21-075. Substance Abuse Assistance no longer billable as Recovery Services component effective January 1, 2022. Major policy change.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-056|BHIN-22-005": {
+    "level": "Minor",
+    "why": "Added reference citations: Medicaid State Plan (Supplement 3 to Attachment 3.1A, and Supplement 2 to Attachment 3.1-B); BHIN 21-075; BHIN 21-041. This is a cross-reference update with no policy change.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-056|BHIN-22-005": {
+    "level": "Substantive",
+    "why": "Effective January 1, 2022, peer-to-peer services are no longer covered/reimbursable as Recovery Services component per SPA 21-0058 and BHIN 21-075. Only AOD counselors certified/registered per CA Code of Regulations Title 9, Division 4, Chapter 8, or LPHAs can provide Recovery Services. New Peer Support Services benefit available as county option effective July 1, 2022 per SB 803, coinciding with state's Peer Specialist Certification Program. Counties must notify DHCS of implementation date and ",
+    "areas": []
+  }
+}

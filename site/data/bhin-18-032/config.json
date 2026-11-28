@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-032": "/files/bhin/BHIN-18-032-V.18.32.0-20180725.pdf"
+  },
+  "dates": {
+    "BHIN-18-032": "2018-07-25"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-032: Drug Medi-Cal Organized Delivery System (DMC-ODS) Treatment Perceptions…",
+  "topic": "Drug Medi-Cal Organized Delivery System (DMC-ODS) Treatment Perceptions…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-032",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-032",
+    "BHIN-18-032"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

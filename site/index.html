@@ -1,7 +1,7 @@
 <!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DHCS Change Tracker</title>
+<title>DHCS BHIN Change Tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -38,10 +38,18 @@ a { color: var(--accent); }
 .app { --tocw: 300px; display: grid; grid-template-columns: var(--tocw) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); height: 100%; }
 
 /* Top bar: which document */
-.docs { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--sunk); padding: 3px; gap: 3px; margin-left: auto; }
-.docs button { border: 0; background: none; border-radius: 7px; padding: 6px 14px; cursor: pointer; font-weight: 600; font-size: 14px; display: grid; text-align: left; line-height: 1.2; }
-.docs button small { font-weight: 400; font-size: 11.5px; color: var(--mute); }
-.docs button[aria-pressed="true"] { background: var(--panel); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.docs { margin-left: auto; position: relative; min-width: min(360px, 100%); max-width: 420px; }
+.docpick { display: grid; gap: 4px; }
+.docpick input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; font: inherit; background: var(--panel); color: var(--ink); }
+.docpick .cur { font-size: 12.5px; color: var(--mute); }
+.docpick .cur b { color: var(--ink); font-weight: 600; }
+.doclist { position: absolute; z-index: 20; right: 0; top: calc(100% + 4px); width: min(420px, 92vw); max-height: 320px; overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 32px rgba(0,0,0,.14); display: none; }
+.doclist.open { display: block; }
+.doclist button { display: grid; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); background: none; padding: 8px 12px; cursor: pointer; gap: 2px; }
+.doclist button:last-child { border-bottom: 0; }
+.doclist button:hover, .doclist button[aria-pressed="true"] { background: var(--accent-soft); }
+.doclist button b { font-size: 13.5px; }
+.doclist button small { font-size: 11.5px; color: var(--mute); font-weight: 400; }
 .loading { color: var(--mute); padding: 40px 0; }
 .top { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px 28px; flex-wrap: wrap; padding: 12px 24px; background: var(--panel); border-bottom: 1px solid var(--line); }
 .brand { font-weight: 700; font-size: 16px; letter-spacing: -.01em; }
@@ -303,7 +311,7 @@ a.url { font-family: var(--ui); font-size: 11.5px; text-decoration: none; border
 
 }
 @media (max-width: 820px) {
-  .docs small { display: none; } .docs button { padding: 6px 10px; } .docs { margin-left: 0; }
+  .docs { margin-left: 0; min-width: 0; width: 100%; max-width: none; }
   .app { grid-template-columns: minmax(0, 1fr); }
   .side { display: none; position: fixed; inset: 0 12% 0 0; z-index: 20; box-shadow: 0 0 40px rgba(0,0,0,.25); }
   .side.open { display: block; }
@@ -388,9 +396,16 @@ a.url { font-family: var(--ui); font-size: 11.5px; text-decoration: none; border
   </main>
 </div>
 <aside class="askpane" id="askpane" aria-label="Ask the documents">
-  <div class="askhead"><b>Ask</b><span>Answers come from the open document.</span><button type="button" class="ib" id="askclose" aria-label="Close" style="margin-left:auto">&#10005;</button></div>
+  <div class="askhead"><b>Ask</b><span id="askhint">Tracker sections or the full PDF index.</span><button type="button" class="ib" id="askclose" aria-label="Close" style="margin-left:auto">&#10005;</button></div>
   <form class="askform" id="askform">
     <textarea id="askq" placeholder="Ask about this notice or manual" aria-label="Question"></textarea>
+    <div class="row">
+      <select id="askcorpus" aria-label="Corpus">
+        <option value="index" selected>All indexed PDFs (BHIN)</option>
+        <option value="tracker">Open chain (Change Tracker)</option>
+        <option value="auto">Auto (open chain, else index)</option>
+      </select>
+    </div>
     <div class="row">
       <select id="askprovider" aria-label="Generation">
         <option value="anthropic">Anthropic API</option>
@@ -399,7 +414,7 @@ a.url { font-family: var(--ui); font-size: 11.5px; text-decoration: none; border
       <button class="askgo" type="submit">Get answer</button>
     </div>
   </form>
-  <div class="askbody" id="askbody"><p class="ai">The same generator that answers questions about the PDFs. Citations open the section they came from.</p></div>
+  <div class="askbody" id="askbody"><p class="ai">Default Ask searches all indexed BHIN PDFs. Switch to Open chain to search only the supersession family on screen.</p></div>
 </aside>
 
 <script>
@@ -408,6 +423,9 @@ a.url { font-family: var(--ui); font-size: 11.5px; text-decoration: none; border
 function boot(D, SUB, CFG, DOCID, signal) {
 const on = (t, ev, fn, opt) => t.addEventListener(ev, fn, { ...(opt || {}), signal });
 const SUM = {};
+// judgments.json may be null until reviewed notes exist (README).
+SUB = (SUB && typeof SUB === 'object' && !Array.isArray(SUB)) ? SUB : {};
+CFG = (CFG && typeof CFG === 'object') ? CFG : {};
 const V = D.versions, NV = V.length, TX = D.texts;
 const chapters = D.chapters;
 const chapIndex = Object.fromEntries(chapters.map((c, i) => [c.chapter, i]));
@@ -727,6 +745,7 @@ function changedSteps(s, a, b) {
 // The manual's judgments were written for one comparison only (CFG.judged).
 const judgedPair = (a, b) => !CFG.judged || (V[a] === CFG.judged.from && CFG.judged.to.includes(V[b]));
 function judgment(s, a, b) {
+  if (!SUB) return null;
   if (CFG.judged) return judgedPair(a, b) ? SUB[s.key] || null : null;
   const direct = SUB[`${s.key}|${V[a]}|${V[b]}`];
   if (direct) return direct;
@@ -739,8 +758,16 @@ let FROM, TO, DOC = [], TARGETS = [], ROUNDTRIP = [], REVIEWED = true;
 
 function setPair(a, b) {
   if (a > b) [a, b] = [b, a];
-  if (a === b) { if (b < V.length - 1) b++; else a--; }
-  FROM = a; TO = b; st.cur = -1; st.sbs.clear();
+  if (a === b) {
+    // Single-edition notices: show the one version (no pair to compare).
+    if (V.length >= 2) {
+      if (b < V.length - 1) b++;
+      else a--;
+    }
+  }
+  FROM = Math.max(0, a);
+  TO = Math.max(0, Math.min(b, V.length - 1));
+  st.cur = -1; st.sbs.clear();
   const ci = c => { const k = D.chapters.findIndex(x => x.chapter === c); return k < 0 ? 999 : k; };
   DOC = S.filter(s => (MANUAL || s.label !== '_chapter') && (s.texts[FROM] != null || s.texts[TO] != null))
     .sort((x, y) => ci(x.chapter) - ci(y.chapter) || (x.label === '_chapter' ? -1 : 0) - (y.label === '_chapter' ? -1 : 0) || (x.order ?? 999) - (y.order ?? 999));
@@ -1250,8 +1277,12 @@ function changePair(a, b) { setPair(a, b); SEARCH.cur = -1; render(); $('main').
   const h = decodeURIComponent(location.hash.slice(1)).replace(/^[^/]*\/?/, '').split('~');
   if (h.length > 3) h[2] = h.slice(2).join('~');
   const a = V.indexOf(h[0]), b = V.indexOf(h[1]);
-  const dflt = CFG.defaultPair ? [V.indexOf(CFG.defaultPair[0]), V.indexOf(CFG.defaultPair[1])] : [V.length - 2, V.length - 1];
-  if (a >= 0 && b > a) setPair(a, b); else setPair(dflt[0], dflt[1]);
+  const dflt = CFG.defaultPair
+    ? [V.indexOf(CFG.defaultPair[0]), V.indexOf(CFG.defaultPair[1])]
+    : (V.length >= 2 ? [V.length - 2, V.length - 1] : [0, 0]);
+  const d0 = dflt[0] >= 0 ? dflt[0] : 0;
+  const d1 = dflt[1] >= 0 ? dflt[1] : Math.max(0, V.length - 1);
+  if (a >= 0 && b > a) setPair(a, b); else setPair(d0, d1);
   render();
   const t = h[2] && DOC.find(s => s.key === h[2].replace(/!/g, '~'));
   if (t) setTimeout(() => goTo(t.i, 'auto', true), 0);
@@ -1322,28 +1353,88 @@ function calendar(root, data, signal) {
   // .js copy of each file instead, which browsers allow.
   const LOCAL = location.protocol === 'file:';
   window.__DATA = window.__DATA || {};
+  // Bust sticky browser caches after site/data rebuilds (BHIN vs old Disability Manual).
+  const DATA_REV = 'bhin-judgments-20261102';
+  const withRev = path => path + (path.includes('?') ? '&' : '?') + 'v=' + DATA_REV;
   const loadJSON = path => LOCAL
     ? new Promise((ok, bad) => {
         if (window.__DATA[path]) return ok(window.__DATA[path]);
-        const sc = document.createElement('script'); sc.src = path.replace(/\.json$/, '.js');
+        const sc = document.createElement('script'); sc.src = withRev(path.replace(/\.json$/, '.js'));
         sc.onload = () => window.__DATA[path] ? ok(window.__DATA[path]) : bad(new Error(path + ' is missing'));
         sc.onerror = () => bad(new Error(path + ' is missing'));
         document.head.appendChild(sc);
       })
-    : fetch(path).then(r => { if (!r.ok) throw new Error(path + ' (' + r.status + ')'); return r.json(); });
+    : fetch(withRev(path), { cache: 'no-store' }).then(r => {
+        if (!r.ok) throw new Error(path + ' (' + r.status + ')');
+        return r.json();
+      });
   let lib;
   try { lib = await loadJSON('data/library.json'); }
   catch (e) {
     document.getElementById('doc').innerHTML = `<p class="loading">Could not load the data files (${e.message}). Keep index.html and the data folder together in one folder.</p>`;
     return;
   }
+  // Drop bookmarks to the removed Disability Manual (or any unknown id).
+  if (!Array.isArray(lib.documents) || !lib.documents.length) {
+    document.getElementById('doc').innerHTML = '<p class="loading">No BHIN chains in site/data. Run: uv run python build_bhin_site_data.py</p>';
+    return;
+  }
+  {
+    const hashId = decodeURIComponent(location.hash.slice(1)).split('/')[0];
+    if (hashId && !lib.documents.some(d => d.id === hashId)) {
+      try { history.replaceState(null, '', '#' + lib.documents[0].id); } catch (e) {}
+    }
+  }
   let ctl = null;
+  let filter = '';
+  let pickerReady = false;
+  const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   const docOf = () => { const id = decodeURIComponent(location.hash.slice(1)).split('/')[0]; return lib.documents.find(d => d.id === id) || lib.documents[0]; };
+  const matches = (d, q) => {
+    if (!q) return true;
+    const hay = `${d.id} ${d.label || ''} ${d.sub || ''}`.toLowerCase();
+    return q.toLowerCase().split(/\s+/).filter(Boolean).every(tok => hay.includes(tok));
+  };
+  function renderDocList(cur) {
+    const list = document.getElementById('doclist');
+    if (!list) return;
+    const shown = lib.documents.filter(d => matches(d, filter));
+    list.innerHTML = shown.map(d =>
+      `<button type="button" data-doc="${esc(d.id)}" aria-pressed="${d.id === cur.id}"><b>${esc(d.label)}</b><small>${esc(d.sub || '')}</small></button>`
+    ).join('') || '<p class="loading" style="padding:12px">No matching chains.</p>';
+  }
   function tabs(cur) {
-    document.getElementById('docs').innerHTML = lib.documents.map(d =>
-      `<button data-doc="${d.id}" aria-pressed="${d.id === cur.id}">${d.label}<small>${d.sub}</small></button>`).join('');
+    const host = document.getElementById('docs');
+    if (!pickerReady) {
+      host.innerHTML = `
+        <div class="docpick">
+          <input id="docsearch" type="search" placeholder="Search BHIN chains (${lib.documents.length})" aria-label="Search BHIN supersession chains" autocomplete="off">
+          <div class="cur" id="doccur"></div>
+        </div>
+        <div class="doclist" id="doclist" role="listbox" aria-label="BHIN chains"></div>`;
+      const input = document.getElementById('docsearch');
+      const list = document.getElementById('doclist');
+      input.addEventListener('focus', () => list.classList.add('open'));
+      input.addEventListener('input', () => {
+        filter = input.value;
+        renderDocList(docOf() || cur);
+        list.classList.add('open');
+      });
+      input.addEventListener('keydown', e => { if (e.key === 'Escape') list.classList.remove('open'); });
+      document.addEventListener('click', e => {
+        if (!host.contains(e.target)) list.classList.remove('open');
+      });
+      pickerReady = true;
+    }
+    const curEl = document.getElementById('doccur');
+    if (curEl) curEl.innerHTML = `Open: <b>${esc(cur.label)}</b>${cur.sub ? ` · ${esc(cur.sub)}` : ''}`;
+    renderDocList(cur);
   }
   async function load(d, keepHash) {
+    if (!d) {
+      document.getElementById('doc').innerHTML = '<p class="loading">No BHIN supersession chains in site/data. Run: uv run python build_bhin_site_data.py</p>';
+      return;
+    }
     if (ctl) ctl.abort();
     ctl = new AbortController();
     tabs(d);
@@ -1351,7 +1442,7 @@ function calendar(root, data, signal) {
     if (!keepHash) try { history.replaceState(null, '', '#' + d.id); } catch (e) {}
     document.querySelector('.app').classList.toggle('cal', d.kind === 'calendar');
     if (d.kind === 'calendar') {
-      document.getElementById('brand').innerHTML = 'Change Tracker<small>Deadlines across the BHSA Manual and BHINs &middot; DHCS</small>';
+      document.getElementById('brand').innerHTML = 'Change Tracker<small>Deadlines across BHINs &middot; DHCS</small>';
       try { const data = await fetch('data/deadlines.json').then(r => r.json()); document.getElementById('doc').innerHTML = ''; calendar(document.getElementById('doc'), data, ctl.signal); }
       catch (e) { document.getElementById('doc').innerHTML = '<p class="loading">Could not load deadlines.</p>'; }
       return;
@@ -1365,14 +1456,19 @@ function calendar(root, data, signal) {
       document.getElementById('doc').innerHTML = '<p class="loading">Could not load ' + d.label + ' (' + e.message + ').</p>';
     }
   }
-  document.getElementById('docs').addEventListener('click', e => { const b = e.target.closest('[data-doc]'); if (b) load(lib.documents.find(d => d.id === b.dataset.doc)); });
+  document.getElementById('docs').addEventListener('click', e => {
+    const b = e.target.closest('[data-doc]');
+    if (!b) return;
+    const next = lib.documents.find(d => d.id === b.dataset.doc);
+    if (next) load(next);
+  });
   // Links between views (a calendar date to its section) change the address.
   window.addEventListener('hashchange', () => load(docOf(), true));
   load(docOf(), true);
 })();
 
-// Ask sits on top of the tracker. It calls the local server, which uses the
-// same chat client as the PDF question command and searches this document's sections.
+// Ask sits on top of the tracker. Same FastAPI process serves the page and
+// routes /api/ask to tracker sections or the Chroma PDF index.
 (function () {
   const pane = document.getElementById('askpane');
   const body = document.getElementById('askbody');
@@ -1397,9 +1493,10 @@ function calendar(root, data, signal) {
     const question = document.getElementById('askq').value.trim();
     if (!question) { body.innerHTML = '<p class="askerr">Enter a question.</p>'; return; }
     const document_id = decodeURIComponent(location.hash.slice(1)).split('/')[0];
+    const corpus = document.getElementById('askcorpus').value;
     busy = true;
     submit.disabled = true;
-    body.innerHTML = '<p class="ai">Searching the sections and writing an answer…</p>';
+    body.innerHTML = '<p class="ai">Searching and writing an answer…</p>';
     let response;
     try {
       response = await fetch('/api/ask', {
@@ -1408,6 +1505,7 @@ function calendar(root, data, signal) {
         body: JSON.stringify({
           question,
           document_id,
+          corpus,
           provider: document.getElementById('askprovider').value,
         }),
       });
@@ -1421,11 +1519,25 @@ function calendar(root, data, signal) {
     let payload = {};
     try { payload = await response.json(); } catch (err) { payload = { error: 'The server sent an unreadable response.' }; }
     if (!response.ok || payload.error) {
-      body.innerHTML = `<p class="askerr">${esc(payload.error || 'The question could not be answered.')}</p>`;
+      const detail = payload.error || payload.detail || 'The question could not be answered.';
+      body.innerHTML = `<p class="askerr">${esc(typeof detail === 'string' ? detail : JSON.stringify(detail))}</p>`;
       return;
     }
-    const sources = (payload.sources || []).map(source => `<div class="src"><a href="${esc(source.href || '#')}">${esc(source.source_id || '')} ${esc(source.title || '')}</a><p>${esc(source.version || '')}${source.page ? ' · p.' + esc(source.page) : ''}</p><p>${esc((source.text || '').slice(0, 420))}</p></div>`).join('');
-    body.innerHTML = `<div class="ans">${esc(payload.answer || '')}</div>${sources}`;
+    const used = payload.corpus ? `<p class="ai">Corpus: ${esc(payload.corpus)}</p>` : '';
+    const sources = (payload.sources || []).map(source => {
+      const label = source.title || source.filename || source.document_id || '';
+      const href = source.href || '';
+      const head = href
+        ? `<a href="${esc(href)}">${esc(source.source_id || '')} ${esc(label)}</a>`
+        : `<b>${esc(source.source_id || '')} ${esc(label)}</b>`;
+      const meta = [
+        source.filename && source.filename !== label ? source.filename : '',
+        source.version ? 'v' + source.version : '',
+        source.page ? 'p.' + source.page : '',
+      ].filter(Boolean).join(' · ');
+      return `<div class="src">${head}<p>${esc(meta)}</p><p>${esc((source.text || '').slice(0, 420))}</p></div>`;
+    }).join('');
+    body.innerHTML = `${used}<div class="ans">${esc(payload.answer || '')}</div>${sources}`;
   });
 })();
 </script>

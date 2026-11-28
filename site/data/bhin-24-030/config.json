@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-24-030": "/files/bhin/BHIN-24-030-V.24.30.0-20240819.pdf"
+  },
+  "dates": {
+    "BHIN-24-030": "2024-08-19"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-030: 2024 CalOMS Tx Update to Demographic Reporting Requirements",
+  "topic": "2024 CalOMS Tx Update to Demographic Reporting Requirements",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-24-030",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-24-030",
+    "BHIN-24-030"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

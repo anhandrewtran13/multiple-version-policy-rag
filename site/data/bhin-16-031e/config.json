@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-031E": "/files/bhin/BHIN-16-031E-V.16.31.0-20160816.pdf"
+  },
+  "dates": {
+    "BHIN-16-031E": "2016-08-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-031E: Therapeutic Foster Care (TFC) Service Model and Continuum of Care Refor…",
+  "topic": "Therapeutic Foster Care (TFC) Service Model and Continuum of Care Refor…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-031e",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-031E",
+    "BHIN-16-031E"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

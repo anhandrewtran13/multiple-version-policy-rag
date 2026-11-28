@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-17-039": "/files/bhin/BHIN-17-039-V.17.39.0-20170818.pdf"
+  },
+  "dates": {
+    "BHIN-17-039": "2017-08-18"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-17-039: Changing Same Day Billing Requirements for Counties that Opt-In to the…",
+  "topic": "Changing Same Day Billing Requirements for Counties that Opt-In to the…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-17-039",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-17-039",
+    "BHIN-17-039"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

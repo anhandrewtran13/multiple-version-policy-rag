@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-004": "/files/bhin/BHIN-22-004-V.22.4.0-20220303.pdf"
+  },
+  "dates": {
+    "BHIN-22-004": "2022-03-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-004: State Funded Only – Full Scope Aid Codes for Immigrants",
+  "topic": "State Funded Only – Full Scope Aid Codes for Immigrants",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-004",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-004",
+    "BHIN-22-004"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

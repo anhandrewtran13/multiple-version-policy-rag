@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-019": "/files/bhin/BHIN-15-019-V.15.19.0-20150526.pdf"
+  },
+  "dates": {
+    "BHIN-15-019": "2015-05-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-019: Revised Certified Public Expenditure (CPE) Submission Exhibit 1 (Revise…",
+  "topic": "Revised Certified Public Expenditure (CPE) Submission Exhibit 1 (Revise…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-019",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-019",
+    "BHIN-15-019"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-058": "/files/bhin/BHIN-18-058-V.18.58.0-20181217.pdf"
+  },
+  "dates": {
+    "BHIN-18-058": "2018-12-17"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-058: Supersedes MHSUDS IN 16-059 . Substance Abuse Prevention and Treatment…",
+  "topic": "Supersedes MHSUDS IN 16-059 . Substance Abuse Prevention and Treatment…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-058",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-058",
+    "BHIN-18-058"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

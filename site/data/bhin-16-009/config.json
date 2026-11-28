@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-009": "/files/bhin/BHIN-16-009-V.16.9.0-20160317.pdf"
+  },
+  "dates": {
+    "BHIN-16-009": "2016-03-17"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-009: State General Fund Quarterly Claiming Process for Drug Medi-Cal Organiz…",
+  "topic": "State General Fund Quarterly Claiming Process for Drug Medi-Cal Organiz…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-009",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-009",
+    "BHIN-16-009"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

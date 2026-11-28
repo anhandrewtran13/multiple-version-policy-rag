@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-046": "/files/bhin/BHIN-21-046-V.21.46.0-20210809.pdf"
+  },
+  "dates": {
+    "BHIN-21-046": "2021-08-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-046: Guidance for behavioral health programs regarding ensuring access to he…",
+  "topic": "Guidance for behavioral health programs regarding ensuring access to he…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-046",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-046",
+    "BHIN-21-046"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

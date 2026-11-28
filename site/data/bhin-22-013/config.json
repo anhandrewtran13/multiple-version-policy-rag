@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-013": "/files/bhin/BHIN-22-013-V.22.13.0-20220406.pdf"
+  },
+  "dates": {
+    "BHIN-22-013": "2022-04-06"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-013: Code Selection During Assessment Period for Outpatient Behavioral Healt…",
+  "topic": "Code Selection During Assessment Period for Outpatient Behavioral Healt…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-013",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-013",
+    "BHIN-22-013"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-017": "/files/bhin/BHIN-22-017-V.22.17.0-20220415.pdf"
+  },
+  "dates": {
+    "BHIN-22-017": "2022-04-15"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-017: Concurrent Review Standards for Psychiatric Inpatient Hospital and Psyc…",
+  "topic": "Concurrent Review Standards for Psychiatric Inpatient Hospital and Psyc…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-017",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-017",
+    "BHIN-22-017"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

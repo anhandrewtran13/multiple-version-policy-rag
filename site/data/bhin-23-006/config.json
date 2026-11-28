@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-006": "/files/bhin/BHIN-23-006-V.23.6.0-20230221.pdf"
+  },
+  "dates": {
+    "BHIN-23-006": "2023-02-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-006: BHIN 23-006 Ongoing Monitoring Activities Process for MHP and DMC-ODS c…",
+  "topic": "BHIN 23-006 Ongoing Monitoring Activities Process for MHP and DMC-ODS c…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-006",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-006",
+    "BHIN-23-006"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

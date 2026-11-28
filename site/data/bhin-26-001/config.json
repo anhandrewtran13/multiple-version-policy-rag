@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-043": "/files/bhin/BHIN-20-043-V.20.43.0-20200708.pdf",
+    "BHIN-26-001": "/files/bhin/BHIN-26-001-V.26.1.0-20260120.pdf"
+  },
+  "dates": {
+    "BHIN-20-043": "2020-07-08",
+    "BHIN-26-001": "2026-01-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-001: Inpatient Specialty Mental Health Services Criteria: Provides guidance…",
+  "topic": "Inpatient Specialty Mental Health Services Criteria: Provides guidance…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-001",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-20-043",
+    "BHIN-26-001"
+  ],
+  "quick": [
+    [
+      "BHIN-20-043",
+      "BHIN-26-001",
+      "BHIN-20-043 to BHIN-26-001"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-061": "/files/bhin/BHIN-16-061-V.16.61.0-20161209.pdf"
+  },
+  "dates": {
+    "BHIN-16-061": "2016-12-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-061: Clarification on Mental Health Plan Responsibility for Providing Medi-C…",
+  "topic": "Clarification on Mental Health Plan Responsibility for Providing Medi-C…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-061",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-061",
+    "BHIN-16-061"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

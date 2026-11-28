@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-005": "/files/bhin/BHIN-19-005-V.19.5.0-20190205.pdf"
+  },
+  "dates": {
+    "BHIN-19-005": "2019-02-05"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-005: Drug Medi-Cal Narcotic Treatment Program Cost Reporting",
+  "topic": "Drug Medi-Cal Narcotic Treatment Program Cost Reporting",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-005",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-005",
+    "BHIN-19-005"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

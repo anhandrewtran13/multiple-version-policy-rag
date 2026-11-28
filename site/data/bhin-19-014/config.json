@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-014": "/files/bhin/BHIN-19-014-V.19.14.0-20190311.pdf"
+  },
+  "dates": {
+    "BHIN-19-014": "2019-03-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-014: Supersedes MHSUDS IN 17-006 . Department Approval of Certifying Organiz…",
+  "topic": "Supersedes MHSUDS IN 17-006 . Department Approval of Certifying Organiz…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-014",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-014",
+    "BHIN-19-014"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

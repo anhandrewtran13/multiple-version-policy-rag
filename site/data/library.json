@@ -1,9 +1,1874 @@
 {
   "documents": [
     {
-      "id": "medicaid-disability-manual",
-      "label": "Disability Manual",
-      "sub": "Dec 2024 \u2013 Jan 2026"
+      "id": "bhin-26-030",
+      "label": "BHIN-26-030",
+      "sub": "Authorization of Outpatient Specialty Mental He… · 2 eds · 2022-04-15 – 2026-08-19"
+    },
+    {
+      "id": "bhin-26-029",
+      "label": "BHIN-26-029",
+      "sub": "Informs county Mental Health Plan (MHPs), Drug… · 5 eds · 2022-12-12 – 2026-08-21"
+    },
+    {
+      "id": "bhin-26-027",
+      "label": "BHIN-26-027",
+      "sub": "Administrative Day Rate for Fee-For-Service/Med… · current · 2026-08-05"
+    },
+    {
+      "id": "bhin-26-023",
+      "label": "BHIN-26-023",
+      "sub": "2026 Behavioral Health Network Adequacy Certifi… · 9 eds · 2018-02-13 – 2026-06-23"
+    },
+    {
+      "id": "bhin-26-022",
+      "label": "BHIN-26-022",
+      "sub": "Narcotic Treatment Program (NTP) Counseling Uni… · current · 2026-06-22"
+    },
+    {
+      "id": "bhin-26-021",
+      "label": "BHIN-26-021",
+      "sub": "This notice provides the FY 2025-26 annual regi… · current · 2026-05-21"
+    },
+    {
+      "id": "bhin-26-018",
+      "label": "BHIN-26-018",
+      "sub": "Provides guidance to the county mental health p… · current · 2026-04-28"
+    },
+    {
+      "id": "bhin-26-016",
+      "label": "BHIN-26-016",
+      "sub": "Removal of Mental Health Services Act (MSHA) Co… · current · 2026-04-07"
+    },
+    {
+      "id": "bhin-26-015",
+      "label": "BHIN-26-015",
+      "sub": "and superseded by BHIN 26-023 . 2026 Behavioral… · superseded · 2026-04-01"
+    },
+    {
+      "id": "bhin-26-009",
+      "label": "BHIN-26-009",
+      "sub": "This Behavioral Health Information Notice (BHIN… · current · 2026-02-24"
+    },
+    {
+      "id": "bhin-26-008",
+      "label": "BHIN-26-008",
+      "sub": "Interoperability Requirements for Mental Health… · 2 eds · 2022-12-27 – 2026-02-10"
+    },
+    {
+      "id": "bhin-26-007",
+      "label": "BHIN-26-007",
+      "sub": "Reporting Requirements for Substance Use Disord… · current · 2026-02-09"
+    },
+    {
+      "id": "bhin-26-006",
+      "label": "BHIN-26-006",
+      "sub": "Admission Agreements and “Return to Use” Plans… · current · 2026-02-09"
+    },
+    {
+      "id": "bhin-26-004",
+      "label": "BHIN-26-004",
+      "sub": "Substance Use Disorder (SUD) Recovery or Treatm… · 6 eds · 2014-07-16 – 2026-02-09"
+    },
+    {
+      "id": "bhin-26-003",
+      "label": "BHIN-26-003",
+      "sub": "Lanterman-Petris-Short (LPS) Act Quarterly Data… · current · 2026-01-27"
+    },
+    {
+      "id": "bhin-26-002",
+      "label": "BHIN-26-002",
+      "sub": "Access Criteria to Specialty Mental Health Serv… · 3 eds · 2020-07-08 – 2026-01-20"
+    },
+    {
+      "id": "bhin-26-001",
+      "label": "BHIN-26-001",
+      "sub": "Inpatient Specialty Mental Health Services Crit… · 2 eds · 2020-07-08 – 2026-01-20"
+    },
+    {
+      "id": "bhin-25-044",
+      "label": "BHIN-25-044",
+      "sub": "Enforcement Actions: Monetary Sanctions for Fai… · 2 eds · 2024-12-23 – 2025-12-26"
+    },
+    {
+      "id": "bhin-25-042",
+      "label": "BHIN-25-042",
+      "sub": "effective February 1, 2026. 2026 Integrated Beh… · superseded · 2025-11-26"
+    },
+    {
+      "id": "bhin-25-038",
+      "label": "BHIN-25-038",
+      "sub": "Modifications to the Rate Methodology for Fee-f… · current · 2025-11-07"
+    },
+    {
+      "id": "bhin-25-031",
+      "label": "BHIN-25-031",
+      "sub": "ACL 25-52 BHIN 25-031 Quality Assessment Qualit… · current · 2025-09-16"
+    },
+    {
+      "id": "bhin-25-030",
+      "label": "BHIN-25-030",
+      "sub": "Lanterman-Petris-Short (LPS) Act Quarterly Data… · current · 2025-08-18"
+    },
+    {
+      "id": "bhin-25-026",
+      "label": "BHIN-25-026",
+      "sub": "Supersedes MHSUDS 18-020 IN; BHIN 25-015 (in pa… · 3 eds · 2022-12-30 – 2025-07-03"
+    },
+    {
+      "id": "bhin-25-025",
+      "label": "BHIN-25-025",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · 3 eds · 2023-06-28 – 2025-06-27"
+    },
+    {
+      "id": "bhin-25-023",
+      "label": "BHIN-25-023",
+      "sub": "Enforcement Actions: Administrative and Monetar… · 2 eds · 2022-08-19 – 2025-06-10"
+    },
+    {
+      "id": "bhin-25-022",
+      "label": "BHIN-25-022",
+      "sub": "Provides notification of the launch of two new… · current · 2025-06-06"
+    },
+    {
+      "id": "bhin-25-020",
+      "label": "BHIN-25-020",
+      "sub": "Adult and Youth Screening and Transition of Car… · superseded · 2025-05-30"
+    },
+    {
+      "id": "bhin-25-019",
+      "label": "BHIN-25-019",
+      "sub": "Transgender, Gender Diverse, or Intersex Cultur… · current · 2025-05-12"
+    },
+    {
+      "id": "bhin-25-017",
+      "label": "BHIN-25-017",
+      "sub": "Substance Use Disorder (SUD) Recovery or Treatm… · superseded · 2025-04-25"
+    },
+    {
+      "id": "bhin-25-016",
+      "label": "BHIN-25-016",
+      "sub": "Behavioral Health Services Act Administrative E… · current · 2025-04-25"
+    },
+    {
+      "id": "bhin-25-015",
+      "label": "BHIN-25-015",
+      "sub": "and Superseded by BHIN 25-026 . Parity Requirem… · superseded · 2025-04-28"
+    },
+    {
+      "id": "bhin-25-014",
+      "label": "BHIN-25-014",
+      "sub": "Supersedes MHSUDS 18-010E . Mental Health Plan… · current · 2025-04-28"
+    },
+    {
+      "id": "bhin-25-013",
+      "label": "BHIN-25-013",
+      "sub": "2025 Network Certification Requirements for Cou… · superseded · 2025-04-25"
+    },
+    {
+      "id": "bhin-25-012",
+      "label": "BHIN-25-012",
+      "sub": "BHIN 25-012 Facility Referrals to the Community… · current · 2025-04-18"
+    },
+    {
+      "id": "bhin-25-010",
+      "label": "BHIN-25-010",
+      "sub": "Medi-Cal Peer Support Services, Medi-Cal Peer S… · 2 eds · 2021-07-22 – 2025-04-04"
+    },
+    {
+      "id": "bhin-25-004",
+      "label": "BHIN-25-004",
+      "sub": "Mental Health Consumer Perception Survey Data C… · current · 2025-02-07"
+    },
+    {
+      "id": "bhin-25-001",
+      "label": "BHIN-25-001",
+      "sub": "Supercedes ADP Bulletins 10-08 and 11-10 . Upda… · current · 2025-01-14"
+    },
+    {
+      "id": "bhin-24-047",
+      "label": "BHIN-24-047",
+      "sub": "Behavioral Health Cost Rate Policy for Federal… · 2 eds · 2020-05-22 – 2024-12-30"
+    },
+    {
+      "id": "bhin-24-046",
+      "label": "BHIN-24-046",
+      "sub": "Minor Consent to Outpatient Mental Health Treat… · current · 2024-12-30"
+    },
+    {
+      "id": "bhin-24-045",
+      "label": "BHIN-24-045",
+      "sub": "Drug Medi-Cal (DMC) and Drug Medi-Cal Organized… · current · 2024-12-23"
+    },
+    {
+      "id": "bhin-24-044",
+      "label": "BHIN-24-044",
+      "sub": "Enforcement Actions: Monetary Sanctions for Fai… · superseded · 2024-12-23"
+    },
+    {
+      "id": "bhin-24-042",
+      "label": "BHIN-24-042",
+      "sub": "Final Reporting Timeline for the Mental Health… · current · 2024-12-05"
+    },
+    {
+      "id": "bhin-24-041",
+      "label": "BHIN-24-041",
+      "sub": "Community Assistance, Recovery, and Empowerment… · current · 2024-12-04"
+    },
+    {
+      "id": "bhin-24-038",
+      "label": "BHIN-24-038",
+      "sub": "Mental Health Services Act (MHSA) Allocation an… · current · 2024-11-18"
+    },
+    {
+      "id": "bhin-24-034",
+      "label": "BHIN-24-034",
+      "sub": "Superseded by BHIN 25-042 . Supersedes BHIN 23-… · superseded · 2024-10-01"
+    },
+    {
+      "id": "bhin-24-033",
+      "label": "BHIN-24-033",
+      "sub": "Mental Health Professional Licensure Waiver · 2 eds · 2020-12-11 – 2024-08-30"
+    },
+    {
+      "id": "bhin-24-031",
+      "label": "BHIN-24-031",
+      "sub": "Updated Guidance for the Recovery Incentives Pr… · 3 eds · 2022-10-17 – 2024-08-22"
+    },
+    {
+      "id": "bhin-24-030",
+      "label": "BHIN-24-030",
+      "sub": "2024 CalOMS Tx Update to Demographic Reporting… · current · 2024-08-19"
+    },
+    {
+      "id": "bhin-24-029",
+      "label": "BHIN-24-029",
+      "sub": "Prudent Reserve Funding Levels Enclosure 1: FY… · current · 2024-08-02"
+    },
+    {
+      "id": "bhin-24-026",
+      "label": "BHIN-24-026",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · superseded · 2024-07-08"
+    },
+    {
+      "id": "bhin-24-025",
+      "label": "BHIN-24-025",
+      "sub": "AB 1051 Presumptive Transfer Policy · current · 2024-06-28"
+    },
+    {
+      "id": "bhin-24-024",
+      "label": "BHIN-24-024",
+      "sub": "Allocation of Funding for Syringe Services Prog… · current · 2024-06-19"
+    },
+    {
+      "id": "bhin-24-023",
+      "label": "BHIN-24-023",
+      "sub": "Standards for Specific Behavioral Health Provid… · current · 2024-06-17"
+    },
+    {
+      "id": "bhin-24-022",
+      "label": "BHIN-24-022",
+      "sub": "Substance Use Disorder (SUD) Recovery or Treatm… · superseded · 2024-06-06"
+    },
+    {
+      "id": "bhin-24-021",
+      "label": "BHIN-24-021",
+      "sub": "The California Children, Youth, and Families In… · current · 2024-09-05"
+    },
+    {
+      "id": "bhin-24-020",
+      "label": "BHIN-24-020",
+      "sub": "2024 Network Certification Requirements for Cou… · superseded · 2024-05-28"
+    },
+    {
+      "id": "bhin-24-019",
+      "label": "BHIN-24-019",
+      "sub": "Targeted Managed Behavioral Healthcare Organiza… · current · 2024-05-20"
+    },
+    {
+      "id": "bhin-24-018",
+      "label": "BHIN-24-018",
+      "sub": "Mental Health Services Act County Population En… · current · 2024-05-20"
+    },
+    {
+      "id": "bhin-24-017",
+      "label": "BHIN-24-017",
+      "sub": "Allocation of Funding for Substance Use Prevent… · current · 2024-05-09"
+    },
+    {
+      "id": "bhin-24-016",
+      "label": "BHIN-24-016",
+      "sub": "Memorandum of Understanding Requirements for Me… · current · 2024-05-06"
+    },
+    {
+      "id": "bhin-24-010",
+      "label": "BHIN-24-010",
+      "sub": "Drug Medi-Cal (DMC) Claiming Timelines for Shor… · current · 2024-03-18"
+    },
+    {
+      "id": "bhin-24-009",
+      "label": "BHIN-24-009",
+      "sub": "Mental Health Consumer Perception Survey Data C… · current · 2024-02-22"
+    },
+    {
+      "id": "bhin-24-008",
+      "label": "BHIN-24-008",
+      "sub": "and 21-072 . County of Responsibility and Reimb… · 2 eds · 2021-07-08 – 2024-02-08"
+    },
+    {
+      "id": "bhin-24-007",
+      "label": "BHIN-24-007",
+      "sub": "Effective Communication, Including Alternative… · current · 2024-01-30"
+    },
+    {
+      "id": "bhin-24-006",
+      "label": "BHIN-24-006",
+      "sub": "Updated guidance for the California Advancing a… · 4 eds · 2022-09-21 – 2024-01-12"
+    },
+    {
+      "id": "bhin-24-004",
+      "label": "BHIN-24-004",
+      "sub": "Behavioral Health Information Notice Attachment… · current · 2023-12-29"
+    },
+    {
+      "id": "bhin-24-001",
+      "label": "BHIN-24-001",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · 4 eds · 2017-09-14 – 2023-12-21"
+    },
+    {
+      "id": "bhin-23-068",
+      "label": "BHIN-23-068",
+      "sub": "Supersedes 22-019 , effective January 1, 2024.… · 2 eds · 2022-04-22 – 2023-11-20"
+    },
+    {
+      "id": "bhin-23-066",
+      "label": "BHIN-23-066",
+      "sub": "Substance Use Disorder (SUD) Recovery or Treatm… · superseded · 2023-11-20"
+    },
+    {
+      "id": "bhin-23-064",
+      "label": "BHIN-23-064",
+      "sub": "Naloxone Use, Funding Sources, and Best Practic… · current · 2023-11-13"
+    },
+    {
+      "id": "bhin-23-062",
+      "label": "BHIN-23-062",
+      "sub": "California Advancing and Innovating Medi-Cal (C… · current · 2023-11-03"
+    },
+    {
+      "id": "bhin-23-061",
+      "label": "BHIN-23-061",
+      "sub": "Mental Health Services Act (MHSA) Allocation an… · current · 2023-11-03"
+    },
+    {
+      "id": "bhin-23-060",
+      "label": "BHIN-23-060",
+      "sub": "Supersedes MHSUDS IN 20-062 and BHIN 20-062E .… · 3 eds · 2019-06-25 – 2023-11-02"
+    },
+    {
+      "id": "bhin-23-059",
+      "label": "BHIN-23-059",
+      "sub": "Medi-Cal Justice-Involved Reentry Initiative: S… · current · 2023-11-13"
+    },
+    {
+      "id": "bhin-23-057",
+      "label": "BHIN-23-057",
+      "sub": "Memorandum of Understanding Requirements for Me… · current · 2023-10-12"
+    },
+    {
+      "id": "bhin-23-056",
+      "label": "BHIN-23-056",
+      "sub": "Memorandum of Understanding Requirements for Me… · current · 2023-10-12"
+    },
+    {
+      "id": "bhin-23-054",
+      "label": "BHIN-23-054",
+      "sub": "Medications for Addiction Treatment (MAT) Servi… · superseded · 2023-10-09"
+    },
+    {
+      "id": "bhin-23-053",
+      "label": "BHIN-23-053",
+      "sub": "Supersedes MHSUD IN 14-022 . Substance Use Diso… · superseded · 2023-10-16"
+    },
+    {
+      "id": "bhin-23-048",
+      "label": "BHIN-23-048",
+      "sub": "Supersedes 22-060 . Mental Health Plan and Drug… · superseded · 2023-09-15"
+    },
+    {
+      "id": "bhin-23-047",
+      "label": "BHIN-23-047",
+      "sub": "Supersedes 22-043 . Annual County Monitoring Ac… · 3 eds · 2021-09-14 – 2023-09-13"
+    },
+    {
+      "id": "bhin-23-045",
+      "label": "BHIN-23-045",
+      "sub": "California Ethical Treatment for Persons with S… · current · 2023-09-05"
+    },
+    {
+      "id": "bhin-23-044",
+      "label": "BHIN-23-044",
+      "sub": "Behavioral Health Audit for Specialty Mental He… · 3 eds · 2021-12-03 – 2023-09-06"
+    },
+    {
+      "id": "bhin-23-043",
+      "label": "BHIN-23-043",
+      "sub": "Mental Health Services Act (MHSA) Annual Progra… · current · 2023-08-31"
+    },
+    {
+      "id": "bhin-23-042",
+      "label": "BHIN-23-042",
+      "sub": "County Drug Medi-Cal Organized Delivery System… · current · 2023-08-30"
+    },
+    {
+      "id": "bhin-23-041",
+      "label": "BHIN-23-041",
+      "sub": "2023 Network Certification Requirements for Cou… · superseded · 2023-08-30"
+    },
+    {
+      "id": "bhin-23-040",
+      "label": "BHIN-23-040",
+      "sub": " · 2023-08-21"
+    },
+    {
+      "id": "bhin-23-037",
+      "label": "BHIN-23-037",
+      "sub": "Heat Advisory · current · 2023-08-15"
+    },
+    {
+      "id": "bhin-23-036",
+      "label": "BHIN-23-036",
+      "sub": "CalAIM Behavioral Health Payment Reform Allocat… · current · 2023-08-14"
+    },
+    {
+      "id": "bhin-23-035",
+      "label": "BHIN-23-035",
+      "sub": "Updated Guidance for the California Advancing a… · superseded · 2023-08-11"
+    },
+    {
+      "id": "bhin-23-032",
+      "label": "BHIN-23-032",
+      "sub": "Interoperability and Patient Access Final Rule… · current · 2023-07-27"
+    },
+    {
+      "id": "bhin-23-031",
+      "label": "BHIN-23-031",
+      "sub": "Behavioral Health Information System (BHIS) Fun… · current · 2023-07-11"
+    },
+    {
+      "id": "bhin-23-029",
+      "label": "BHIN-23-029",
+      "sub": "Fiscal Year 2021-22 Cost Report Policy · current · 2023-06-30"
+    },
+    {
+      "id": "bhin-23-028",
+      "label": "BHIN-23-028",
+      "sub": "Statewide High-Heat Advisory · current · 2023-06-29"
+    },
+    {
+      "id": "bhin-23-027",
+      "label": "BHIN-23-027",
+      "sub": "Obligations Related to Indian Health Care Provi… · current · 2023-06-26"
+    },
+    {
+      "id": "bhin-23-025",
+      "label": "BHIN-23-025",
+      "sub": "Medi-Cal Mobile Crisis Services Benefit Impleme… · 2 eds · 2022-12-19 – 2023-06-20"
+    },
+    {
+      "id": "bhin-23-024",
+      "label": "BHIN-23-024",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · superseded · 2023-06-28"
+    },
+    {
+      "id": "bhin-23-021",
+      "label": "BHIN-23-021",
+      "sub": "Mental Health Services Act County Population En… · current · 2023-05-28"
+    },
+    {
+      "id": "bhin-23-019",
+      "label": "BHIN-23-019",
+      "sub": "Administrative Day Rate for Fee-For-Service/Med… · current · 2023-06-09"
+    },
+    {
+      "id": "bhin-23-018",
+      "label": "BHIN-23-018",
+      "sub": "Updated Telehealth Guidance for Specialty Menta… · 2 eds · 2021-10-06 – 2023-04-25"
+    },
+    {
+      "id": "bhin-23-017",
+      "label": "BHIN-23-017",
+      "sub": "Specialty Mental Health Services and Drug Medi-… · current · 2023-04-21"
+    },
+    {
+      "id": "bhin-23-016",
+      "label": "BHIN-23-016",
+      "sub": "Community Assistance, Recovery, and Empowerment… · current · 2023-04-12"
+    },
+    {
+      "id": "bhin-23-012",
+      "label": "BHIN-23-012",
+      "sub": "Medi-Cal Peer Support Specialist Certification… · current · 2023-03-28"
+    },
+    {
+      "id": "bhin-23-009",
+      "label": "BHIN-23-009",
+      "sub": "Mental Health Consumer Perception Survey Data C… · current · 2023-03-15"
+    },
+    {
+      "id": "bhin-23-008",
+      "label": "BHIN-23-008",
+      "sub": " · 2023-03-15"
+    },
+    {
+      "id": "bhin-23-007",
+      "label": "BHIN-23-007",
+      "sub": " · 2023-02-28"
+    },
+    {
+      "id": "bhin-23-006",
+      "label": "BHIN-23-006",
+      "sub": "BHIN 23-006 Ongoing Monitoring Activities Proce… · current · 2023-02-21"
+    },
+    {
+      "id": "bhin-23-005",
+      "label": "BHIN-23-005",
+      "sub": "Updated Guidance for CalAIM Behavioral Health Q… · superseded · 2023-02-17"
+    },
+    {
+      "id": "bhin-23-003",
+      "label": "BHIN-23-003",
+      "sub": "Extended Deadlines for Medi-Cal Peer Support Sp… · 2 eds · 2022-12-21 – 2023-02-10"
+    },
+    {
+      "id": "bhin-23-001",
+      "label": "BHIN-23-001",
+      "sub": "Superseded by BHIN 24-001 . Drug Medi-Cal Organ… · superseded · 2023-01-06"
+    },
+    {
+      "id": "bhin-22-070",
+      "label": "BHIN-22-070",
+      "sub": "Superseded by BHIN 25-015 . Parity Requirements… · superseded · 2022-12-30"
+    },
+    {
+      "id": "bhin-22-069",
+      "label": "BHIN-22-069",
+      "sub": "Guidance to Counties and Providers on Short-Ter… · current · 2022-12-30"
+    },
+    {
+      "id": "bhin-22-068",
+      "label": "BHIN-22-068",
+      "sub": "Interoperability and Patient Access Final Rule · superseded · 2022-12-27"
+    },
+    {
+      "id": "bhin-22-067",
+      "label": "BHIN-22-067",
+      "sub": "Annual Reporting Requirements for Medi-Cal Peer… · current · 2022-12-23"
+    },
+    {
+      "id": "bhin-22-066",
+      "label": "BHIN-22-066",
+      "sub": "Extended Deadlines for Medi-Cal Peer Support Sp… · superseded · 2022-12-21"
+    },
+    {
+      "id": "bhin-22-064",
+      "label": "BHIN-22-064",
+      "sub": "Superseded by BHIN 23-025 . Medi-Cal Mobile Cri… · superseded · 2022-12-19"
+    },
+    {
+      "id": "bhin-22-063",
+      "label": "BHIN-22-063",
+      "sub": "Annual Review Protocol for Specialty Mental Hea… · superseded · 0000-00-00"
+    },
+    {
+      "id": "bhin-22-062",
+      "label": "BHIN-22-062",
+      "sub": "Complaints and Investigations of Medi-Cal Peer… · current · 2022-12-16"
+    },
+    {
+      "id": "bhin-22-061",
+      "label": "BHIN-22-061",
+      "sub": "Medi-Cal Peer Support Specialist Areas of Speci… · current · 2022-12-16"
+    },
+    {
+      "id": "bhin-22-060",
+      "label": "BHIN-22-060",
+      "sub": "Mental Health Plan and Drug Medi-Cal Organized… · superseded · 2022-12-12"
+    },
+    {
+      "id": "bhin-22-057",
+      "label": "BHIN-22-057",
+      "sub": "Allocation of Funding for Substance Use Disorde… · current · 2022-10-27"
+    },
+    {
+      "id": "bhin-22-056",
+      "label": "BHIN-22-056",
+      "sub": "The Recovery Incentives Program: California’s C… · superseded · 2022-10-17"
+    },
+    {
+      "id": "bhin-22-055",
+      "label": "BHIN-22-055",
+      "sub": "Peer Services Funding Sources · current · 2022-10-17"
+    },
+    {
+      "id": "bhin-22-054",
+      "label": "BHIN-22-054",
+      "sub": "Updated Claiming Logic for MCHIP and Emergency… · current · 2022-09-29"
+    },
+    {
+      "id": "bhin-22-053",
+      "label": "BHIN-22-053",
+      "sub": "Obligations Related to Indian Health Care Provi… · current · 2022-09-26"
+    },
+    {
+      "id": "bhin-22-052",
+      "label": "BHIN-22-052",
+      "sub": "Mental Health Services Act (MHSA) Allocation an… · current · 2022-09-22"
+    },
+    {
+      "id": "bhin-22-050",
+      "label": "BHIN-22-050",
+      "sub": "Updated Guidance for CalAIM Behavioral Health Q… · superseded · 2022-09-21"
+    },
+    {
+      "id": "bhin-22-048",
+      "label": "BHIN-22-048",
+      "sub": "Mental Health Block Grant (MHBG) Annual Program… · current · 2022-09-07"
+    },
+    {
+      "id": "bhin-22-045",
+      "label": "BHIN-22-045",
+      "sub": "Superseded by BHIN 25-023 . Enforcement Actions… · superseded · 2022-08-19"
+    },
+    {
+      "id": "bhin-22-044",
+      "label": "BHIN-22-044",
+      "sub": "Mental Health Services Act (MHSA) Annual Progra… · current · 2022-08-12"
+    },
+    {
+      "id": "bhin-22-043",
+      "label": "BHIN-22-043",
+      "sub": "Annual County Monitoring Activities (ACMA) for… · superseded · 2022-08-12"
+    },
+    {
+      "id": "bhin-22-041",
+      "label": "BHIN-22-041",
+      "sub": "Instructions for Reporting Rates Negotiated for… · current · 2022-07-27"
+    },
+    {
+      "id": "bhin-22-040",
+      "label": "BHIN-22-040",
+      "sub": "Updated Guidance for the Recovery Incentives Pr… · superseded · 2022-07-27"
+    },
+    {
+      "id": "bhin-22-038",
+      "label": "BHIN-22-038",
+      "sub": "Establishing a County Contract Rate in the Shor… · current · 2022-07-27"
+    },
+    {
+      "id": "bhin-22-036",
+      "label": "BHIN-22-036",
+      "sub": "Managed Care Program Annual Report (MCPAR) for… · current · 2022-07-08"
+    },
+    {
+      "id": "bhin-22-035",
+      "label": "BHIN-22-035",
+      "sub": "Supercedes BHIN 20-075 . Implementation and Rep… · 2 eds · 2020-12-29 – 2022-07-08"
+    },
+    {
+      "id": "bhin-22-034",
+      "label": "BHIN-22-034",
+      "sub": "County Submission Deadlines for CalAIM Behavior… · current · 2022-07-01"
+    },
+    {
+      "id": "bhin-22-033",
+      "label": "BHIN-22-033",
+      "sub": "2022 Federal Network Certification Requirements… · superseded · 2022-06-24"
+    },
+    {
+      "id": "bhin-22-032",
+      "label": "BHIN-22-032",
+      "sub": "County Mental Health Plan 274 Provider Network… · current · 2022-06-09"
+    },
+    {
+      "id": "bhin-22-031",
+      "label": "BHIN-22-031",
+      "sub": "Transportation for beneficiaries receiving beha… · current · 2022-05-23"
+    },
+    {
+      "id": "bhin-22-030",
+      "label": "BHIN-22-030",
+      "sub": "Plastic Bag Use in Mental Health Rehabilitation… · current · 2022-05-17"
+    },
+    {
+      "id": "bhin-22-029",
+      "label": "BHIN-22-029",
+      "sub": "Supersedes DMH Information Notice No.: 99-14 .… · current · 2022-05-12"
+    },
+    {
+      "id": "bhin-22-027",
+      "label": "BHIN-22-027",
+      "sub": "Allocation of Funding for Substance Use Disorde… · current · 2022-05-03"
+    },
+    {
+      "id": "bhin-22-026",
+      "label": "BHIN-22-026",
+      "sub": "Drug Medi-Cal (DMC), Drug Medi-Cal Organized De… · current · 2022-05-06"
+    },
+    {
+      "id": "bhin-22-025",
+      "label": "BHIN-22-025",
+      "sub": "Requirement for Naloxone or Any Other Opioid An… · current · 2022-05-11"
+    },
+    {
+      "id": "bhin-22-024",
+      "label": "BHIN-22-024",
+      "sub": "Assessment of Tobacco Use Disorder in Substance… · current · 2022-05-11"
+    },
+    {
+      "id": "bhin-22-023",
+      "label": "BHIN-22-023",
+      "sub": "Liability Insurance Requirement for Licensed Re… · current · 2022-05-11"
+    },
+    {
+      "id": "bhin-22-022",
+      "label": "BHIN-22-022",
+      "sub": "Advertising Requirements for Substance Use Diso… · current · 2022-05-11"
+    },
+    {
+      "id": "bhin-22-021",
+      "label": "BHIN-22-021",
+      "sub": "Driving-Under-the-Influence (DUI) Program State… · current · 2022-04-27"
+    },
+    {
+      "id": "bhin-22-020",
+      "label": "BHIN-22-020",
+      "sub": "County Mental Health Plan Obligations Related t… · current · 2022-04-27"
+    },
+    {
+      "id": "bhin-22-019",
+      "label": "BHIN-22-019",
+      "sub": "Superseded by 23-068 , effective January 1, 202… · superseded · 2022-04-22"
+    },
+    {
+      "id": "bhin-22-018",
+      "label": "BHIN-22-018",
+      "sub": "Medi-Cal Peer Support Specialist Supervisor tra… · superseded · 2022-04-21"
+    },
+    {
+      "id": "bhin-22-017",
+      "label": "BHIN-22-017",
+      "sub": "Concurrent Review Standards for Psychiatric Inp… · current · 2022-04-15"
+    },
+    {
+      "id": "bhin-22-016",
+      "label": "BHIN-22-016",
+      "sub": "Superseded by BHIN 26-030 . Authorization of Ou… · superseded · 2022-04-15"
+    },
+    {
+      "id": "bhin-22-014",
+      "label": "BHIN-22-014",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · current · 2022-04-12"
+    },
+    {
+      "id": "bhin-22-013",
+      "label": "BHIN-22-013",
+      "sub": "Code Selection During Assessment Period for Out… · current · 2022-04-06"
+    },
+    {
+      "id": "bhin-22-012",
+      "label": "BHIN-22-012",
+      "sub": "Change in Date of Birth Validation in the Short… · current · 2022-04-01"
+    },
+    {
+      "id": "bhin-22-011",
+      "label": "BHIN-22-011",
+      "sub": "No Wrong Door for Mental Health Services Policy · 2 eds · 2016-12-09 – 2022-03-31"
+    },
+    {
+      "id": "bhin-22-010",
+      "label": "BHIN-22-010",
+      "sub": "Mental Health Consumer Perception Survey Data C… · current · 2022-03-30"
+    },
+    {
+      "id": "bhin-22-009",
+      "label": "BHIN-22-009",
+      "sub": "Mental Health Plan and Managed Care Plan Respon… · current · 2022-03-16"
+    },
+    {
+      "id": "bhin-22-008",
+      "label": "BHIN-22-008",
+      "sub": "Exemption from Registration or Certification Re… · current · 2022-03-16"
+    },
+    {
+      "id": "bhin-22-007",
+      "label": "BHIN-22-007",
+      "sub": "Additional Advertising Requirements for Substan… · current · 2022-03-16"
+    },
+    {
+      "id": "bhin-22-006",
+      "label": "BHIN-22-006",
+      "sub": "Medi-Cal Peer Support Specialist county require… · superseded · 2022-03-09"
+    },
+    {
+      "id": "bhin-22-005",
+      "label": "BHIN-22-005",
+      "sub": "Recovery Services components that are reimbursa… · 2 eds · 2020-11-13 – 2022-03-03"
+    },
+    {
+      "id": "bhin-22-004",
+      "label": "BHIN-22-004",
+      "sub": "State Funded Only – Full Scope Aid Codes for Im… · current · 2022-03-03"
+    },
+    {
+      "id": "bhin-22-003",
+      "label": "BHIN-22-003",
+      "sub": "Medi-Cal Substance Use Disorder (SUD) treatment… · current · 2022-02-03"
+    },
+    {
+      "id": "bhin-22-002",
+      "label": "BHIN-22-002",
+      "sub": "UPDATED: Requirements for COVID-19 vaccination,… · current · 2022-01-14"
+    },
+    {
+      "id": "bhin-22-001",
+      "label": "BHIN-22-001",
+      "sub": "Use of Mental Health Services Act (MHSA) Funds… · current · 2022-01-05"
+    },
+    {
+      "id": "bhin-21-075",
+      "label": "BHIN-21-075",
+      "sub": "Superseded by 23-001. Drug Medi-Cal Organized D… · superseded · 2021-12-17"
+    },
+    {
+      "id": "bhin-21-074",
+      "label": "BHIN-21-074",
+      "sub": "CalAIM Behavioral Health Quality Improvement Pr… · current · 2021-12-10"
+    },
+    {
+      "id": "bhin-21-073",
+      "label": "BHIN-21-073",
+      "sub": "Criteria for beneficiary access to Specialty Me… · superseded · 2021-12-10"
+    },
+    {
+      "id": "bhin-21-072",
+      "label": "BHIN-21-072",
+      "sub": "County of Responsibility for Specialty Mental H… · superseded · 2021-12-09"
+    },
+    {
+      "id": "bhin-21-071",
+      "label": "BHIN-21-071",
+      "sub": "Medical Necessity Determination and Level of Ca… · current · 2021-12-03"
+    },
+    {
+      "id": "bhin-21-070",
+      "label": "BHIN-21-070",
+      "sub": "Temporary COVID-19 Emergency Increased Administ… · current · 2021-12-03"
+    },
+    {
+      "id": "bhin-21-069",
+      "label": "BHIN-21-069",
+      "sub": "Drug Medi-Cal (DMC) Cost Settlements for Fiscal… · current · 2021-12-03"
+    },
+    {
+      "id": "bhin-21-067",
+      "label": "BHIN-21-067",
+      "sub": "Fiscal Year 2020-21 Cost Report Policy · 2 eds · 2021-02-26 – 2021-10-29"
+    },
+    {
+      "id": "bhin-21-066",
+      "label": "BHIN-21-066",
+      "sub": "Clarification Regarding the Submissions of Drug… · current · 2021-10-08"
+    },
+    {
+      "id": "bhin-21-065",
+      "label": "BHIN-21-065",
+      "sub": "Medicare Opioid Treatment Coverage for Dually E… · current · 2021-11-03"
+    },
+    {
+      "id": "bhin-21-064",
+      "label": "BHIN-21-064",
+      "sub": "Regional Average Rates For Non-Contract Psychia… · current · 2021-10-08"
+    },
+    {
+      "id": "bhin-21-063",
+      "label": "BHIN-21-063",
+      "sub": "Drug Medi-Cal (DMC) Postservice Postpayment (PS… · current · 2021-11-10"
+    },
+    {
+      "id": "bhin-21-062",
+      "label": "BHIN-21-062",
+      "sub": "Claiming for Family First Prevention Services A… · current · 2021-09-30"
+    },
+    {
+      "id": "bhin-21-061",
+      "label": "BHIN-21-061",
+      "sub": "FFPSA Part IV Aftercare Requirements Attachment… · current · 2021-09-30"
+    },
+    {
+      "id": "bhin-21-060",
+      "label": "BHIN-21-060",
+      "sub": "Assessments by a Qualified Individual (QI) for… · current · 2021-09-30"
+    },
+    {
+      "id": "bhin-21-059",
+      "label": "BHIN-21-059",
+      "sub": "Allocation of Funding for Substance Use Disorde… · current · 2021-09-22"
+    },
+    {
+      "id": "bhin-21-058",
+      "label": "BHIN-21-058",
+      "sub": "Claiming for Intensive Care Coordination (ICC),… · current · 2021-09-17"
+    },
+    {
+      "id": "bhin-21-057",
+      "label": "BHIN-21-057",
+      "sub": "Mental Health Services Act (MHSA) Allocation an… · current · 2021-09-17"
+    },
+    {
+      "id": "bhin-21-056",
+      "label": "BHIN-21-056",
+      "sub": "Ongoing Compliance Monitoring Activities DHCS 1… · superseded · 2021-09-14"
+    },
+    {
+      "id": "bhin-21-055",
+      "label": "BHIN-21-055",
+      "sub": "Family First Prevention Services Act Implementa… · current · 2021-09-08"
+    },
+    {
+      "id": "bhin-21-054",
+      "label": "BHIN-21-054",
+      "sub": "Clarification of Mental Health Plan (MHP) respo… · current · 2021-09-02"
+    },
+    {
+      "id": "bhin-21-053",
+      "label": "BHIN-21-053",
+      "sub": "Annual Review Protocol for Specialty Mental Hea… · superseded · 2021-12-03"
+    },
+    {
+      "id": "bhin-21-052",
+      "label": "BHIN-21-052",
+      "sub": "Reimbursement of Specialty Mental Health and Dr… · current · 2021-08-20"
+    },
+    {
+      "id": "bhin-21-050",
+      "label": "BHIN-21-050",
+      "sub": "Mental Health Services Act (MHSA) 2022 Annual P… · current · 2021-08-16"
+    },
+    {
+      "id": "bhin-21-049",
+      "label": "BHIN-21-049",
+      "sub": "FY 21-22 SPA and MAT Rates FY 21-22 SPA and MAT… · current · 2021-08-16"
+    },
+    {
+      "id": "bhin-21-048",
+      "label": "BHIN-21-048",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC- O… · current · 2021-08-12"
+    },
+    {
+      "id": "bhin-21-047",
+      "label": "BHIN-21-047",
+      "sub": "Superseded by BHIN 23-018 . Telehealth guidance… · superseded · 2021-10-06"
+    },
+    {
+      "id": "bhin-21-046",
+      "label": "BHIN-21-046",
+      "sub": "Guidance for behavioral health programs regardi… · current · 2021-08-09"
+    },
+    {
+      "id": "bhin-21-045",
+      "label": "BHIN-21-045",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · current · 2021-07-29"
+    },
+    {
+      "id": "bhin-21-044",
+      "label": "BHIN-21-044",
+      "sub": "Behavioral Health Quality Improvement Program (… · current · 2021-07-29"
+    },
+    {
+      "id": "bhin-21-041",
+      "label": "BHIN-21-041",
+      "sub": "Medi-Cal Peer Support Specialist Certification… · superseded · 2021-07-22"
+    },
+    {
+      "id": "bhin-21-039",
+      "label": "BHIN-21-039",
+      "sub": "Application for Certification of Social Rehabil… · current · 2021-07-21"
+    },
+    {
+      "id": "bhin-21-037",
+      "label": "BHIN-21-037",
+      "sub": "Application for Renewal of Special Treatment Pr… · current · 2021-07-09"
+    },
+    {
+      "id": "bhin-21-036",
+      "label": "BHIN-21-036",
+      "sub": "Special Treatment Program Form 1733 Submission… · current · 2021-07-09"
+    },
+    {
+      "id": "bhin-21-034",
+      "label": "BHIN-21-034",
+      "sub": "Supersedes MHSUDS IN 15-015 . Dispute Resolutio… · current · 2021-10-04"
+    },
+    {
+      "id": "bhin-21-032",
+      "label": "BHIN-21-032",
+      "sub": "County of Responsibility and Reimbursement for… · superseded · 2021-07-08"
+    },
+    {
+      "id": "bhin-21-031",
+      "label": "BHIN-21-031",
+      "sub": "Social Rehabilitation Programs Notification of… · current · 2021-06-29"
+    },
+    {
+      "id": "bhin-21-024",
+      "label": "BHIN-21-024",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · superseded · 2021-05-21"
+    },
+    {
+      "id": "bhin-21-023",
+      "label": "BHIN-21-023",
+      "sub": "& MHSUDS IN 18-011 . 2021 Federal Network Certi… · superseded · 2021-05-24"
+    },
+    {
+      "id": "bhin-21-022",
+      "label": "BHIN-21-022",
+      "sub": "Mental Health Services Act County Population En… · current · 2021-05-18"
+    },
+    {
+      "id": "bhin-21-021",
+      "label": "BHIN-21-021",
+      "sub": "Supersedes MHSUDS IN 16-042 . Drug Medi-Cal Org… · 2 eds · 2016-08-11 – 2021-05-14"
+    },
+    {
+      "id": "bhin-21-020",
+      "label": "BHIN-21-020",
+      "sub": "Drug Medi-Cal Organized Delivery System – Clari… · current · 2021-05-14"
+    },
+    {
+      "id": "bhin-21-019",
+      "label": "BHIN-21-019",
+      "sub": "Drug Medi-Cal Organized Delivery System – Updat… · current · 2021-05-14"
+    },
+    {
+      "id": "bhin-21-015",
+      "label": "BHIN-21-015",
+      "sub": "Mental Health Consumer Perception Survey Data C… · current · 2021-04-21"
+    },
+    {
+      "id": "bhin-21-014",
+      "label": "BHIN-21-014",
+      "sub": "Allocation of Funding for Substance Use Disorde… · current · 2021-04-02"
+    },
+    {
+      "id": "bhin-21-013",
+      "label": "BHIN-21-013",
+      "sub": "Implementation of the Family Urgent Response Sy… · current · 2021-04-15"
+    },
+    {
+      "id": "bhin-21-012",
+      "label": "BHIN-21-012",
+      "sub": "Actions Against Unlicensed Facilities Providing… · current · 2021-03-12"
+    },
+    {
+      "id": "bhin-21-011",
+      "label": "BHIN-21-011",
+      "sub": "County Contracts with Narcotic Treatment Progra… · current · 2021-02-26"
+    },
+    {
+      "id": "bhin-21-010",
+      "label": "BHIN-21-010",
+      "sub": "Fiscal Year 2019-20 Cost Report Policy · superseded · 2021-02-26"
+    },
+    {
+      "id": "bhin-21-008",
+      "label": "BHIN-21-008",
+      "sub": "Federal Out-of-Network Requirements for Mental… · current · 2021-02-19"
+    },
+    {
+      "id": "bhin-21-007",
+      "label": "BHIN-21-007",
+      "sub": "Substance Use Block Grant Funding for HIV Testi… · current · 2021-01-22"
+    },
+    {
+      "id": "bhin-21-006",
+      "label": "BHIN-21-006",
+      "sub": "Fiscal Year 2020-21 Behavioral Health Subaccoun… · current · 2021-01-22"
+    },
+    {
+      "id": "bhin-21-005",
+      "label": "BHIN-21-005",
+      "sub": "Non-Substantive Amendments to Title 22 Regulati… · current · 2021-01-21"
+    },
+    {
+      "id": "bhin-21-004",
+      "label": "BHIN-21-004",
+      "sub": "Adult Residential Treatment Services (ARTS) in… · current · 2021-01-21"
+    },
+    {
+      "id": "bhin-21-003",
+      "label": "BHIN-21-003",
+      "sub": "Supersedes MHSUDS IN 14-004 . Telehealth for as… · 2 eds · 2014-05-30 – 2021-01-11"
+    },
+    {
+      "id": "bhin-21-002",
+      "label": "BHIN-21-002",
+      "sub": "Use of SABG and MHBG Funds for Cost-Sharing Ass… · current · 2021-01-05"
+    },
+    {
+      "id": "bhin-21-001",
+      "label": "BHIN-21-001",
+      "sub": "Updated 8/20/2021: Level of Care Designations/C… · current · 2021-08-20"
+    },
+    {
+      "id": "bhin-20-075",
+      "label": "BHIN-20-075",
+      "sub": "Implementation of Assembly Bill (AB) 1976: Ment… · superseded · 2020-12-29"
+    },
+    {
+      "id": "bhin-20-074e",
+      "label": "BHIN-20-074E",
+      "sub": "Supersedes MHSUDS IN 19-013 . International Cla… · superseded · 2021-08-11"
+    },
+    {
+      "id": "bhin-20-073",
+      "label": "BHIN-20-073",
+      "sub": "Cancellation of the fall 2020 Mental Health Con… · current · 2020-12-23"
+    },
+    {
+      "id": "bhin-20-072",
+      "label": "BHIN-20-072",
+      "sub": "Instructions for Reporting Rates Negotiated for… · current · 2020-12-18"
+    },
+    {
+      "id": "bhin-20-070",
+      "label": "BHIN-20-070",
+      "sub": "Threshold Languages Data · current · 2020-12-14"
+    },
+    {
+      "id": "bhin-20-069",
+      "label": "BHIN-20-069",
+      "sub": "Superseded by BHIN 24-033 . Mental Health Profe… · superseded · 2020-12-11"
+    },
+    {
+      "id": "bhin-20-067",
+      "label": "BHIN-20-067",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · current · 0000-00-00"
+    },
+    {
+      "id": "bhin-20-063",
+      "label": "BHIN-20-063",
+      "sub": "National Provider Identifier: New Validation on… · current · 2020-11-25"
+    },
+    {
+      "id": "bhin-20-062e",
+      "label": "BHIN-20-062E",
+      "sub": "Timely Access Submission Requirements for Menta… · superseded · 2021-01-27"
+    },
+    {
+      "id": "bhin-20-060r",
+      "label": "BHIN-20-060R",
+      "sub": "Co-Practitioner Claim Submission Requirements · current · 2020-10-16"
+    },
+    {
+      "id": "bhin-20-058",
+      "label": "BHIN-20-058",
+      "sub": "Mitigation Strategies for California Behavioral… · current · 2020-10-08"
+    },
+    {
+      "id": "bhin-20-056",
+      "label": "BHIN-20-056",
+      "sub": "Peer Support Services – Funding Sources · superseded · 2020-11-13"
+    },
+    {
+      "id": "bhin-20-055",
+      "label": "BHIN-20-055",
+      "sub": "Disaster Management for Department of Health Ca… · current · 2020-09-24"
+    },
+    {
+      "id": "bhin-20-054",
+      "label": "BHIN-20-054",
+      "sub": "Revised Medication Assisted Treatment Reimburse… · current · 2020-09-23"
+    },
+    {
+      "id": "bhin-20-053",
+      "label": "BHIN-20-053",
+      "sub": "Administrative Day Rate for Fee-For-Service/Med… · current · 2020-09-08"
+    },
+    {
+      "id": "bhin-20-052",
+      "label": "BHIN-20-052",
+      "sub": "Regional Rates for Non-Contract Psychiatric Inp… · current · 2020-09-04"
+    },
+    {
+      "id": "bhin-20-051",
+      "label": "BHIN-20-051",
+      "sub": "Statewide Excessive Heat Alert · current · 2020-09-02"
+    },
+    {
+      "id": "bhin-20-048",
+      "label": "BHIN-20-048",
+      "sub": "Statewide Excessive Heat Alert · current · 0000-00-00"
+    },
+    {
+      "id": "bhin-20-047",
+      "label": "BHIN-20-047",
+      "sub": "Allocation of Funding for Substance Use Disorde… · current · 2020-08-24"
+    },
+    {
+      "id": "bhin-20-045",
+      "label": "BHIN-20-045",
+      "sub": "Mental Health Services Act (MHSA) Annual Progra… · current · 2020-07-24"
+    },
+    {
+      "id": "bhin-20-044",
+      "label": "BHIN-20-044",
+      "sub": "Mental Health Services Act (MHSA) Revenue and E… · current · 2020-07-23"
+    },
+    {
+      "id": "bhin-20-043",
+      "label": "BHIN-20-043",
+      "sub": "Supersedes MHSUDS IN 18-053 . 2020 Internationa… · superseded · 2020-07-08"
+    },
+    {
+      "id": "bhin-20-041",
+      "label": "BHIN-20-041",
+      "sub": "Drug Medi-Cal Organized Delivery System Reimbur… · current · 2020-07-29"
+    },
+    {
+      "id": "bhin-20-040",
+      "label": "BHIN-20-040",
+      "sub": "MHSA-related Flexibilities during the COVID-19… · current · 2020-07-01"
+    },
+    {
+      "id": "bhin-20-039",
+      "label": "BHIN-20-039",
+      "sub": "Approval of Regulations Package 14-026 for Narc… · current · 2020-06-24"
+    },
+    {
+      "id": "bhin-20-038",
+      "label": "BHIN-20-038",
+      "sub": "Mental Health Services Act (MHSA) Allocation an… · current · 2020-07-02"
+    },
+    {
+      "id": "bhin-20-037",
+      "label": "BHIN-20-037",
+      "sub": "Level II Heat Alert Advisory · current · 2020-06-21"
+    },
+    {
+      "id": "bhin-20-036",
+      "label": "BHIN-20-036",
+      "sub": "DHCS-16-009 Mental Health Services Act Fiscal R… · current · 2020-06-19"
+    },
+    {
+      "id": "bhin-20-035",
+      "label": "BHIN-20-035",
+      "sub": "Electronic Signatures During the COVID 19 Publi… · current · 2020-06-19"
+    },
+    {
+      "id": "bhin-20-033",
+      "label": "BHIN-20-033",
+      "sub": "Reimbursement of Specialty Mental Health and Dr… · current · 2020-06-17"
+    },
+    {
+      "id": "bhin-20-031",
+      "label": "BHIN-20-031",
+      "sub": "Specialty Mental Health and Drug Medi-Cal Organ… · current · 2020-06-11"
+    },
+    {
+      "id": "bhin-20-030",
+      "label": "BHIN-20-030",
+      "sub": "Regional Average Rates for Non-Contract Psychia… · current · 2020-06-10"
+    },
+    {
+      "id": "bhin-20-029",
+      "label": "BHIN-20-029",
+      "sub": "Establishing a County Contract Rate in the Shor… · current · 2020-06-10"
+    },
+    {
+      "id": "bhin-20-028",
+      "label": "BHIN-20-028",
+      "sub": "Drug Medi-Cal Reimbursement Rates for Fiscal Ye… · current · 2020-06-10"
+    },
+    {
+      "id": "bhin-20-026",
+      "label": "BHIN-20-026",
+      "sub": "Department of Health Care Services (DHCS) Subst… · current · 2020-05-15"
+    },
+    {
+      "id": "bhin-20-024",
+      "label": "BHIN-20-024",
+      "sub": "Payment/Reimbursement Flexibilities Related to… · current · 2020-04-30"
+    },
+    {
+      "id": "bhin-20-022",
+      "label": "BHIN-20-022",
+      "sub": "Supersedes MHSUDS IN 18-049 . Delegation of Men… · current · 2020-05-26"
+    },
+    {
+      "id": "bhin-20-021",
+      "label": "BHIN-20-021",
+      "sub": "Postponement of the Spring 2020 Mental Health C… · current · 2020-04-21"
+    },
+    {
+      "id": "bhin-20-020",
+      "label": "BHIN-20-020",
+      "sub": "Behavioral Health Cost Rate Policy for Federal… · superseded · 2020-05-22"
+    },
+    {
+      "id": "bhin-20-019",
+      "label": "BHIN-20-019",
+      "sub": "Provision of Community Mental Health Services B… · current · 2020-06-01"
+    },
+    {
+      "id": "bhin-20-018",
+      "label": "BHIN-20-018",
+      "sub": "Supersedes MHSUDS IN 19-007 . Specialty Mental… · current · 2020-05-19"
+    },
+    {
+      "id": "bhin-20-017",
+      "label": "BHIN-20-017",
+      "sub": "Updated 7/8/2021: Flexibility for Alcohol and O… · current · 2021-07-08"
+    },
+    {
+      "id": "bhin-20-016",
+      "label": "BHIN-20-016",
+      "sub": "Updated 7/8/2021: Flexibility for Driving Under… · current · 2021-07-08"
+    },
+    {
+      "id": "bhin-20-015",
+      "label": "BHIN-20-015",
+      "sub": "Updated 7/8/2021: Guidance on available flexibi… · current · 2021-07-08"
+    },
+    {
+      "id": "bhin-20-014",
+      "label": "BHIN-20-014",
+      "sub": "Flexibility for Residential Mental Health Facil… · current · 2021-06-16"
+    },
+    {
+      "id": "bhin-20-012",
+      "label": "BHIN-20-012",
+      "sub": "Supersedes MHSUDS IN 18-011 . 2020 Federal Netw… · superseded · 2020-04-03"
+    },
+    {
+      "id": "bhin-20-008",
+      "label": "BHIN-20-008",
+      "sub": "Supersedes MHSUDS IN 18-008. County responsibil… · current · 2020-03-26"
+    },
+    {
+      "id": "bhin-20-006",
+      "label": "BHIN-20-006",
+      "sub": "Updates to Alcohol and/or Other Drug (AOD) Prog… · current · 2020-02-12"
+    },
+    {
+      "id": "bhin-20-005",
+      "label": "BHIN-20-005",
+      "sub": "Statewide Criteria for Mental Health Program Ap… · current · 2020-02-28"
+    },
+    {
+      "id": "bhin-20-004",
+      "label": "BHIN-20-004",
+      "sub": "Updates to optional forms relevant to involunta… · current · 2020-02-04"
+    },
+    {
+      "id": "bhin-20-003",
+      "label": "BHIN-20-003",
+      "sub": "Pediatric Symptom Checklist (PSC-35) and the Ch… · current · 2020-01-22"
+    },
+    {
+      "id": "bhin-20-002",
+      "label": "BHIN-20-002",
+      "sub": "Mental Health Plan Claiming for Specialty Menta… · current · 2020-01-07"
+    },
+    {
+      "id": "bhin-20-001",
+      "label": "BHIN-20-001",
+      "sub": "Implementation of Assembly Bill (AB) 919 · current · 2020-01-08"
+    },
+    {
+      "id": "bhin-19-053",
+      "label": "BHIN-19-053",
+      "sub": "Assembly Bill 2083 (2018) Memorandum of Underst… · current · 2019-12-13"
+    },
+    {
+      "id": "bhin-19-051",
+      "label": "BHIN-19-051",
+      "sub": "Client Services Information (CSI) Assessment Re… · current · 2019-12-11"
+    },
+    {
+      "id": "bhin-19-050",
+      "label": "BHIN-19-050",
+      "sub": "Rewrite of the Drug and Alcohol Treatment Acces… · current · 2019-11-15"
+    },
+    {
+      "id": "bhin-19-049",
+      "label": "BHIN-19-049",
+      "sub": "Centers for Medicare and Medicaid Services (CMS… · current · 2019-11-07"
+    },
+    {
+      "id": "bhin-19-047",
+      "label": "BHIN-19-047",
+      "sub": "Mental Health Services Act: Release of Unencumb… · current · 2019-11-04"
+    },
+    {
+      "id": "bhin-19-046",
+      "label": "BHIN-19-046",
+      "sub": "Mental Health Services Act (MHSA) County Popula… · current · 2019-10-03"
+    },
+    {
+      "id": "bhin-19-042",
+      "label": "BHIN-19-042",
+      "sub": "Mental Health Services Act (MHSA) Program Revie… · current · 2019-09-19"
+    },
+    {
+      "id": "bhin-19-039",
+      "label": "BHIN-19-039",
+      "sub": "Mental Health Services Act (MHSA) Three-year Pr… · current · 2019-09-11"
+    },
+    {
+      "id": "bhin-19-037",
+      "label": "BHIN-19-037",
+      "sub": "MHSA Prudent Reserve Maximum Funding Level Encl… · current · 2019-08-14"
+    },
+    {
+      "id": "bhin-19-033",
+      "label": "BHIN-19-033",
+      "sub": "National Drug Codes for Medication Assisted Tre… · current · 2019-06-25"
+    },
+    {
+      "id": "bhin-19-032",
+      "label": "BHIN-19-032",
+      "sub": "Drug Medi-Cal Organized Delivery System 837 Ins… · current · 2019-06-17"
+    },
+    {
+      "id": "bhin-19-031",
+      "label": "BHIN-19-031",
+      "sub": "Drug Medi-Cal Organized Delivery System Intensi… · current · 2019-06-17"
+    },
+    {
+      "id": "bhin-19-030",
+      "label": "BHIN-19-030",
+      "sub": "Timeline for Mental Health Medi-Cal Administrat… · current · 2019-06-11"
+    },
+    {
+      "id": "bhin-19-024",
+      "label": "BHIN-19-024",
+      "sub": "Federal Out of Network Requirements for Drug Me… · current · 2019-05-08"
+    },
+    {
+      "id": "bhin-19-020",
+      "label": "BHIN-19-020",
+      "sub": "Rewrite of the Online Provider System (OPS) · superseded · 2019-06-25"
+    },
+    {
+      "id": "bhin-19-019",
+      "label": "BHIN-19-019",
+      "sub": "Mental Health Services Act (MHSA): Program Revi… · current · 2019-03-20"
+    },
+    {
+      "id": "bhin-19-018",
+      "label": "BHIN-19-018",
+      "sub": "Superseded by BHIN 21-075 . Supersedes MHSUDS I… · superseded · 2019-03-20"
+    },
+    {
+      "id": "bhin-19-017",
+      "label": "BHIN-19-017",
+      "sub": "Mental Health Services Act (MHSA): Implementati… · current · 2019-03-20"
+    },
+    {
+      "id": "bhin-19-016",
+      "label": "BHIN-19-016",
+      "sub": "Revisions to County-Specific Interim Rates unde… · current · 2019-03-18"
+    },
+    {
+      "id": "bhin-19-014",
+      "label": "BHIN-19-014",
+      "sub": "Supersedes MHSUDS IN 17-006 . Department Approv… · current · 2019-03-11"
+    },
+    {
+      "id": "bhin-19-012",
+      "label": "BHIN-19-012",
+      "sub": "Mental Health Services Act (MHSA) Revenue and E… · current · 2019-03-05"
+    },
+    {
+      "id": "bhin-19-009",
+      "label": "BHIN-19-009",
+      "sub": "Naloxone in Licensed Residential and Certified… · current · 2019-03-05"
+    },
+    {
+      "id": "bhin-19-005",
+      "label": "BHIN-19-005",
+      "sub": "Drug Medi-Cal Narcotic Treatment Program Cost R… · current · 2019-02-05"
+    },
+    {
+      "id": "bhin-19-004",
+      "label": "BHIN-19-004",
+      "sub": "Mental Health Program Approval of Children’s Cr… · current · 2019-01-29"
+    },
+    {
+      "id": "bhin-19-003",
+      "label": "BHIN-19-003",
+      "sub": "Implementation of Assembly Bill 3162 and Senate… · current · 2019-01-29"
+    },
+    {
+      "id": "bhin-19-002",
+      "label": "BHIN-19-002",
+      "sub": "Implementation of Senate Bill 1228 (Chapter 792… · current · 2019-01-29"
+    },
+    {
+      "id": "bhin-18-058",
+      "label": "BHIN-18-058",
+      "sub": "Supersedes MHSUDS IN 16-059 . Substance Abuse P… · current · 2018-12-17"
+    },
+    {
+      "id": "bhin-18-056",
+      "label": "BHIN-18-056",
+      "sub": "Supersedes MHSUDS IN 18-035 . Department of Hea… · current · 2018-11-20"
+    },
+    {
+      "id": "bhin-18-055",
+      "label": "BHIN-18-055",
+      "sub": "Amendment of California Code of Regulation (CCR… · current · 2018-11-02"
+    },
+    {
+      "id": "bhin-18-052",
+      "label": "BHIN-18-052",
+      "sub": "Delay in Short-Doyle Claims Processing for Bupr… · current · 2018-10-25"
+    },
+    {
+      "id": "bhin-18-051",
+      "label": "BHIN-18-051",
+      "sub": "Drug Medi-Cal Organized Delivery System Transit… · current · 2018-10-25"
+    },
+    {
+      "id": "bhin-18-050",
+      "label": "BHIN-18-050",
+      "sub": "Short-Doyle Medi-Cal Claim Adjustment Reason Co… · current · 2018-10-24"
+    },
+    {
+      "id": "bhin-18-048",
+      "label": "BHIN-18-048",
+      "sub": "Early and Periodic Screening, Diagnostic, and T… · current · 2018-10-17"
+    },
+    {
+      "id": "bhin-18-047",
+      "label": "BHIN-18-047",
+      "sub": "Rescinds MHSUDS IN 18-039. Substance Use Disord… · current · 2018-10-11"
+    },
+    {
+      "id": "bhin-18-046",
+      "label": "BHIN-18-046",
+      "sub": "Rescinds MHSUDS IN 17-035. American Society of… · current · 2018-10-01"
+    },
+    {
+      "id": "bhin-18-045",
+      "label": "BHIN-18-045",
+      "sub": "Mental Health Services Act (MHSA) Reporting Vet… · current · 2018-10-01"
+    },
+    {
+      "id": "bhin-18-033",
+      "label": "BHIN-18-033",
+      "sub": "Mental Health Services Act: Implementation of M… · current · 2018-08-01"
+    },
+    {
+      "id": "bhin-18-032",
+      "label": "BHIN-18-032",
+      "sub": "Drug Medi-Cal Organized Delivery System (DMC-OD… · current · 2018-07-25"
+    },
+    {
+      "id": "bhin-18-031",
+      "label": "BHIN-18-031",
+      "sub": "Supersedes MHSUDS IN 16-039 . Incidental Medica… · current · 2018-07-20"
+    },
+    {
+      "id": "bhin-18-030",
+      "label": "BHIN-18-030",
+      "sub": "Processing Split Claims in Short Doyle Medi-Cal… · current · 2018-07-10"
+    },
+    {
+      "id": "bhin-18-029",
+      "label": "BHIN-18-029",
+      "sub": "Clarification Regarding Sharing of Child and Ad… · current · 2018-07-09"
+    },
+    {
+      "id": "bhin-18-027",
+      "label": "BHIN-18-027",
+      "sub": "Presumptive Transfer Policy Guidance Attachment… · current · 2018-06-22"
+    },
+    {
+      "id": "bhin-18-023",
+      "label": "BHIN-18-023",
+      "sub": "Drug Medi-Cal Organized Delivery System Cost Re… · current · 2018-05-25"
+    },
+    {
+      "id": "bhin-18-020",
+      "label": "BHIN-18-020",
+      "sub": "Superseded by BHIN 25-026 . Federal Provider Di… · superseded · 2018-04-24"
+    },
+    {
+      "id": "bhin-18-019",
+      "label": "BHIN-18-019",
+      "sub": "Provider Credentialing and Re-Credentialing for… · current · 2018-04-24"
+    },
+    {
+      "id": "bhin-18-017",
+      "label": "BHIN-18-017",
+      "sub": "Mental Health Plan Claiming for Participation i… · current · 2018-03-14"
+    },
+    {
+      "id": "bhin-18-012",
+      "label": "BHIN-18-012",
+      "sub": "Mental Health Plan Claiming for Eligible Costs… · current · 2018-02-23"
+    },
+    {
+      "id": "bhin-18-011",
+      "label": "BHIN-18-011",
+      "sub": "Federal Network Adequacy Standards for Mental H… · superseded · 2018-02-13"
+    },
+    {
+      "id": "bhin-18-007",
+      "label": "BHIN-18-007",
+      "sub": "Requirements for Implementing the Child and Ado… · current · 2018-01-25"
+    },
+    {
+      "id": "bhin-18-005",
+      "label": "BHIN-18-005",
+      "sub": "Superseded by BHIN 21-075 . Drug Medi-Cal Organ… · superseded · 2018-03-27"
+    },
+    {
+      "id": "bhin-18-003",
+      "label": "BHIN-18-003",
+      "sub": "Senate Bill 75 (Chapter 18, Statutes of 2015) P… · current · 2018-04-30"
+    },
+    {
+      "id": "bhin-18-001",
+      "label": "BHIN-18-001",
+      "sub": "Superseded by BHIN 21-075 . Drug Medi-Cal Organ… · superseded · 2018-01-04"
+    },
+    {
+      "id": "bhin-17-067",
+      "label": "BHIN-17-067",
+      "sub": "Certifying Organization Loss of Accreditation:… · current · 2017-12-04"
+    },
+    {
+      "id": "bhin-17-052",
+      "label": "BHIN-17-052",
+      "sub": "Early and Periodic Screening, Diagnostic and Tr… · current · 2017-11-14"
+    },
+    {
+      "id": "bhin-17-045",
+      "label": "BHIN-17-045",
+      "sub": "Superseded by BHIN 21-075 . Supersedes MHSUDS I… · superseded · 2017-09-14"
+    },
+    {
+      "id": "bhin-17-039",
+      "label": "BHIN-17-039",
+      "sub": "Changing Same Day Billing Requirements for Coun… · current · 2017-08-18"
+    },
+    {
+      "id": "bhin-17-017",
+      "label": "BHIN-17-017",
+      "sub": "Alcohol and/or Other Drug Program Certification… · current · 2017-05-24"
+    },
+    {
+      "id": "bhin-17-008",
+      "label": "BHIN-17-008",
+      "sub": "Superseded by BHIN 21-075 . Peer Support Servic… · superseded · 2017-02-04"
+    },
+    {
+      "id": "bhin-16-064",
+      "label": "BHIN-16-064",
+      "sub": "Carrier and Provider Recoveries and Other Healt… · current · 2016-12-30"
+    },
+    {
+      "id": "bhin-16-061",
+      "label": "BHIN-16-061",
+      "sub": "Clarification on Mental Health Plan Responsibil… · superseded · 2016-12-09"
+    },
+    {
+      "id": "bhin-16-060",
+      "label": "BHIN-16-060",
+      "sub": "California Guidelines for the Use of Psychotrop… · current · 2016-12-01"
+    },
+    {
+      "id": "bhin-16-055",
+      "label": "BHIN-16-055",
+      "sub": "County Inmate Aid Codes (F3, G4, G3, and G4) · current · 2016-11-01"
+    },
+    {
+      "id": "bhin-16-050",
+      "label": "BHIN-16-050",
+      "sub": "Drug Medi-Cal Organized Delivery System Waiver… · current · 2016-10-04"
+    },
+    {
+      "id": "bhin-16-049",
+      "label": "BHIN-16-049",
+      "sub": "Requirements and Guidelines for Creating and Pr… · current · 2016-10-07"
+    },
+    {
+      "id": "bhin-16-048",
+      "label": "BHIN-16-048",
+      "sub": "Superseded by BHIN 21-075 . Medication Assisted… · superseded · 2016-09-27"
+    },
+    {
+      "id": "bhin-16-044",
+      "label": "BHIN-16-044",
+      "sub": "Superseded by BHIN 21-075 . Clarifying The Mean… · superseded · 2016-09-14"
+    },
+    {
+      "id": "bhin-16-042",
+      "label": "BHIN-16-042",
+      "sub": "Superseded by BHIN 21-075 . Residential Treatme… · superseded · 2016-08-11"
+    },
+    {
+      "id": "bhin-16-037",
+      "label": "BHIN-16-037",
+      "sub": "Medically Monitored and Medically Managed Detox… · current · 2016-07-21"
+    },
+    {
+      "id": "bhin-16-034",
+      "label": "BHIN-16-034",
+      "sub": "Mental Health Services Act (MHSA) Use of Funds… · current · 2016-07-20"
+    },
+    {
+      "id": "bhin-16-031e",
+      "label": "BHIN-16-031E",
+      "sub": "Therapeutic Foster Care (TFC) Service Model and… · current · 2016-08-16"
+    },
+    {
+      "id": "bhin-16-030",
+      "label": "BHIN-16-030",
+      "sub": "International Classification of Diseases, Tenth… · 2 eds · 2016-04-26 – 2016-06-29"
+    },
+    {
+      "id": "bhin-16-028",
+      "label": "BHIN-16-028",
+      "sub": "Payment Error Rate Measurement Review and Webin… · current · 2016-06-28"
+    },
+    {
+      "id": "bhin-16-023",
+      "label": "BHIN-16-023",
+      "sub": "Drug Medi-Cal Claims Adjudication and Certified… · current · 2016-08-04"
+    },
+    {
+      "id": "bhin-16-019",
+      "label": "BHIN-16-019",
+      "sub": "Allocation of Funding for Substance Use Disorde… · current · 2016-05-05"
+    },
+    {
+      "id": "bhin-16-016",
+      "label": "BHIN-16-016",
+      "sub": "International Classification of Diseases, Tenth… · superseded · 2016-04-26"
+    },
+    {
+      "id": "bhin-16-009",
+      "label": "BHIN-16-009",
+      "sub": "State General Fund Quarterly Claiming Process f… · current · 2016-03-17"
+    },
+    {
+      "id": "bhin-16-008",
+      "label": "BHIN-16-008",
+      "sub": "Elimination of the Other Health Coverage Edit i… · current · 2016-02-16"
+    },
+    {
+      "id": "bhin-16-006",
+      "label": "BHIN-16-006",
+      "sub": "Drug Medi-Cal Organized Delivery System Waiver… · current · 2016-02-05"
+    },
+    {
+      "id": "bhin-16-005",
+      "label": "BHIN-16-005",
+      "sub": "Superseded by BHIN 21-075 . Drug Medi-Cal Organ… · superseded · 2016-02-17"
+    },
+    {
+      "id": "bhin-15-055",
+      "label": "BHIN-15-055",
+      "sub": "Electronic Funds Transfer Enrollment Process an… · current · 2015-12-30"
+    },
+    {
+      "id": "bhin-15-049",
+      "label": "BHIN-15-049",
+      "sub": "Mental Health Services Act: Methodology For Dis… · current · 2015-10-21"
+    },
+    {
+      "id": "bhin-15-035",
+      "label": "BHIN-15-035",
+      "sub": "American Society of Addiction Medicine (ASAM) D… · current · 2015-08-26"
+    },
+    {
+      "id": "bhin-15-030",
+      "label": "BHIN-15-030",
+      "sub": "International Classification Of Diseases, Tenth… · current · 2015-07-31"
+    },
+    {
+      "id": "bhin-15-024",
+      "label": "BHIN-15-024",
+      "sub": "Medi-Cal Discount Methodology Requirement for M… · current · 2015-06-12"
+    },
+    {
+      "id": "bhin-15-019",
+      "label": "BHIN-15-019",
+      "sub": "Revised Certified Public Expenditure (CPE) Subm… · current · 2015-05-26"
+    },
+    {
+      "id": "bhin-15-018",
+      "label": "BHIN-15-018",
+      "sub": "Superseded by MHSUDS IN 15-041 . Short-Doyle/Me… · superseded · 2015-07-09"
+    },
+    {
+      "id": "bhin-15-013",
+      "label": "BHIN-15-013",
+      "sub": "Info Notice for the Consumer Perception Survey… · current · 2015-04-06"
+    },
+    {
+      "id": "bhin-15-010",
+      "label": "BHIN-15-010",
+      "sub": "Substance Use Disorder (SUD) Resource Center Se… · current · 2015-02-27"
+    },
+    {
+      "id": "bhin-15-008",
+      "label": "BHIN-15-008",
+      "sub": "Reporting and Claiming for Beneficiaries in Ins… · current · 2015-02-20"
+    },
+    {
+      "id": "bhin-15-006",
+      "label": "BHIN-15-006",
+      "sub": "New Residential License and Outpatient Certific… · current · 2015-05-08"
+    },
+    {
+      "id": "bhin-15-003",
+      "label": "BHIN-15-003",
+      "sub": "Transition to International Classification of D… · current · 2015-01-08"
+    },
+    {
+      "id": "bhin-15-001",
+      "label": "BHIN-15-001",
+      "sub": "Claiming Drug Medi-Cal Services for Beneficiari… · current · 2015-01-07"
+    },
+    {
+      "id": "bhin-14-022",
+      "label": "BHIN-14-022",
+      "sub": "Increased Assessment of Fees for Licensure and… · superseded · 2014-07-16"
+    },
+    {
+      "id": "bhin-14-020",
+      "label": "BHIN-14-020",
+      "sub": "New Outpatient Medi-Cal Mental Health Services… · current · 2014-05-30"
+    },
+    {
+      "id": "bhin-14-012",
+      "label": "BHIN-14-012",
+      "sub": "Updated 4/4/2014: Alcohol and/or Drug Residenti… · current · 2014-04-04"
+    },
+    {
+      "id": "bhin-14-006",
+      "label": "BHIN-14-006",
+      "sub": "DUI Program Enrollment · current · 2014-03-03"
+    },
+    {
+      "id": "bhin-14-004",
+      "label": "BHIN-14-004",
+      "sub": "Superseded by BHIN 21-003 .Notification of Amen… · superseded · 2014-05-30"
     }
   ]
 }

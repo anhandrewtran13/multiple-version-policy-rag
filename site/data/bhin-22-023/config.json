@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-023": "/files/bhin/BHIN-22-023-V.22.23.0-20220511.pdf"
+  },
+  "dates": {
+    "BHIN-22-023": "2022-05-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-023: Liability Insurance Requirement for Licensed Residential Substance Use…",
+  "topic": "Liability Insurance Requirement for Licensed Residential Substance Use…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-023",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-023",
+    "BHIN-22-023"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

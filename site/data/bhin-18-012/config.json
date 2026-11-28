@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-012": "/files/bhin/BHIN-18-012-V.18.12.0-20180223.pdf"
+  },
+  "dates": {
+    "BHIN-18-012": "2018-02-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-012: Mental Health Plan Claiming for Eligible Costs Related to New Federal M…",
+  "topic": "Mental Health Plan Claiming for Eligible Costs Related to New Federal M…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-012",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-012",
+    "BHIN-18-012"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

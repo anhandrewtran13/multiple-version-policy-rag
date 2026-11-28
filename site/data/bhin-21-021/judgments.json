@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-16-042|BHIN-21-021": {
+    "level": "Substantive",
+    "why": "Complete rewrite of purpose. Original described coverage for residential treatment services ASAM levels 3.1, 3.3, and 3.5 under DMC-ODS Pilot Program. New version only mentions 'California's Advancing and Innovating Medi-Cal (CalAIM)' with no detail on services or levels, representing a fundamental shift in program context and scope.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-16-042|BHIN-21-021": {
+    "level": "Substantive",
+    "why": "Complete replacement. Original detailed residential treatment authorization limits (90 days adults, 30 days adolescents, two non-continuous regimens per year, extension rules, EPSDT mandate). New version describes DMC-ODS waiver history (CMS approval 8/13/2015, Medi-Cal 2020 1115 waiver, extension to 12/31/2021, retroactive changes to 1/1/2021, new waiver through 12/2026), fundamentally changing content from service limits to waiver timeline.",
+    "areas": []
+  },
+  "notice/DISCUSSION|BHIN-16-042|BHIN-21-021": {
+    "level": "Substantive",
+    "why": "Entire section removed. Original contained key policy: DHCS maintained two-episode limit per 12-month period after data review, counties must track non-continuous stays, DHCS monitors compliance, beneficiaries moving counties get fresh two-stay limit per county plan (per MEDS file). Removal eliminates specific operational requirements and monitoring procedures for residential treatment episodes.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-16-042|BHIN-21-021": {
+    "level": "Substantive",
+    "why": "Added entire policy section removing the annual reimbursement limitation of two noncontinuous residential stays per year for DMC-ODS. Length of stay now determined by LPHA based on medical necessity, with statewide goal of 30 days or less average. Effective January 1, 2021 per CMS approval March 17, 2021. Counties must adhere to DHCS length of stay monitoring requirements.",
+    "areas": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-25-031": "/files/bhin/BHIN-25-031-V.25.31.0-20250916.pdf"
+  },
+  "dates": {
+    "BHIN-25-031": "2025-09-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-031: ACL 25-52 BHIN 25-031 Quality Assessment Quality Assessment Report Qual…",
+  "topic": "ACL 25-52 BHIN 25-031 Quality Assessment Quality Assessment Report Qual…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-25-031",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-25-031",
+    "BHIN-25-031"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,32 @@
+{
+  "notice/PURPOSE|BHIN-23-024|BHIN-24-026": {
+    "level": "Minor",
+    "why": "Removed reference to 'Health Plan of California Regional Model (Plans)' and simplified to 'California Regional Model Plans' with added period. No change to requirements or policy, only wording cleanup.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-024|BHIN-24-026": {
+    "level": "Substantive",
+    "why": "Changed from specific EQRO vendor 'Behavioral Health Concepts, Inc. (BHC)' to generic 'third-party organization designated as the External Quality Review Organization.' Changed 'plans' to 'counties' and 'DMC-ODS counties' throughout, affecting who is subject to requirements. Updated header from 'BHIN 23-024 Page 2 June 28, 2023' to 'BHIN 24-026 Page 2 July 8, 2024.' Minor wording edits to organization names.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-024|BHIN-24-026": {
+    "level": "Substantive",
+    "why": "Changed survey collection dates from October 16-20, 2023 to October 21-25, 2024. Changed paper form submission deadline from November 10, 2023 to November 15, 2024. Changed 'Plans shall' to 'DMC-ODS counties shall' affecting who must comply. Changed 'BHC' to 'the EQRO' for who assesses satisfaction. Changed 'annual EQRO review' to 'annual EQR review.' Updated header to BHIN 24-026 July 8, 2024.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-24-026|BHIN-25-025": {
+    "level": "Minor",
+    "why": "Added the word 'Health Plan of' before 'California Regional Model Plans' in the purpose statement. This is a minor wording clarification that does not change any substantive requirement, deadline, or policy.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-24-026|BHIN-25-025": {
+    "level": "Minor",
+    "why": "Removed two paragraphs describing the development history of the TPS surveys (UCLA development based on San Francisco County survey for adults, LA County survey for youth, stakeholder consultation). Updated notice header from 'BHIN 24-026 Page 2 July 8, 2024' to 'BHIN 25-025 Page 2 June 27, 2025'. No policy or requirement changes.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-24-026|BHIN-25-025": {
+    "level": "Substantive",
+    "why": "Changed survey collection dates from October 21-25, 2024 to October 20-24, 2025. Changed paper form submission deadline from Friday, November 15, 2024 to Friday, November 21, 2025. These are substantive deadline changes affecting when counties must complete required activities. Also removed notice header reference and minor capitalization change ('Original Signed' to 'Original signed').",
+    "areas": []
+  }
+}

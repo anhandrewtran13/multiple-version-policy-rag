@@ -1,0 +1,42 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-020": "/files/bhin/BHIN-19-020-V.19.20.0-20190625.pdf",
+    "BHIN-20-062E": "/files/bhin/BHIN-20-062E-V.20.62.0-20210127.pdf",
+    "BHIN-23-060": "/files/bhin/BHIN-23-060-V.23.60.0-20231102.pdf"
+  },
+  "dates": {
+    "BHIN-19-020": "2019-06-25",
+    "BHIN-20-062E": "2021-01-27",
+    "BHIN-23-060": "2023-11-02"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-060: Supersedes MHSUDS IN 20-062 and BHIN 20-062E . Timely Access Submission…",
+  "topic": "Supersedes MHSUDS IN 20-062 and BHIN 20-062E . Timely Access Submission…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-060",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-20-062E",
+    "BHIN-23-060"
+  ],
+  "quick": [
+    [
+      "BHIN-20-062E",
+      "BHIN-23-060",
+      "BHIN-20-062E to BHIN-23-060"
+    ],
+    [
+      "BHIN-19-020",
+      "BHIN-23-060",
+      "BHIN-19-020 to BHIN-23-060"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

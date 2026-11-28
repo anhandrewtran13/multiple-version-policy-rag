@@ -11,9 +11,14 @@ from document_rag.config import (
 from document_rag.models import ApiModels, parse_generated_json
 from document_rag.ingest import chunks_for_page
 from document_rag.retrieve import overlaps
-from document_rag.sections import compare_sections, split_sections
+from document_rag.sections import compare_sections, split_bhin_sections, split_sections
 from document_rag.summarize import pack_pages
-from document_rag.versions import annotate_versions, parse_filename, scope_for_question
+from document_rag.versions import (
+    annotate_versions,
+    apply_bhin_supersession,
+    parse_filename,
+    scope_for_question,
+)
 
 
 def test_versioned_filenames_mark_only_the_newest_as_latest():
@@ -32,6 +37,51 @@ def test_versioned_filenames_mark_only_the_newest_as_latest():
     latest = {doc["version"]: doc["is_latest"] for doc in documents}
     assert latest == {"1.3.0": 0, "1.4.0": 0, "1.5.0": 1}
     assert documents[0]["family"] == "Manual"
+
+
+def test_parse_page1_reads_supersedes_after_notice_no_abbreviation():
+    from bhin_supersession import parse_page1
+
+    text = (
+        "Behavioral Health Information Notice No.:  23-025\n"
+        "Supersedes Behavioral Health Information Notice No.:  22-064\n"
+        "TO: California Alliance of Child and Family Services\n"
+    )
+    parsed = parse_page1(text)
+    assert parsed["pdf_id"] == "23-025"
+    assert parsed["pdf_supersedes"] == ["22-064"]
+
+
+def test_bhin_supersession_marks_replaced_notices_not_latest(tmp_path):
+    (tmp_path / "supersession.json").write_text(
+        """
+        {
+          "notices": [
+            {"id": "24-047", "catalog_id": "BHIN-24-047", "status": "current"},
+            {"id": "20-020", "catalog_id": "BHIN-20-020", "status": "superseded"}
+          ]
+        }
+        """,
+        encoding="utf-8",
+    )
+    documents = annotate_versions(
+        [
+            {
+                "id": "a",
+                "title": "a",
+                "filename": "BHIN-24-047-V.24.47.0-20241230.pdf",
+            },
+            {
+                "id": "b",
+                "title": "b",
+                "filename": "BHIN-20-020-V.20.20.0-20200522.pdf",
+            },
+        ]
+    )
+    apply_bhin_supersession(documents, tmp_path)
+    by_file = {doc["filename"]: doc for doc in documents}
+    assert by_file["BHIN-24-047-V.24.47.0-20241230.pdf"]["is_latest"] == 1
+    assert by_file["BHIN-20-020-V.20.20.0-20200522.pdf"]["is_latest"] == 0
 
 
 def test_questions_default_to_the_latest_version_or_change_notes():
@@ -73,6 +123,35 @@ def test_section_diff_ignores_unchanged_text_and_page_shifts():
         [{"page": 12, "text": "2029 County Integrated Plan\nDue in June.\nB.3 Eligible Populations\nAdults are eligible."}]
     )
     assert [section["section_id"] for section in years] == ["B.3"]
+
+
+def test_bhin_sections_split_on_purpose_background_policy():
+    sections = split_bhin_sections(
+        [
+            {
+                "page": 1,
+                "text": (
+                    "PURPOSE: Tell counties about fees.\n"
+                    "BACKGROUND:\nFees rose last year.\n"
+                    "POLICY:\nFees increase fifteen percent."
+                ),
+            }
+        ]
+    )
+    assert [section["section_id"] for section in sections] == [
+        "PURPOSE",
+        "BACKGROUND",
+        "POLICY",
+    ]
+    assert "fifteen percent" in sections[2]["text"]
+    left = split_bhin_sections(
+        [{"page": 1, "text": "PURPOSE:\nOld.\nPOLICY:\nFee is 20%.\n"}]
+    )
+    right = split_bhin_sections(
+        [{"page": 1, "text": "PURPOSE:\nOld.\nPOLICY:\nFee is 15%.\n"}]
+    )
+    changes = {item["section_id"]: item["change"] for item in compare_sections(left, right)}
+    assert changes == {"POLICY": "modified"}
 
 
 def test_chunks_stay_within_embedding_budget():

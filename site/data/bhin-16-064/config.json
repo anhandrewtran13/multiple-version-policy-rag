@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-064": "/files/bhin/BHIN-16-064-V.16.64.0-20161230.pdf"
+  },
+  "dates": {
+    "BHIN-16-064": "2016-12-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-064: Carrier and Provider Recoveries and Other Health Coverage Codes",
+  "topic": "Carrier and Provider Recoveries and Other Health Coverage Codes",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-064",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-064",
+    "BHIN-16-064"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

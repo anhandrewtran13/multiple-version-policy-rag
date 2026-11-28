@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-034": "/files/bhin/BHIN-16-034-V.16.34.0-20160720.pdf"
+  },
+  "dates": {
+    "BHIN-16-034": "2016-07-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-034: Mental Health Services Act (MHSA) Use of Funds for Crisis Services",
+  "topic": "Mental Health Services Act (MHSA) Use of Funds for Crisis Services",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-034",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-034",
+    "BHIN-16-034"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

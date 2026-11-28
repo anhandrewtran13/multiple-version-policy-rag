@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-037": "/files/bhin/BHIN-21-037-V.21.37.0-20210709.pdf"
+  },
+  "dates": {
+    "BHIN-21-037": "2021-07-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-037: Application for Renewal of Special Treatment Program Approval DHCS 1731…",
+  "topic": "Application for Renewal of Special Treatment Program Approval DHCS 1731…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-037",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-037",
+    "BHIN-21-037"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

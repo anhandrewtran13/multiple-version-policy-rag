@@ -1,0 +1,62 @@
+{
+  "notice/PURPOSE|BHIN-22-050|BHIN-23-005": {
+    "level": "Substantive",
+    "why": "Changed from generic 'deliverable submission deadlines' to specific 'March 2023, September 2023 and March 2024 deliverable submission deadlines.' Removed reference to enclosed reporting templates. Specifies exact reporting periods affected, which impacts what entities must submit and when.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-050|BHIN-23-005": {
+    "level": "Minor",
+    "why": "Added cross-references to additional BHINs: 21-071, 21-073, 22-019 (listed twice), 22-011, 22-050, and 23-001. These are citation updates only with no policy change to requirements or processes.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-050|BHIN-23-005": {
+    "level": "Substantive",
+    "why": "Added 'Department of Health Care Services (DHCS)' for clarity. Changed approval standard from 'approved and determined compliance' to 'determined that submissions are complete and compliant...and has approved.' Added new sentence specifying this BHIN 'extends the deadlines for select deliverables' for March 2023, Sept 2023, March 2024 periods—a deadline change.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-050|BHIN-23-005": {
+    "level": "Substantive",
+    "why": "Complete change in deadlines and deliverables. BHIN-22-050 extended Sept 30, 2022 deadlines to March 1, 2023 for Milestones 1a/1b/1c/2a/2b/2d. BHIN-23-005 extends different deliverables: Milestone 1c to May 1, 2023; Milestones 3a/3b/3d to Sept 30, 2023 or March 1, 2024. New template requirement added. Incentive payment allocation impacts changed (Table 3 referenced). Different reporting periods affected.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-005|BHIN-23-035": {
+    "level": "Substantive",
+    "why": "Changed scope from three reporting periods (March 2023, September 2023, March 2024) to only two reporting periods (March 2023 and September 2023). Removed March 2024 deliverable deadline entirely, affecting which deadlines and requirements apply to participating entities.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-23-005|BHIN-23-035": {
+    "level": "Minor",
+    "why": "Updated cross-references: removed BHIN 21-074, BHIN 22-050, and duplicate BHIN 22-019; added BHIN 22-065. Also removed duplicate citation of section 14184.405(a). These are reference updates without policy changes.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-005|BHIN-23-035": {
+    "level": "Substantive",
+    "why": "Changed from three reporting periods (March 2023, September 2023, March 2024) to two (March 2023, September 2023). Narrowed March 2023 scope to Milestone 1c only. Removed language about extending deadlines for select deliverables. Changed 'requested documentation' and 'calendar date' wording, but core change is reporting period scope.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-005|BHIN-23-035": {
+    "level": "Substantive",
+    "why": "Multiple deadline changes: Milestone 1c P&Ps moved from 03/01/2023 to 05/01/2023 then to 08/15/2023 with attestation by 05/05/2023; Milestone 3a DxF DSA from 03/01/2023 to 09/30/2023; Milestone 3b FHIR attestation from 03/01/2023 to 09/30/2023, FHIR log from 09/30/2023 to 03/01/2024; Milestone 3d narratives from 03/01/2023 to 09/30/2023 and 09/30/2023 to 03/01/2024. Added penalty: DHCS may reduce Sept 2023 payment if Milestone 1c not met. Added specific claim requirements for Milestone 1a (at le",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-035|BHIN-24-006": {
+    "level": "Substantive",
+    "why": "Changed reporting period from March 2023 and September 2023 to March 2024. Removed reference to updating submission deadlines, now only clarifies reporting requirements. This changes the effective timeframe and scope of requirements.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-23-035|BHIN-24-006": {
+    "level": "Minor",
+    "why": "Updated cross-references by removing BHIN 21-071, BHIN 21-073, BHIN 22-011, BHIN 22-019, BHIN 22-065, and BHIN 23-001, while adding BHIN 23-032. No substantive policy change, only reference list updates.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-035|BHIN-24-006": {
+    "level": "Substantive",
+    "why": "Changed reporting period from March 2023 (Milestone 1c only) and September 2023 to March 2024. Removed reference to updating deliverable submission deadlines. Added full program name 'Behavioral Health Quality Improvement Program (BHQIP)' and expanded 'DHCS' to 'Department of Health Care Services'. Changed which reporting periods are covered.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-035|BHIN-24-006": {
+    "level": "Substantive",
+    "why": "Changed from March 2023 to March 2024 reporting period with new deadline March 1, 2024. Milestone 1c (IGT P&Ps, August 15, 2023 deadline) replaced by Milestone 3b (Interoperability API Utilization Metrics Survey) and Milestone 3d (FUA, FUM, POD quality measures narratives). Deliverable requirements changed from claims submission/attestations to survey and quality improvement narratives. Baseline performance rates for FUA, FUM, POD not required for March 1, 2024 submission.",
+    "areas": []
+  }
+}

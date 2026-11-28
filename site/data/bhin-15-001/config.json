@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-001": "/files/bhin/BHIN-15-001-V.15.1.0-20150107.pdf"
+  },
+  "dates": {
+    "BHIN-15-001": "2015-01-07"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-001: Claiming Drug Medi-Cal Services for Beneficiaries with Medicare Advanta…",
+  "topic": "Claiming Drug Medi-Cal Services for Beneficiaries with Medicare Advanta…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-001",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-001",
+    "BHIN-15-001"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

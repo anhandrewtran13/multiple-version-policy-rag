@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-041": "/files/bhin/BHIN-21-041-V.21.41.0-20210722.pdf"
+  },
+  "dates": {
+    "BHIN-21-041": "2021-07-22"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-041: Medi-Cal Peer Support Specialist Certification Program Implementation",
+  "topic": "Medi-Cal Peer Support Specialist Certification Program Implementation",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-041",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-041",
+    "BHIN-21-041"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-033": "/files/bhin/BHIN-19-033-V.19.33.0-20190625.pdf"
+  },
+  "dates": {
+    "BHIN-19-033": "2019-06-25"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-033: National Drug Codes for Medication Assisted Treatment Services in Drug…",
+  "topic": "National Drug Codes for Medication Assisted Treatment Services in Drug…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-033",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-033",
+    "BHIN-19-033"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-045": "/files/bhin/BHIN-22-045-V.22.45.0-20220819.pdf",
+    "BHIN-25-023": "/files/bhin/BHIN-25-023-V.25.23.0-20250610.pdf"
+  },
+  "dates": {
+    "BHIN-22-045": "2022-08-19",
+    "BHIN-25-023": "2025-06-10"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-023: Enforcement Actions: Administrative and Monetary Sanctions and Contract…",
+  "topic": "Enforcement Actions: Administrative and Monetary Sanctions and Contract…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-25-023",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-045",
+    "BHIN-25-023"
+  ],
+  "quick": [
+    [
+      "BHIN-22-045",
+      "BHIN-25-023",
+      "BHIN-22-045 to BHIN-25-023"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

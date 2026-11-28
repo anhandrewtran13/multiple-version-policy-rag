@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-007": "/files/bhin/BHIN-21-007-V.21.7.0-20210122.pdf"
+  },
+  "dates": {
+    "BHIN-21-007": "2021-01-22"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-007: Substance Use Block Grant Funding for HIV Testing and Early Interventio…",
+  "topic": "Substance Use Block Grant Funding for HIV Testing and Early Interventio…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-007",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-007",
+    "BHIN-21-007"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

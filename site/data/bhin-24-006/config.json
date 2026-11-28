@@ -1,0 +1,44 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-050": "/files/bhin/BHIN-22-050-V.22.50.0-20220921.pdf",
+    "BHIN-23-005": "/files/bhin/BHIN-23-005-V.23.5.0-20230217.pdf",
+    "BHIN-23-035": "/files/bhin/BHIN-23-035-V.23.35.0-20230811.pdf",
+    "BHIN-24-006": "/files/bhin/BHIN-24-006-V.24.6.0-20240112.pdf"
+  },
+  "dates": {
+    "BHIN-22-050": "2022-09-21",
+    "BHIN-23-005": "2023-02-17",
+    "BHIN-23-035": "2023-08-11",
+    "BHIN-24-006": "2024-01-12"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-006: Updated guidance for the California Advancing and Innovating Medi-Cal I…",
+  "topic": "Updated guidance for the California Advancing and Innovating Medi-Cal I…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-24-006",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-23-035",
+    "BHIN-24-006"
+  ],
+  "quick": [
+    [
+      "BHIN-23-035",
+      "BHIN-24-006",
+      "BHIN-23-035 to BHIN-24-006"
+    ],
+    [
+      "BHIN-22-050",
+      "BHIN-24-006",
+      "BHIN-22-050 to BHIN-24-006"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

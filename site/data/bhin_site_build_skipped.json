@@ -1,0 +1,213 @@
+[
+  {
+    "current": "97-002",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "94-017",
+      "97-002"
+    ],
+    "found": 0
+  },
+  {
+    "current": "25-014",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "18-010E"
+    ],
+    "found": 1
+  },
+  {
+    "current": "25-001",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "10-008"
+    ],
+    "found": 1
+  },
+  {
+    "current": "24-041",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "23-052"
+    ],
+    "found": 1
+  },
+  {
+    "current": "24-025",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "19-041"
+    ],
+    "found": 1
+  },
+  {
+    "current": "22-053",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "20-065"
+    ],
+    "found": 1
+  },
+  {
+    "current": "22-029",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "99-014"
+    ],
+    "found": 1
+  },
+  {
+    "current": "22-003",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "16-063"
+    ],
+    "found": 1
+  },
+  {
+    "current": "21-046",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "20-009"
+    ],
+    "found": 1
+  },
+  {
+    "current": "21-034",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "15-015"
+    ],
+    "found": 1
+  },
+  {
+    "current": "21-020",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-034"
+    ],
+    "found": 1
+  },
+  {
+    "current": "20-070",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "13-009"
+    ],
+    "found": 1
+  },
+  {
+    "current": "20-022",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "18-049"
+    ],
+    "found": 1
+  },
+  {
+    "current": "20-018",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "19-007"
+    ],
+    "found": 1
+  },
+  {
+    "current": "20-008",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "18-008"
+    ],
+    "found": 1
+  },
+  {
+    "current": "20-005",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-016"
+    ],
+    "found": 1
+  },
+  {
+    "current": "19-009",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-048"
+    ],
+    "found": 1
+  },
+  {
+    "current": "18-058",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "16-059"
+    ],
+    "found": 1
+  },
+  {
+    "current": "18-056",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "18-035"
+    ],
+    "found": 1
+  },
+  {
+    "current": "18-046",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-035"
+    ],
+    "found": 1
+  },
+  {
+    "current": "18-031",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "16-039"
+    ],
+    "found": 1
+  },
+  {
+    "current": "18-017",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-016"
+    ],
+    "found": 1
+  },
+  {
+    "current": "17-067",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-006"
+    ],
+    "found": 1
+  },
+  {
+    "current": "17-039",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "17-023"
+    ],
+    "found": 1
+  },
+  {
+    "current": "12-010",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "00-033",
+      "12-010"
+    ],
+    "found": 0
+  },
+  {
+    "current": "00-002",
+    "reason": "insufficient PDFs for chain",
+    "missing": [
+      "99-008",
+      "00-002"
+    ],
+    "found": 0
+  }
+]

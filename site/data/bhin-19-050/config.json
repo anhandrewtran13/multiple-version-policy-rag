@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-050": "/files/bhin/BHIN-19-050-V.19.50.0-20191115.pdf"
+  },
+  "dates": {
+    "BHIN-19-050": "2019-11-15"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-050: Rewrite of the Drug and Alcohol Treatment Access Report",
+  "topic": "Rewrite of the Drug and Alcohol Treatment Access Report",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-050",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-050",
+    "BHIN-19-050"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

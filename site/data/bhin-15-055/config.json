@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-055": "/files/bhin/BHIN-15-055-V.15.55.0-20151230.pdf"
+  },
+  "dates": {
+    "BHIN-15-055": "2015-12-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-055: Electronic Funds Transfer Enrollment Process and Health Care Claim Paym…",
+  "topic": "Electronic Funds Transfer Enrollment Process and Health Care Claim Paym…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-055",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-055",
+    "BHIN-15-055"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-001": "/files/bhin/BHIN-20-001-V.20.1.0-20200108.pdf"
+  },
+  "dates": {
+    "BHIN-20-001": "2020-01-08"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-001: Implementation of Assembly Bill (AB) 919",
+  "topic": "Implementation of Assembly Bill (AB) 919",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-001",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-001",
+    "BHIN-20-001"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-061": "/files/bhin/BHIN-21-061-V.21.61.0-20210930.pdf"
+  },
+  "dates": {
+    "BHIN-21-061": "2021-09-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-061: FFPSA Part IV Aftercare Requirements Attachment A Wraparound County Pla…",
+  "topic": "FFPSA Part IV Aftercare Requirements Attachment A Wraparound County Pla…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-061",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-061",
+    "BHIN-21-061"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

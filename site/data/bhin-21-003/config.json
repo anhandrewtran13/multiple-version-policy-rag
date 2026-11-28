@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-14-004": "/files/bhin/BHIN-14-004-V.14.4.0-20140530.pdf",
+    "BHIN-21-003": "/files/bhin/BHIN-21-003-V.21.3.0-20210111.pdf"
+  },
+  "dates": {
+    "BHIN-14-004": "2014-05-30",
+    "BHIN-21-003": "2021-01-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-003: Supersedes MHSUDS IN 14-004 . Telehealth for assessment of 72-hour invo…",
+  "topic": "Supersedes MHSUDS IN 14-004 . Telehealth for assessment of 72-hour invo…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-21-003",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-14-004",
+    "BHIN-21-003"
+  ],
+  "quick": [
+    [
+      "BHIN-14-004",
+      "BHIN-21-003",
+      "BHIN-14-004 to BHIN-21-003"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

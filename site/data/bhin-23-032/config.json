@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-032": "/files/bhin/BHIN-23-032-V.23.32.0-20230727.pdf"
+  },
+  "dates": {
+    "BHIN-23-032": "2023-07-27"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-032: Interoperability and Patient Access Final Rule Compliance Monitoring Pr…",
+  "topic": "Interoperability and Patient Access Final Rule Compliance Monitoring Pr…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-032",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-032",
+    "BHIN-23-032"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-050": "/files/bhin/BHIN-18-050-V.18.50.0-20181024.pdf"
+  },
+  "dates": {
+    "BHIN-18-050": "2018-10-24"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-050: Short-Doyle Medi-Cal Claim Adjustment Reason Code and Remittance Advice…",
+  "topic": "Short-Doyle Medi-Cal Claim Adjustment Reason Code and Remittance Advice…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-050",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-050",
+    "BHIN-18-050"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

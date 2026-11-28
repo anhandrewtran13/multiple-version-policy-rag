@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-031": "/files/bhin/BHIN-22-031-V.22.31.0-20220523.pdf"
+  },
+  "dates": {
+    "BHIN-22-031": "2022-05-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-031: Transportation for beneficiaries receiving behavioral health residentia…",
+  "topic": "Transportation for beneficiaries receiving behavioral health residentia…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-031",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-031",
+    "BHIN-22-031"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

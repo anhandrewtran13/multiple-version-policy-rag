@@ -5,6 +5,20 @@ import re
 HEADING = re.compile(
     r"(?m)^(?P<id>(?:\d{1,2}|[A-Z])(?:\.\d+)*)\.?[ \t]+(?P<title>[A-Z][A-Za-z0-9,&'’/\-(): ]{1,160})\s*$"
 )
+# BHIN notices use PURPOSE / BACKGROUND / POLICY (and similar) labels.
+BHIN_HEADING = re.compile(
+    r"(?m)^(?P<title>"
+    r"(?:PURPOSE|BACKGROUND|POLICY|DISCUSSION|REFERENCES?|QUESTIONS?(?:\s+ABOUT\s+THIS\s+NOTICE)?|"
+    r"SUMMARY|IMPLEMENTATION|AUTHORITY|NOTE|ENCLOSURES?|ATTACHMENTS?)"
+    r"(?:\s*[:.\-–—].*)?|"
+    r"(?:[IVX]{1,6}|[A-Z])\.\s+[A-Z][A-Za-z0-9,&'’/\-(): ]{2,120})"
+    r"\s*$"
+)
+BHIN_HEAD_ID = re.compile(
+    r"^(PURPOSE|BACKGROUND|POLICY|DISCUSSION|REFERENCES?|QUESTIONS?|SUMMARY|"
+    r"IMPLEMENTATION|AUTHORITY|NOTE|ENCLOSURES?|ATTACHMENTS?|[IVX]{1,6}|[A-Z])\b",
+    re.IGNORECASE,
+)
 PAGE_MARK = re.compile(r"\[\[page:(\d+)\]\]")
 DOCUSIGN = re.compile(r"Docusign Envelope ID: \S+")
 
@@ -55,6 +69,55 @@ def split_sections(pages):
                 "title": re.sub(r"\s+", " ", match.group("title")).strip(),
                 "page": page,
                 "text": re.sub(r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", body))).strip(),
+            }
+        )
+    return sections
+
+
+def split_bhin_sections(pages):
+    """Split a BHIN notice on PURPOSE/BACKGROUND/POLICY (and similar) headings."""
+    text = document_text(pages)
+    matches = list(BHIN_HEADING.finditer(text))
+    if not matches:
+        body = re.sub(r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", text))).strip()
+        return (
+            [
+                {
+                    "section_id": "body",
+                    "title": "Body",
+                    "page": 1,
+                    "text": body,
+                }
+            ]
+            if body
+            else []
+        )
+
+    sections = []
+    seen = set()
+    for index, match in enumerate(matches):
+        title = re.sub(r"\s+", " ", match.group("title")).strip()
+        head = BHIN_HEAD_ID.match(title)
+        base = (head.group(1) if head else title[:24]).upper()
+        section_id = base
+        n = 2
+        while section_id in seen:
+            section_id = f"{base}-{n}"
+            n += 1
+        start = match.end()
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
+        body = text[start:end]
+        earlier = list(PAGE_MARK.finditer(text[: match.start()]))
+        page = int(earlier[-1].group(1)) if earlier else 1
+        seen.add(section_id)
+        sections.append(
+            {
+                "section_id": section_id,
+                "title": title[:160],
+                "page": page,
+                "text": re.sub(
+                    r"\s+", " ", PAGE_MARK.sub("", DOCUSIGN.sub("", body))
+                ).strip(),
             }
         )
     return sections

@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-047": "/files/bhin/BHIN-21-047-V.21.47.0-20211006.pdf",
+    "BHIN-23-018": "/files/bhin/BHIN-23-018-V.23.18.0-20230425.pdf"
+  },
+  "dates": {
+    "BHIN-21-047": "2021-10-06",
+    "BHIN-23-018": "2023-04-25"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-018: Updated Telehealth Guidance for Specialty Mental Health Services and Su…",
+  "topic": "Updated Telehealth Guidance for Specialty Mental Health Services and Su…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-018",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-21-047",
+    "BHIN-23-018"
+  ],
+  "quick": [
+    [
+      "BHIN-21-047",
+      "BHIN-23-018",
+      "BHIN-21-047 to BHIN-23-018"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

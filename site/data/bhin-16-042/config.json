@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-042": "/files/bhin/BHIN-16-042-V.16.42.0-20160811.pdf"
+  },
+  "dates": {
+    "BHIN-16-042": "2016-08-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-042: Superseded by BHIN 21-075 . Residential Treatment Services and Resident…",
+  "topic": "Superseded by BHIN 21-075 . Residential Treatment Services and Resident…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-042",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-042",
+    "BHIN-16-042"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

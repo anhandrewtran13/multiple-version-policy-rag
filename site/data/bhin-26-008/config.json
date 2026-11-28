@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-068": "/files/bhin/BHIN-22-068-V.22.68.0-20221227.pdf",
+    "BHIN-26-008": "/files/bhin/BHIN-26-008-V.26.8.0-20260210.pdf"
+  },
+  "dates": {
+    "BHIN-22-068": "2022-12-27",
+    "BHIN-26-008": "2026-02-10"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-008: Interoperability Requirements for Mental Health Plans and Drug Medi-Cal…",
+  "topic": "Interoperability Requirements for Mental Health Plans and Drug Medi-Cal…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-008",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-068",
+    "BHIN-26-008"
+  ],
+  "quick": [
+    [
+      "BHIN-22-068",
+      "BHIN-26-008",
+      "BHIN-22-068 to BHIN-26-008"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

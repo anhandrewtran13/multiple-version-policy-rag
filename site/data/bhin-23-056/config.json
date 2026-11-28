@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-056": "/files/bhin/BHIN-23-056-V.23.56.0-20231012.pdf"
+  },
+  "dates": {
+    "BHIN-23-056": "2023-10-12"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-056: Memorandum of Understanding Requirements for Medi-Cal Managed Care Plan…",
+  "topic": "Memorandum of Understanding Requirements for Medi-Cal Managed Care Plan…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-056",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-056",
+    "BHIN-23-056"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

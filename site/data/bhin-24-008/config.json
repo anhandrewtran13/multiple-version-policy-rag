@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-032": "/files/bhin/BHIN-21-032-V.21.32.0-20210708.pdf",
+    "BHIN-24-008": "/files/bhin/BHIN-24-008-V.24.8.0-20240208.pdf"
+  },
+  "dates": {
+    "BHIN-21-032": "2021-07-08",
+    "BHIN-24-008": "2024-02-08"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-008: and 21-072 . County of Responsibility and Reimbursement for Specialty M…",
+  "topic": "and 21-072 . County of Responsibility and Reimbursement for Specialty M…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-24-008",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-21-032",
+    "BHIN-24-008"
+  ],
+  "quick": [
+    [
+      "BHIN-21-032",
+      "BHIN-24-008",
+      "BHIN-21-032 to BHIN-24-008"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

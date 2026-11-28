@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-034": "/files/bhin/BHIN-22-034-V.22.34.0-20220701.pdf"
+  },
+  "dates": {
+    "BHIN-22-034": "2022-07-01"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-034: County Submission Deadlines for CalAIM Behavioral Health Policies and P…",
+  "topic": "County Submission Deadlines for CalAIM Behavioral Health Policies and P…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-034",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-034",
+    "BHIN-22-034"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

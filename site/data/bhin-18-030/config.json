@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-030": "/files/bhin/BHIN-18-030-V.18.30.0-20180710.pdf"
+  },
+  "dates": {
+    "BHIN-18-030": "2018-07-10"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-030: Processing Split Claims in Short Doyle Medi-Cal System (SDMC)",
+  "topic": "Processing Split Claims in Short Doyle Medi-Cal System (SDMC)",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-030",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-030",
+    "BHIN-18-030"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

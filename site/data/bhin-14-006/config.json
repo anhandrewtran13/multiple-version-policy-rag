@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-14-006": "/files/bhin/BHIN-14-006-V.14.6.0-20140303.pdf"
+  },
+  "dates": {
+    "BHIN-14-006": "2014-03-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-14-006: DUI Program Enrollment",
+  "topic": "DUI Program Enrollment",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-14-006",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-14-006",
+    "BHIN-14-006"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

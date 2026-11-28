@@ -15,7 +15,7 @@ from document_rag.ingest import ingest
 from document_rag.models import ApiModels
 from document_rag.retrieve import Retriever
 from document_rag.summarize import summarize
-from document_rag.versions import scope_for_question
+from document_rag.versions import scope_for_question, sync_index_bhin_latest
 
 
 def positive(value):
@@ -36,6 +36,10 @@ def parser():
         ("search", "Show passages found by hybrid retrieval"),
         ("ask", "Answer a question with page citations"),
         ("summarize", "Summarize one indexed PDF"),
+        (
+            "sync-bhin-latest",
+            "Update is_latest flags from data/bhin/supersession.json without re-embedding",
+        ),
     ):
         command = commands.add_parser(name, help=help_text)
         command.add_argument("--index-dir", type=Path, default=Path("index"))
@@ -45,6 +49,10 @@ def parser():
         if name == "ingest":
             command.add_argument("--data-dir", type=Path, required=True)
             command.add_argument("--batch-size", type=positive, default=16)
+        if name == "sync-bhin-latest":
+            command.add_argument(
+                "--data-dir", type=Path, default=Path("data/bhin")
+            )
         if name in ("search", "ask"):
             command.add_argument("question")
             command.add_argument(
@@ -114,6 +122,18 @@ def main(argv=None):
                 if args.json
                 else f"Indexed {result['documents']} PDFs and {result['chunks']} passages in "
                 f"{result['ingestion_seconds']:.1f}s."
+            )
+            return 0
+        if args.command == "sync-bhin-latest":
+            result = sync_index_bhin_latest(args.index_dir, args.data_dir)
+            result["elapsed_seconds"] = round(time.perf_counter() - started, 3)
+            print(
+                json.dumps(result, indent=2)
+                if args.json
+                else (
+                    f"Updated is_latest on {result['documents_updated']} documents "
+                    f"({result['chunks_updated']} passages) in {result['generation']}."
+                )
             )
             return 0
         with Index(args.index_dir) as index:

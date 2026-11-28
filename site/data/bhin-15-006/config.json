@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-006": "/files/bhin/BHIN-15-006-V.15.6.0-20150508.pdf"
+  },
+  "dates": {
+    "BHIN-15-006": "2015-05-08"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-006: New Residential License and Outpatient Certification Application",
+  "topic": "New Residential License and Outpatient Certification Application",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-006",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-006",
+    "BHIN-15-006"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

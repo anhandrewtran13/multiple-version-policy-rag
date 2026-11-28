@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-20-069|BHIN-24-033": {
+    "level": "Substantive",
+    "why": "Removed specific eligibility and application requirements language. Deleted reference to W&I Code section 5751.2, subdivision (f)(1) and DHCS authority to implement via BHIN until regulations are adopted. Changed from communicating 'eligibility, application requirements, and the approval process' to just 'process' for securing PLW.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-069|BHIN-24-033": {
+    "level": "Minor",
+    "why": "Removed Assembly Bill (AB) 2253 (Low, Chapter 279, Statutes of 2020) reference. Removed contact information (Behavioral Health MS 4000 P.O. Box, phone, internet address). Changed 'California Code of Regulations' to 'CCR' abbreviation. Updated notice number/date header from 20-069 December 11, 2020 to 24-033. Formatting changes only.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-069|BHIN-24-033": {
+    "level": "Substantive",
+    "why": "Added definitions for 'Local Mental Health Department' and 'mental health services' with specific W&I and CCR citations. Expanded scope from 'persons employed or under contract to provide Medi-Cal SMHS' to include 'provider subcontracting with the MHP or LMHD'. Moved W&I section 5751.2, subdivision (f)(1) authority statement from PURPOSE to BACKGROUND. Added page 2 August 29, 2024 header.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-069|BHIN-24-033": {
+    "level": "Substantive",
+    "why": "Changed who must obtain PLWs: now explicitly requires employment/contract 'with the MHP, LMHD, or provider subcontracting with the MHP or LMHD' (vs. broader 'local mental health program'). Restructured eligibility criteria: new requirements (i) and (ii) mandate employment/contract with MHP/LMHD and supervision by licensed psychologist BEFORE educational requirements (now listed as (iii)). Removed 'Upon application' language. Changed 'SMHS' to 'mental health services under the BMA'.",
+    "areas": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-075": "/files/bhin/BHIN-20-075-V.20.75.0-20201229.pdf"
+  },
+  "dates": {
+    "BHIN-20-075": "2020-12-29"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-075: Implementation of Assembly Bill (AB) 1976: Mental Health Services: Assi…",
+  "topic": "Implementation of Assembly Bill (AB) 1976: Mental Health Services: Assi…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-075",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-075",
+    "BHIN-20-075"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

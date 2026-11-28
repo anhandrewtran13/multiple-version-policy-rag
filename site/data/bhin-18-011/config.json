@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-011": "/files/bhin/BHIN-18-011-V.18.11.0-20180213.pdf"
+  },
+  "dates": {
+    "BHIN-18-011": "2018-02-13"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-011: Federal Network Adequacy Standards for Mental Health Plans (MHPs) and D…",
+  "topic": "Federal Network Adequacy Standards for Mental Health Plans (MHPs) and D…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-011",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-011",
+    "BHIN-18-011"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

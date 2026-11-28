@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-26-015": "/files/bhin/BHIN-26-015-V.26.15.0-20260401.pdf"
+  },
+  "dates": {
+    "BHIN-26-015": "2026-04-01"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-015: and superseded by BHIN 26-023 . 2026 Behavioral Health Network Adequacy…",
+  "topic": "and superseded by BHIN 26-023 . 2026 Behavioral Health Network Adequacy…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-26-015",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-26-015",
+    "BHIN-26-015"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-044": "/files/bhin/BHIN-16-044-V.16.44.0-20160914.pdf"
+  },
+  "dates": {
+    "BHIN-16-044": "2016-09-14"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-044: Superseded by BHIN 21-075 . Clarifying The Meaning of “Face-to-Face Rev…",
+  "topic": "Superseded by BHIN 21-075 . Clarifying The Meaning of “Face-to-Face Rev…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-044",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-044",
+    "BHIN-16-044"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

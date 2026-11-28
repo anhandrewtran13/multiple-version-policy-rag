@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-055": "/files/bhin/BHIN-16-055-V.16.55.0-20161101.pdf"
+  },
+  "dates": {
+    "BHIN-16-055": "2016-11-01"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-055: County Inmate Aid Codes (F3, G4, G3, and G4)",
+  "topic": "County Inmate Aid Codes (F3, G4, G3, and G4)",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-055",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-055",
+    "BHIN-16-055"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

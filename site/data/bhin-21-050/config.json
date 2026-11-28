@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-050": "/files/bhin/BHIN-21-050-V.21.50.0-20210816.pdf"
+  },
+  "dates": {
+    "BHIN-21-050": "2021-08-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-050: Mental Health Services Act (MHSA) 2022 Annual Program Review",
+  "topic": "Mental Health Services Act (MHSA) 2022 Annual Program Review",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-050",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-050",
+    "BHIN-21-050"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-019": "/files/bhin/BHIN-21-019-V.21.19.0-20210514.pdf"
+  },
+  "dates": {
+    "BHIN-21-019": "2021-05-14"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-019: Drug Medi-Cal Organized Delivery System – Updated Policy on Medical Nec…",
+  "topic": "Drug Medi-Cal Organized Delivery System – Updated Policy on Medical Nec…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-019",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-019",
+    "BHIN-21-019"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

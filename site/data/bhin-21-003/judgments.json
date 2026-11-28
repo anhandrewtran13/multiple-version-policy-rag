@@ -1,0 +1,27 @@
+{
+  "notice/body|BHIN-14-004|BHIN-21-003": {
+    "level": "Substantive",
+    "why": "Entire body section removed from BHIN-14-004 (dated May 29, 2014, regarding SB 364 amendments to W&I Code sections 5001, 5008, 5150, 5151, 5259.3, adding sections 5013 and 5121, repealing sections 5150.3, 5156, 5157, effective January 1, 2014). Content replaced with new structured sections in BHIN-21-003.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-14-004|BHIN-21-003": {
+    "level": "Substantive",
+    "why": "New PURPOSE section added in BHIN-21-003 stating notice of additions/amendments to LPS Act, specifically allowing 5151 mental health assessments via telehealth using synchronous audio and visual components. This is a new substantive requirement not present in BHIN-14-004.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-14-004|BHIN-21-003": {
+    "level": "Substantive",
+    "why": "New REFERENCE section added in BHIN-21-003 citing AB 3242 (Irwin, Chapter 149, Statutes of 2020), W&I Code sections 5150 and 5151, and MHSUDS Information Notice 14-004. Different legislative authority (AB 3242 vs. SB 364) and supersedes prior notice.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-14-004|BHIN-21-003": {
+    "level": "Substantive",
+    "why": "Added new section explaining 5150 hold authority (72-hour custody for evaluation/treatment of gravely disabled or dangerous persons due to mental health disorder). Establishes baseline that prior to AB 3242, W&I Code section 5151 assessments by professional person in charge before facility admission were required in person.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-14-004|BHIN-21-003": {
+    "level": "Substantive",
+    "why": "Added new section announcing AB 3242 allows W&I Code sections 5150 and 5151 examinations/assessments via telehealth (synchronous audio/visual). Changes who must do what: professional persons may now complete required section 5151 assessments remotely instead of in person only. Defines telehealth per Business & Professions Code 2290.5. Effective requirement change for providers.",
+    "areas": []
+  }
+}

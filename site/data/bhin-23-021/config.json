@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-021": "/files/bhin/BHIN-23-021-V.23.21.0-20230528.pdf"
+  },
+  "dates": {
+    "BHIN-23-021": "2023-05-28"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-021: Mental Health Services Act County Population Enclosure 1: Population Es…",
+  "topic": "Mental Health Services Act County Population Enclosure 1: Population Es…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-021",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-021",
+    "BHIN-23-021"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

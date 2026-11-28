@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-016": "/files/bhin/BHIN-19-016-V.19.16.0-20190318.pdf"
+  },
+  "dates": {
+    "BHIN-19-016": "2019-03-18"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-016: Revisions to County-Specific Interim Rates under the Drug Medi-Cal Orga…",
+  "topic": "Revisions to County-Specific Interim Rates under the Drug Medi-Cal Orga…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-016",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-016",
+    "BHIN-19-016"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-007": "/files/bhin/BHIN-23-007-V.23.7.0-20230228.pdf"
+  },
+  "dates": {
+    "BHIN-23-007": "2023-02-28"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-007: BHIN-23-007",
+  "topic": "BHIN-23-007",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-007",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-007",
+    "BHIN-23-007"
+  ],
+  "quick": [],
+  "front": [],
+  "status": ""
+}

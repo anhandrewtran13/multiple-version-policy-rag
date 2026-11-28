@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-023": "/files/bhin/BHIN-18-023-V.18.23.0-20180525.pdf"
+  },
+  "dates": {
+    "BHIN-18-023": "2018-05-25"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-023: Drug Medi-Cal Organized Delivery System Cost Reporting Requirements for…",
+  "topic": "Drug Medi-Cal Organized Delivery System Cost Reporting Requirements for…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-023",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-023",
+    "BHIN-18-023"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

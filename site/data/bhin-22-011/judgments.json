@@ -1,0 +1,22 @@
+{
+  "notice/REFERENCES|BHIN-16-061|BHIN-22-011": {
+    "level": "Minor",
+    "why": "Entire REFERENCES section removed (previously listed APL 13-018, APL 13-021, MHSUDS Information Notice 14-020, APL 14-017, APL 15-007, MHSUDS Information Notice 15-015). This is a formatting/organizational change removing cross-references; no policy requirements changed.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-16-061|BHIN-22-011": {
+    "level": "Substantive",
+    "why": "Entire PURPOSE section removed. Previously clarified MHP responsibility to provide SMHS to Medi-Cal beneficiaries meeting medical necessity criteria, especially EPSDT services to children/youth, and distinguished MHP vs MCP roles. Removal eliminates explicit statement of which entity must provide services and scope of MHP obligations.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-16-061|BHIN-22-011": {
+    "level": "Substantive",
+    "why": "Entire BACKGROUND section removed. Previously described effective January 1, 2014 coverage of essential health benefits mental health services by MCPs/FFS for beneficiaries not meeting SMHS criteria, listed specific covered services (psychotherapy, psychological testing, drug therapy monitoring, psychiatric consultation, outpatient lab/drugs/supplies), and stated MHPs provide SMHS for beneficiaries meeting medical necessity criteria. Removal eliminates key eligibility and service coverage distin",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-16-061|BHIN-22-011": {
+    "level": "Substantive",
+    "why": "Complete policy rewrite. BHIN-16-061 focused on MHP vs MCP responsibility, medical necessity criteria per Cal. Code Regs. tit. 9 §§1820.205, 1830.205, 1830.210, and dispute resolution per APL 15-007 and MHSUDS 15-015. BHIN-22-011 adds new coverage requirements per W&I Code §14184.402(f): SMHS now reimbursable during assessment before diagnosis/criteria determination, with co-occurring SUD, and when NSMHS/SMHS provided concurrently if coordinated and not duplicated.",
+    "areas": []
+  }
+}

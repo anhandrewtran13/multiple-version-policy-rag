@@ -1,0 +1,42 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-056": "/files/bhin/BHIN-21-056-V.21.56.0-20210914.pdf",
+    "BHIN-22-043": "/files/bhin/BHIN-22-043-V.22.43.0-20220812.pdf",
+    "BHIN-23-047": "/files/bhin/BHIN-23-047-V.23.47.0-20230913.pdf"
+  },
+  "dates": {
+    "BHIN-21-056": "2021-09-14",
+    "BHIN-22-043": "2022-08-12",
+    "BHIN-23-047": "2023-09-13"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-047: Supersedes 22-043 . Annual County Monitoring Activities (ACMA) for Ment…",
+  "topic": "Supersedes 22-043 . Annual County Monitoring Activities (ACMA) for Ment…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-047",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-043",
+    "BHIN-23-047"
+  ],
+  "quick": [
+    [
+      "BHIN-22-043",
+      "BHIN-23-047",
+      "BHIN-22-043 to BHIN-23-047"
+    ],
+    [
+      "BHIN-21-056",
+      "BHIN-23-047",
+      "BHIN-21-056 to BHIN-23-047"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-26-007": "/files/bhin/BHIN-26-007-V.26.7.0-20260209.pdf"
+  },
+  "dates": {
+    "BHIN-26-007": "2026-02-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-007: Reporting Requirements for Substance Use Disorder (SUD) Recovery or Tre…",
+  "topic": "Reporting Requirements for Substance Use Disorder (SUD) Recovery or Tre…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-26-007",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-26-007",
+    "BHIN-26-007"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

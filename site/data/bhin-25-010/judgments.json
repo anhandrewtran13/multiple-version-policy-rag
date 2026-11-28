@@ -1,0 +1,52 @@
+{
+  "notice/REFERENCE|BHIN-21-041|BHIN-25-010": {
+    "level": "Minor",
+    "why": "Formatting changes: semicolons replace commas, reordering of Welfare and Institutions Code citation (Division 9, Part 3, Article 1.4, Chapter 7 becomes Division 9, Part 3, Chapter 7, Article 1.4), and addition of California State Plan Amendment (SPA) #21-0051 reference. No substantive policy change.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Major expansion: BHIN now consolidates and updates guidance for Peer Support Services benefit, provider type, and certification program. Adds federal approval details (CalAIM Section 1115 Demonstration Waiver and State Plan Amendment approved December 2021). Clarifies that Medi-Cal behavioral health delivery systems electing to provide this benefit shall fund county portion of non-federal share. Adds that qualified peers not certified as Medi-Cal Peer Support Specialists may provide other SMHS i",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Complete restructure from 10-item list of DHCS requirements (with July 1, 2022 deadline) to 13 detailed sections covering service definitions, components, opt-in process, EPSDT obligations, qualifications, supervisor requirements, practice guidelines, certification standards, curriculum, Short Doyle Medi-Cal claiming, compliance monitoring, and code of ethics. Adds service definition, eligibility, claiming processes, and supervision requirements not present in original.",
+    "areas": []
+  },
+  "notice/A|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Removed requirement that a candidate agree to adhere to the Medi-Cal Code of Ethics for Peer Support Specialists. This eliminates a mandatory compliance obligation for candidates.",
+    "areas": []
+  },
+  "notice/B|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Removed requirement that a candidate complete a training curriculum including 80 hours of training with didactic learning. This eliminates a specific training hour requirement and educational component for candidates.",
+    "areas": []
+  },
+  "notice/C|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Removed requirement that the candidate pass the initial certification exam. This eliminates a mandatory testing/certification requirement for candidates.",
+    "areas": []
+  },
+  "notice/A-2|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Removed requirement that certification programs ensure candidates agree to adhere to the Medi-Cal Code of Ethics for Peer Support Specialists (Enclosure 3). This eliminates a mandatory compliance obligation for certification programs and candidates.",
+    "areas": []
+  },
+  "notice/B-2|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Removed all 17 core competencies that training curriculum must incorporate, including hope/recovery/wellness, advocacy, psychiatric rehabilitation, trauma-informed care, group facilitation, co-occurring disorders, professional boundaries/ethics, employment prep, crisis planning, documentation, confidentiality, digital literacy, etc. Eliminates mandatory training content requirements.",
+    "areas": []
+  },
+  "notice/C-2|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Removed multiple requirements: DHCS-approved certification exam with reasonable accommodations; biennial renewal process requiring 20 hours continuing education every 2 years; lapsed certification pathway (within 4 years, 40 hours refresher training); areas of specialization (Parent/Caregiver/Family immediate, Crisis/Forensic/Homelessness by Jan 1, 2023). Eliminates exam, renewal, and specialization mandates.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-21-041|BHIN-25-010": {
+    "level": "Substantive",
+    "why": "Added new PURPOSE section establishing requirements and standards for implementing the Medi-Cal Peer Support Services benefit, Medi-Cal Peer Support Specialist provider type, and Medi-Cal Peer Support Specialist Certification Programs. This introduces new policy scope covering services, provider types, and certification programs.",
+    "areas": []
+  }
+}

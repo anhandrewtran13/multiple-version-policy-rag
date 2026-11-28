@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-019": "/files/bhin/BHIN-22-019-V.22.19.0-20220422.pdf",
+    "BHIN-23-068": "/files/bhin/BHIN-23-068-V.23.68.0-20231120.pdf"
+  },
+  "dates": {
+    "BHIN-22-019": "2022-04-22",
+    "BHIN-23-068": "2023-11-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-068: Supersedes 22-019 , effective January 1, 2024. . Updates to Documentati…",
+  "topic": "Supersedes 22-019 , effective January 1, 2024. . Updates to Documentati…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-068",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-019",
+    "BHIN-23-068"
+  ],
+  "quick": [
+    [
+      "BHIN-22-019",
+      "BHIN-23-068",
+      "BHIN-22-019 to BHIN-23-068"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

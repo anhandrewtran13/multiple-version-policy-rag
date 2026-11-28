@@ -1,0 +1,127 @@
+{
+  "notice/PURPOSE|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Fiscal year changed from FY 2019-20 to FY 2020-21 throughout. CFRS Instruction Manual reference updated to FY 2020-21. Email contact changed: removed CFRS_Help@dhcs.ca.gov from one location. Notice number changed from 21-010 to 21-067. These changes affect which reporting period counties must comply with.",
+    "areas": []
+  },
+  "notice/A|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "FY changed from 2019-20 to 2020-21. Submission deadline changed from December 31, 2020 to December 31, 2021. MH 1900_Info reporting periods changed: Non-CHIP dates changed from July 1, 2019-Feb 29, 2020 and March 1, 2020-June 30, 2020 to July 1, 2020-Sept 30, 2020 and Oct 1, 2020-June 30, 2021. MH 1901_Schedule_A SMA rate updated for FY 2020-21. FMAP for ACA decreased from 93% to 90%.",
+    "areas": []
+  },
+  "notice/B|BHIN-21-010|BHIN-21-067": {
+    "level": "Minor",
+    "why": "FY reference updated from 2019-20 to 2020-21. Minor formatting change (space removed in 'Auditor-Controller's'). Notice number changed from 21-010 to 21-067. No substantive policy changes to amendment procedures, supporting documentation requirements, or record retention rules.",
+    "areas": []
+  },
+  "notice/B-2|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section B-2 completely changed content. Before: specified service period July 1, 2019 through June 30, 2020 for FY 2019-20 cost report. After: new policy on cost report amendments requiring DHCS approval for material changes, supporting documentation requirements, 3-year audit/record retention period, and internal SDMC tracking system requirements.",
+    "areas": []
+  },
+  "notice/C|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Updated fiscal year from FY 2019-20 to FY 2020-21. Changed Regular SDMC FMAP rates (50.00%/56.20% to 56.50%), SDMC Enhanced Children rates (88.00%/76.50%/80.84% to 80.84%/69.34%), and administrative reimbursement rates. Removed multiple settlement groups (Non CHIP Enhanced, BCCTP date ranges). Changed ACA dates from 07/01/19-12/31/19 93% and 01/01/20 90% to 01/01/19-06/30/19 90%.",
+    "areas": []
+  },
+  "notice/D|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Updated fiscal year from 2019-20 to 2020-21 for SMA rate elimination policy. Removed sections E (2011 Realignment SB 1020 expenditure reporting on MH 1992 Line 18), F (1991 realignment funds and MOE reporting on Line 19), and G (Community Services managed care). Added new settlement group FMAP table with rates for Regular SDMC, Enhanced Children, BCCTP, Pregnancy, Refugee.",
+    "areas": []
+  },
+  "notice/H|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Changed reporting requirement from specifying Prior Years MHSA on Line 20 and current year MHSA on Line 21 of MH 1992 to requiring all legal entities report MHSA expenditures by purpose on MH 1992. Added new provision allowing counties to use MHSA funds as match for other funding sources like FFP.",
+    "areas": []
+  },
+  "notice/I|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Updated fiscal year from FY 2019-20 to FY 2020-21 and deadline from December 31, 2020 to December 31, 2021 throughout. Added new requirement to report expenditures from Behavioral Health Subaccount of Local Revenue Fund 2011 on MH 1992, Line 18. Contains duplicated paragraphs and updated notice header reference.",
+    "areas": []
+  },
+  "notice/J|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Updated fiscal year from FY 19-20 to FY 20-21. Increased per diem Medi-Cal rate for administrative days from $569.54 (July 1, 2019-June 30, 2020) to $660.66 (July 1, 2020-June 30, 2021). All other requirements remain unchanged.",
+    "areas": []
+  },
+  "notice/K|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section K changed from Medicare/Medi-Cal Crossover Units settlement procedures (FY 2019-20 cost report, lower cost/charge analysis, exemptions for county providers and contract providers March 1-June 30, 2020) to MH MAA cost allocation requirements (direct allocation on MH 1901 Schedule C, 50% reimbursement rate, 75% for SPMP, ASO reporting procedures). Complete topic replacement.",
+    "areas": []
+  },
+  "notice/L|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section L changed from Administrative Service Organization procedures (ASO discontinued June 30, 2004, county of origin responsibility, per-member per-month fee allocation to MH 1960) to Healthy Families Program transition (new aid codes for beneficiaries, enhanced reimbursement rates: 80.84% July 1-Sept 30, 2020; 69.34% Oct 1, 2020-June 30, 2021). Complete topic replacement.",
+    "areas": []
+  },
+  "notice/C-2|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section C-2 changed from single sentence about per-member per-month fee allocation to MH 1960 to comprehensive provider requirements and FMAP rates: provider number/legal entity requirements, BHIS PRV/LE system access, FY 2020-21 settlement group FMAPs (Regular 56.20%, Enhanced Children 80.84%/69.34%, BCCTP/Pregnancy/Refugee 69.34%/100%, ACA 90%), administrative rates, MAA/UR reimbursement 50%/75%.",
+    "areas": []
+  },
+  "notice/M|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section M completely changed topic from Healthy Families Program beneficiaries transition (with enhanced reimbursement rates of 88%, 76.5%, 80.84% for specific date ranges July 2019-June 2020) to Therapeutic Behavioral Services (TBS) reporting requirements under Mode 15, SF 58, including cost report submission requirements by provider type and settlement types.",
+    "areas": []
+  },
+  "notice/N|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section N changed from TBS reporting requirements to a multi-topic section covering: Former FFS/MC MHS provider payment/settlement, Healthy Families Program with NEW enhanced rates (80.84% July-Sept 2020, 69.34% Oct 2020-June 2021 vs. prior 88%/76.5%/80.84% for 2019-2020), TBS requirements, ASO out-of-county placement services, and per-member per-month admin fee allocation rules.",
+    "areas": []
+  },
+  "notice/O|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section O completely changed topic from Former FFS/MC MHS individual/group provider payment and settlement procedures (including procedure code crosswalk to CCR 1840.304, MHS settlement type for actual cost reimbursement) to CalWORKS funds expenditure reporting requirements on MH 1992 using CAW settlement type.",
+    "areas": []
+  },
+  "notice/P|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section P changed from CalWORKS reporting requirements (expenditures shown in cost report, funds reported by mode of service on MH 1992, CAW settlement type) to IHBS/ICC reporting requirements (Schedule B with SFC 57 and SFC 57/07, reference to MHSD Info Notice 13-01), plus added Federal Block Grant and Settlements subsections. Complete topic replacement.",
+    "areas": []
+  },
+  "notice/Q|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section Q completely removed. Previously contained IHBS/ICC reporting instructions (SFC 57 and 07 on Schedule B, reference to MHSD Info Notice 13-01), Federal Block Grant requirements (separate cost reports for SAMHSA Block Grant/Projects for Assistance in Transition from Homelessness, reporting on MH 1992), and Settlements subsection. Entire section eliminated.",
+    "areas": []
+  },
+  "notice/A-3|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section A-3 title and content completely changed. Before: SDMC Reconciliation process allowing counties to add/reduce Medi-Cal units of service and revenue within 18 months after fiscal year close. After: Aid Code Master Chart requiring units of service and revenues on FY 2020-21 cost report reflect services from July 1, 2020 through June 30, 2021. Different topic and requirements.",
+    "areas": []
+  },
+  "notice/B-3|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Section B-3 content completely replaced. Before: described SDMC reconciliation process, final settlement, contact info for CFRS analysts, signed by Brian Fitzgerald. After: specifies FY 2020-21 cost report must reflect services from July 1, 2020 through June 30, 2021. Changes what must be reported and the reporting period requirement.",
+    "areas": []
+  },
+  "notice/B-4|BHIN-21-010|BHIN-21-067": {
+    "level": "Minor",
+    "why": "New section B-4 'Transaction Service Period' added but contains no content (empty after field). No substantive policy or requirement introduced.",
+    "areas": []
+  },
+  "notice/D-2|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "New section D-2 added establishing multiple reimbursement policies: DHCS reimburses non-federal share of admin costs for new state requirements after 9/30/2012, half for federal requirements after 9/30/2012; SMA rates eliminated for 2020-21 except admin day services; 2011 realignment SB 1020 expenditures reported on MH 1992 Line 18; 1991 realignment/MOE funds on Line 19; Community Services allocation no longer exists, MH 1994 no longer required.",
+    "areas": []
+  },
+  "notice/A-4|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Added new SDMC reconciliation process requirement: counties must add or reduce Medi-Cal units of service and revenue that changed after cost report submission for each legal entity, with a specific deadline of 18 months after fiscal year close.",
+    "areas": []
+  },
+  "notice/B-5|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Added interim settlement process: DHCS determines final settlement of federal/state funds after SDMC reconciliation and sends to county/DHCS accounting for payment/collection. Added requirement that IHBS use SFC 57 and ICC use SFC 07 on Schedule B. Added Federal Block Grant reporting requirements.",
+    "areas": []
+  },
+  "notice/A-5|BHIN-21-010|BHIN-21-067": {
+    "level": "Substantive",
+    "why": "Added SDMC reconciliation process with 18-month deadline after fiscal year close. Added clarification that individual/group providers don't submit cost reports for DHCS purposes. Added requirement to report units of service and costs in county's detailed legal entity cost report using MHS settlement type, which reimburses actual cost for FFS/MC provider payments.",
+    "areas": []
+  },
+  "notice/B-6|BHIN-21-010|BHIN-21-067": {
+    "level": "Minor",
+    "why": "Section B-6 was added containing only closing signature block and contact information (CFRS analyst contact, Brian Fitzgerald signature as Chief Local Governmental Financing Division). No substantive policy, requirements, deadlines, or processes introduced—purely administrative closing content.",
+    "areas": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-042": "/files/bhin/BHIN-16-042-V.16.42.0-20160811.pdf",
+    "BHIN-21-021": "/files/bhin/BHIN-21-021-V.21.21.0-20210514.pdf"
+  },
+  "dates": {
+    "BHIN-16-042": "2016-08-11",
+    "BHIN-21-021": "2021-05-14"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-021: Supersedes MHSUDS IN 16-042 . Drug Medi-Cal Organized Delivery System –…",
+  "topic": "Supersedes MHSUDS IN 16-042 . Drug Medi-Cal Organized Delivery System –…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-21-021",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-16-042",
+    "BHIN-21-021"
+  ],
+  "quick": [
+    [
+      "BHIN-16-042",
+      "BHIN-21-021",
+      "BHIN-16-042 to BHIN-21-021"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-003": "/files/bhin/BHIN-22-003-V.22.3.0-20220203.pdf"
+  },
+  "dates": {
+    "BHIN-22-003": "2022-02-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-003: Medi-Cal Substance Use Disorder (SUD) treatment services for beneficiar…",
+  "topic": "Medi-Cal Substance Use Disorder (SUD) treatment services for beneficiar…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-003",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-003",
+    "BHIN-22-003"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

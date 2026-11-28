@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-019": "/files/bhin/BHIN-19-019-V.19.19.0-20190320.pdf"
+  },
+  "dates": {
+    "BHIN-19-019": "2019-03-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-019: Mental Health Services Act (MHSA): Program Review Implementation Enclos…",
+  "topic": "Mental Health Services Act (MHSA): Program Review Implementation Enclos…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-019",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-019",
+    "BHIN-19-019"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,102 @@
+{
+  "notice/POLICY|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Added explicit Applicability section excluding Narcotic Treatment Programs, psychiatric inpatient services in hospitals/PHFs/PRTFs, and DMC-ODS inpatient services in CDRHs/acute psychiatric hospitals. Added hierarchy clarifying BHIN supersedes MHP/DMC contracts and Enclosure 1a supersedes BHIN when conflicts exist. Added timely assessment requirements with clinical discretion and QAPI monitoring obligations for delivery systems.",
+    "areas": []
+  },
+  "notice/A|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Entire SMHS-specific section removed, including: uniform assessment domain requirements, CANS tool option for under-21, clinical discretion timeframes, coverage of pre-diagnosis services, signature requirements, medical necessity determination requirements, and scope-of-practice requirements for diagnosis/MSE/medication history completion by licensed/registered/waivered providers per State Plan.",
+    "areas": []
+  },
+  "notice/B|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Entire DMC/DMC-ODS section removed, including: ASAM Criteria assessment requirement, signature requirements, medical necessity determination, 30-day (or 60-day for under-21/homeless) reimbursement period for services before DSM diagnosis established, withdrawal/return restart policy, and references to BHIN 21-071 and BHIN 21-075. SMHS assessment domain requirements also removed.",
+    "areas": []
+  },
+  "notice/A-2|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed requirement that providers responsible for beneficiary's care create and maintain a problem list. This eliminates a mandatory provider responsibility and documentation requirement.",
+    "areas": []
+  },
+  "notice/B-2|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed definition of problem list (symptoms, conditions, diagnoses, risk factors from assessments/encounters) and removed provision allowing service providers to address problems during encounters and add to problem list. Eliminates process requirements.",
+    "areas": []
+  },
+  "notice/D|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed requirement that problem list be updated on an ongoing basis to reflect current beneficiary presentation. Eliminates mandatory ongoing documentation/update requirement for providers.",
+    "areas": []
+  },
+  "notice/E|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed entire section specifying required problem list contents: diagnoses with DSM specifiers identified by providers, problems identified by providers, problems identified by beneficiary/support person, and documentation of provider name/title/date who identified/added/removed problems. Eliminates specific documentation requirements.",
+    "areas": []
+  },
+  "notice/F|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed entire section requiring providers to add to or remove problems from the problem list when there is a relevant change to a beneficiary's condition. Eliminates a provider obligation regarding problem list maintenance.",
+    "areas": []
+  },
+  "notice/G|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed entire section clarifying that DHCS does not require problem list updates within specific timeframe or frequency, but providers shall update within reasonable time per accepted standards of practice. Eliminates guidance on update timing requirements and provider obligations.",
+    "areas": []
+  },
+  "notice/A-3|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed requirement that providers create progress notes for all SMHS, DMC and DMC-ODS services, and removed requirement that each progress note provide sufficient detail to support the service code selected. This eliminates a core documentation obligation.",
+    "areas": []
+  },
+  "notice/B-3|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed all required elements for progress notes including: type of service, narrative describing service and how it addressed behavioral health need, date, duration, location, provider name/signature, ICD-10 code, CPT/HCPCS code, and next steps. This eliminates specific content requirements.",
+    "areas": []
+  },
+  "notice/C|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed deadline requirement that providers complete progress notes within 3 business days of providing service (with exception for crisis services which required completion within 24 hours). This eliminates specific timeframe obligations for documentation completion.",
+    "areas": []
+  },
+  "notice/D-2|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed requirement that providers complete daily progress notes for services billed daily (residential, day treatment, therapeutic foster care, day treatment intensive, day rehabilitation). Also removed statement that weekly summaries no longer required for day rehabilitation and day treatment intensive. Changes what documentation providers must complete.",
+    "areas": []
+  },
+  "notice/E-2|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed multiple requirements for group services: (1) requirement to document/maintain participant list, (2) allowance for single progress note signed by one provider when multiple providers involved, (3) requirement to document specific involvement and time of each provider including documentation time. Also removed statement about DHCS removing client/treatment plan requirements from SMHS and DMC/DMC-ODS.",
+    "areas": []
+  },
+  "notice/A-4|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed entire Targeted Case Management (TCM) section requiring development/revision of specific care plan based on assessment per California State Plan and 42 C.F.R. §§ 440.169(d)(2), 441.18. Removed required TCM care plan elements (goals, treatment, service activities, beneficiary participation, transition plan) and requirement to document in narrative format in progress notes.",
+    "areas": []
+  },
+  "notice/C-2|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Removed entire section on telehealth consent requirements. Previously required providers to confirm consent (written/verbal) before initiating telehealth services, explain beneficiary rights to in-person visits, voluntary nature of telehealth, transportation coverage, and document acknowledgment. Elimination removes specific process requirements providers must follow.",
+    "areas": []
+  },
+  "notice/IMPLEMENTATION|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Changed implementation deadline from July 1, 2022 to January 1, 2024. Expanded scope to require training of staff, subcontractors, and network providers. Changed terminology from 'Counties' to 'Medi-Cal behavioral health delivery systems.' Added language that deviations may require corrective action plans. Focused recoupment on overpayments and fraud/waste/abuse. Changed signatories and added Enclosure 1a reference.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-22-019|BHIN-23-068": {
+    "level": "Minor",
+    "why": "Added new PURPOSE section with standard header text clarifying the notice updates and clarifies documentation requirements for SMH, DMC, and DMC-ODS services. This is a formatting/organizational addition providing context, not a substantive policy change to existing requirements.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Added new statutory reference W&I § 14184.402, subd. (h)(3), which provides legal authority for DHCS to develop and implement documentation standards through BHIN until regulations are promulgated or amended. This establishes the legal basis for the requirements in the notice.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-019|BHIN-23-068": {
+    "level": "Substantive",
+    "why": "Added entire new background section establishing CalAIM initiative documentation requirements for SMHS, DMC, and DMC-ODS. Key substantive elements: effective date January 1, 2024; applies to most SMH, DMC, DMC-ODS services; excludes Fee-for-Service and Medi-Cal managed care; cites AB 133 authority; updates member chart documentation requirements.",
+    "areas": []
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "notice/PURPOSE|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "Complete change in purpose. Before: informed counties of required HCPCS codes for claiming on ANSI ASC X12N 837P electronic claim file. After: describes DMC-ODS program updates effective January 2022 through December 2026, replacing Section 1115 Standard Terms and Conditions from 2015-2021. New effective dates and supersedes 11 prior notices (MHSUDS IN 16-005 through 19-022).",
+    "areas": []
+  },
+  "notice/DISCUSSION|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "Entire DISCUSSION section removed. Previously detailed DMC-ODS claiming procedures, HCPCS codes (H0004, H0005, H0015, H0018, H0019, H0020, S5000, S5001), modifiers (HD=perinatal, HG=NTP, 59, 76, 77), and comprehensive chart of ODS codes/modifiers for services (ODF, IOT, withdrawal management levels 1-WM/2-WM with U4/U5, MAT, recovery services). Removal eliminates all these specific coding requirements.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "New REFERENCE section added. Cites W&I sections 14184.401 and 14184.402, Medicaid State Plan (Supplement 3 to Attachment 3.1-A, Supplement 2 to Attachment 3.1-B). Notice number changed from 17-045 (September 14, 2017) to 21-075 (December 17, 2021). Address changed from Mental Health & Substance Use Disorder Services MS 4000 to Behavioral Health MS 2710.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "Added new BACKGROUND section establishing CalAIM initiative, DMC-ODS updates approved by CMS for January-December 2021 (BHINs 21-019, 21-020, 21-021, 21-024) and January 2022 effective changes. Replaces Section 1115 STCs from 2015-2021. Cites W&I § 14184.102(d) requiring DMC-ODS counties to adhere to this Notice where contracts are silent/conflicting until amendments executed.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "Added new POLICY section defining DMC-ODS program structure: organized delivery system for SUD services to Medi-Cal beneficiaries in participating counties since 2015 pilot. Establishes requirements for counties/consortia/Tribal entities to submit implementation plan (Enclosure 4 template) for DHCS approval, enter intergovernmental agreement, administer as Prepaid Inpatient Health Plan per 42 CFR 438.2/438.14. All providers must be Drug Medi-Cal certified.",
+    "areas": []
+  },
+  "notice/B|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "Added provider appeal process requirements: 30 calendar day deadline from county protest period conclusion to submit appeal to DHCS; untimely appeals not considered. Must serve county with copy. DHCS cannot enforce equal employment opportunity laws through this process. Required documentation includes county solicitation document and response. Contract denial must be unrelated to quality/network adequacy.",
+    "areas": []
+  },
+  "notice/C|BHIN-17-045|BHIN-21-075": {
+    "level": "Substantive",
+    "why": "Added new procedural requirements: County has 10 working days from provider's proof of service to submit written response to DHCS. County must include qualification/selection procedures, current provider capacity data and beneficiary counts (including anticipated changes), and basis for denying contract. County must serve copy to provider by certified mail, fax, or personal delivery.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-21-075|BHIN-23-001": {
+    "level": "Minor",
+    "why": "Changed 'Standard Terms and Conditions' to 'Special Terms and Conditions' (terminology correction). Updated superseded notices list from 10 older MHSUDS INs (16-005 through 19-022) to 2 recent BHINs (20-074E, 21-075). No change to effective dates (January 2022-December 2026) or program requirements.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-21-075|BHIN-23-001": {
+    "level": "Minor",
+    "why": "Removed duplicate 'section 14184.402; Medicaid State Plan' text and notice header/footer (page 2, December 17, 2021). Added cross-references to 5 BHINs (22-005, 22-011, 22-013, 22-019, 22-026). Statutory and State Plan references unchanged. No policy or requirement changes.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-21-075|BHIN-23-001": {
+    "level": "Substantive",
+    "why": "Changed effective date language: 'will be effective January 2022' became 'were effective January 2022 and BHIN 21-075 implemented those updates.' Added new requirement to align DMC-ODS with CalAIM behavioral health initiatives effective July 2022, incorporating policies from BHINs 22-005, 22-011, 22-013, 22-019, 22-026. Changed 'Standard' to 'Special' Terms and Conditions.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-21-075|BHIN-23-001": {
+    "level": "Minor",
+    "why": "Changed 'opt in to' to 'opt into'; changed enclosure reference from 'Enclosure 4' to 'Enclosure 3'; added acronym '(IA)' after 'intergovernmental agreement'; removed 'Behavioral' from 'Prepaid Inpatient Behavioral Health Plan'; spelled out 'Code of Federal Regulations (CFR)' instead of just 'CFR'; updated notice number from 21-075 to 23-001 and date from December 17, 2021 to January 6, 2023. No substantive policy changes.",
+    "areas": []
+  },
+  "notice/B|BHIN-21-075|BHIN-23-001": {
+    "level": "Minor",
+    "why": "Changed punctuation from semicolon to period after 'County's solicitation document' in item 5.A and after 'county's solicitation document' in item 5.B. No substantive policy changes to requirements or processes.",
+    "areas": []
+  },
+  "notice/C|BHIN-21-075|BHIN-23-001": {
+    "level": "Minor",
+    "why": "Changed punctuation from semicolon to period after 'county protest' in item 5.D and after 'solicitation documents' in item 6.A. Updated notice number from 21-075 to 23-001 and dates from December 17, 2021 to January 6, 2023. Added new Enclosure 5 content on DMC-ODS Provider Qualifications with practitioner qualification table. Formatting and organizational changes only.",
+    "areas": []
+  },
+  "notice/NOTE|BHIN-21-075|BHIN-23-001": {
+    "level": "Substantive",
+    "why": "Entire section added in BHIN-23-001. New content includes: requirement that stakeholder engagement is required in development of implementation plan; requirement for ASAM criteria interviews and professional qualifications; requirement for beneficiary toll-free access line that is 24/7, ADA-compliant, accessible in non-English languages; requirements for client flow description and care transitions.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-001|BHIN-24-001": {
+    "level": "Substantive",
+    "why": "Changed effective date description from 'effective January 2022 through December 2026, including program updates, which replace the Section 1115 Special Terms and Conditions used to describe the DMC-ODS program for the years 2015-2021' to 'Advancing and Innovating Medi-Cal (CalAIM), effective January 2022 through December 2026, including program updates.' Supersedes list expanded from 'BHIN 20-074E, BHIN 21-075' to 'BHIN 20-074E; BHIN 21-024; and BHIN 23-001.'",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-23-001|BHIN-24-001": {
+    "level": "Minor",
+    "why": "Expanded list of cross-references from 'BHIN 22-005; BHIN 22-011; BHIN 22-013; BHIN 22-019, BHIN 22-026' to include many additional BHINs (22-003, 22-006, 22-018, 22-045, 22-053, 22-061, 22-062, 22-067, 23-003, 23-006, 23-010, 23-012, 23-017, 23-018, 23-025, 23-026, 23-040, 23-041, 23-048, 23-049, 23-054, 23-057, 23-059, 23-064, 23-068) and APLs/MHSUDS references. No policy change, only additional cross-references.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-001|BHIN-24-001": {
+    "level": "Substantive",
+    "why": "Entire background section removed. Previously contained detailed explanation of CalAIM initiative, stakeholder engagement, CMS approval timeline, references to BHINs 21-019, 21-020, 21-021, 21-024, 21-075, 22-005, 22-011, 22-013, 22-019, 22-026, policy guidance updates replacing Section 1115 STCs for 2015-2021, and W&I Code section 14184.102(d) compliance requirements. Now completely blank.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-001|BHIN-24-001": {
+    "level": "Minor",
+    "why": "The 'before' text contains substantive policy content describing the DMC-ODS program, eligibility, county participation, and service requirements. The 'after' text is a table of contents listing page topics and page numbers. This represents a structural/formatting change from policy narrative to a navigation index, not a change in actual policy requirements or obligations.",
+    "areas": []
+  },
+  "notice/B|BHIN-23-001|BHIN-24-001": {
+    "level": "Substantive",
+    "why": "Section B was completely removed. It previously established provider appeal procedures including: counties must demonstrate contract denial was unrelated to quality/network adequacy, 30 calendar day appeal deadline from county protest conclusion, required appeal documentation (solicitation, response, written decision, protest materials, county decision, supporting evidence), and service requirements. Removal eliminates these procedural rights and requirements.",
+    "areas": []
+  },
+  "notice/C|BHIN-23-001|BHIN-24-001": {
+    "level": "Substantive",
+    "why": "Section C was completely removed. It previously specified county response requirements in provider appeals: 10 working day deadline from proof of service, required documentation (qualification/selection procedures, current provider/capacity/beneficiary data with rationale for changes, basis for contract denial), service requirements, and DMC-ODS provider qualifications table. Removal eliminates these county obligations and provider qualification standards.",
+    "areas": []
+  },
+  "notice/NOTE|BHIN-23-001|BHIN-24-001": {
+    "level": "Minor",
+    "why": "Removed a section containing implementation plan instructions and review notes (e.g., stakeholder engagement requirements, client flow descriptions, beneficiary notification procedures). This appears to be instructional/procedural guidance removed from the document rather than a change to substantive policy requirements.",
+    "areas": []
+  },
+  "notice/BACKGROUND-2|BHIN-23-001|BHIN-24-001": {
+    "level": "Substantive",
+    "why": "Added new background section establishing CalAIM initiative context, referencing W&I Code sections 14184.401 and 14184.402, Medicaid State Plan amendments, and superseding multiple 2023 BHINs (23-003, 23-006, 23-010, 23-012, 23-017, 23-018, 23-025, 23-026, 23-040, 23-041, 23-048, 23-049, 23-054, 23-057, 23-059, 23-064, 23-068) and SPA 23-0026. Establishes that this BHIN updates DMC-ODS requirements for 2022-2026 period.",
+    "areas": []
+  },
+  "notice/POLICY-2|BHIN-23-001|BHIN-24-001": {
+    "level": "Substantive",
+    "why": "Added new policy section defining DMC-ODS program scope, eligibility (adult members in participating counties and all members under age 21 in all counties), County of Residence determination via MEDS/MEDSLITE, EPSDT mandate under Social Security Act Section 1905(r), ASAM Criteria-based continuum of care, provider certification requirements, and MCP contracting options. Establishes core program requirements and population eligibility.",
+    "areas": []
+  }
+}

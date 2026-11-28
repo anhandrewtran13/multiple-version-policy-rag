@@ -1,0 +1,48 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-14-022": "/files/bhin/BHIN-14-022-V.14.22.0-20140716.pdf",
+    "BHIN-23-053": "/files/bhin/BHIN-23-053-V.23.53.0-20231016.pdf",
+    "BHIN-23-066": "/files/bhin/BHIN-23-066-V.23.66.0-20231120.pdf",
+    "BHIN-24-022": "/files/bhin/BHIN-24-022-V.24.22.0-20240606.pdf",
+    "BHIN-25-017": "/files/bhin/BHIN-25-017-V.25.17.0-20250425.pdf",
+    "BHIN-26-004": "/files/bhin/BHIN-26-004-V.26.4.0-20260209.pdf"
+  },
+  "dates": {
+    "BHIN-14-022": "2014-07-16",
+    "BHIN-23-053": "2023-10-16",
+    "BHIN-23-066": "2023-11-20",
+    "BHIN-24-022": "2024-06-06",
+    "BHIN-25-017": "2025-04-25",
+    "BHIN-26-004": "2026-02-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-004: Substance Use Disorder (SUD) Recovery or Treatment Facilities’ Licensur…",
+  "topic": "Substance Use Disorder (SUD) Recovery or Treatment Facilities’ Licensur…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-004",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-25-017",
+    "BHIN-26-004"
+  ],
+  "quick": [
+    [
+      "BHIN-25-017",
+      "BHIN-26-004",
+      "BHIN-25-017 to BHIN-26-004"
+    ],
+    [
+      "BHIN-14-022",
+      "BHIN-26-004",
+      "BHIN-14-022 to BHIN-26-004"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

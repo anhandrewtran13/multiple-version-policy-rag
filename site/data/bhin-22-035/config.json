@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-075": "/files/bhin/BHIN-20-075-V.20.75.0-20201229.pdf",
+    "BHIN-22-035": "/files/bhin/BHIN-22-035-V.22.35.0-20220708.pdf"
+  },
+  "dates": {
+    "BHIN-20-075": "2020-12-29",
+    "BHIN-22-035": "2022-07-08"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-035: Supercedes BHIN 20-075 . Implementation and Reporting Requirements of t…",
+  "topic": "Supercedes BHIN 20-075 . Implementation and Reporting Requirements of t…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-22-035",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-20-075",
+    "BHIN-22-035"
+  ],
+  "quick": [
+    [
+      "BHIN-20-075",
+      "BHIN-22-035",
+      "BHIN-20-075 to BHIN-22-035"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

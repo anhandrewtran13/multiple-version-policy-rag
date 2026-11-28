@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-042": "/files/bhin/BHIN-23-042-V.23.42.0-20230830.pdf"
+  },
+  "dates": {
+    "BHIN-23-042": "2023-08-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-042: County Drug Medi-Cal Organized Delivery System 274 Provider Network Dat…",
+  "topic": "County Drug Medi-Cal Organized Delivery System 274 Provider Network Dat…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-042",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-042",
+    "BHIN-23-042"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

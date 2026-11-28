@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-043": "/files/bhin/BHIN-23-043-V.23.43.0-20230831.pdf"
+  },
+  "dates": {
+    "BHIN-23-043": "2023-08-31"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-043: Mental Health Services Act (MHSA) Annual Program Review",
+  "topic": "Mental Health Services Act (MHSA) Annual Program Review",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-043",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-043",
+    "BHIN-23-043"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

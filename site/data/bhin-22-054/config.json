@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-054": "/files/bhin/BHIN-22-054-V.22.54.0-20220929.pdf"
+  },
+  "dates": {
+    "BHIN-22-054": "2022-09-29"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-054: Updated Claiming Logic for MCHIP and Emergency Services Claims in the S…",
+  "topic": "Updated Claiming Logic for MCHIP and Emergency Services Claims in the S…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-054",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-054",
+    "BHIN-22-054"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

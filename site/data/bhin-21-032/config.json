@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-032": "/files/bhin/BHIN-21-032-V.21.32.0-20210708.pdf"
+  },
+  "dates": {
+    "BHIN-21-032": "2021-07-08"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-032: County of Responsibility and Reimbursement for Drug Medi-Cal (DMC) and…",
+  "topic": "County of Responsibility and Reimbursement for Drug Medi-Cal (DMC) and…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-032",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-032",
+    "BHIN-21-032"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

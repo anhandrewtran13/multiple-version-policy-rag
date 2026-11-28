@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-020": "/files/bhin/BHIN-20-020-V.20.20.0-20200522.pdf",
+    "BHIN-24-047": "/files/bhin/BHIN-24-047-V.24.47.0-20241230.pdf"
+  },
+  "dates": {
+    "BHIN-20-020": "2020-05-22",
+    "BHIN-24-047": "2024-12-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-047: Behavioral Health Cost Rate Policy for Federal Formulary and Discretion…",
+  "topic": "Behavioral Health Cost Rate Policy for Federal Formulary and Discretion…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-24-047",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-20-020",
+    "BHIN-24-047"
+  ],
+  "quick": [
+    [
+      "BHIN-20-020",
+      "BHIN-24-047",
+      "BHIN-20-020 to BHIN-24-047"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

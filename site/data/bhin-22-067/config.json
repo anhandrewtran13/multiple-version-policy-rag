@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-067": "/files/bhin/BHIN-22-067-V.22.67.0-20221223.pdf"
+  },
+  "dates": {
+    "BHIN-22-067": "2022-12-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-067: Annual Reporting Requirements for Medi-Cal Peer Support Specialist Cert…",
+  "topic": "Annual Reporting Requirements for Medi-Cal Peer Support Specialist Cert…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-067",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-067",
+    "BHIN-22-067"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

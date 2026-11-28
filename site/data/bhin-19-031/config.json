@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-031": "/files/bhin/BHIN-19-031-V.19.31.0-20190617.pdf"
+  },
+  "dates": {
+    "BHIN-19-031": "2019-06-17"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-031: Drug Medi-Cal Organized Delivery System Intensive Outpatient Services C…",
+  "topic": "Drug Medi-Cal Organized Delivery System Intensive Outpatient Services C…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-031",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-031",
+    "BHIN-19-031"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

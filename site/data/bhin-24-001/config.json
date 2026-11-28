@@ -1,0 +1,44 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-17-045": "/files/bhin/BHIN-17-045-V.17.45.0-20170914.pdf",
+    "BHIN-21-075": "/files/bhin/BHIN-21-075-V.21.75.0-20211217.pdf",
+    "BHIN-23-001": "/files/bhin/BHIN-23-001-V.23.1.0-20230106.pdf",
+    "BHIN-24-001": "/files/bhin/BHIN-24-001-V.24.1.0-20231221.pdf"
+  },
+  "dates": {
+    "BHIN-17-045": "2017-09-14",
+    "BHIN-21-075": "2021-12-17",
+    "BHIN-23-001": "2023-01-06",
+    "BHIN-24-001": "2023-12-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-001: Drug Medi-Cal Organized Delivery System (DMC-ODS) Requirements for the…",
+  "topic": "Drug Medi-Cal Organized Delivery System (DMC-ODS) Requirements for the…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-24-001",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-23-001",
+    "BHIN-24-001"
+  ],
+  "quick": [
+    [
+      "BHIN-23-001",
+      "BHIN-24-001",
+      "BHIN-23-001 to BHIN-24-001"
+    ],
+    [
+      "BHIN-17-045",
+      "BHIN-24-001",
+      "BHIN-17-045 to BHIN-24-001"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-011": "/files/bhin/BHIN-18-011-V.18.11.0-20180213.pdf",
+    "BHIN-20-012": "/files/bhin/BHIN-20-012-V.20.12.0-20200403.pdf",
+    "BHIN-21-023": "/files/bhin/BHIN-21-023-V.21.23.0-20210524.pdf",
+    "BHIN-22-033": "/files/bhin/BHIN-22-033-V.22.33.0-20220624.pdf",
+    "BHIN-23-041": "/files/bhin/BHIN-23-041-V.23.41.0-20230830.pdf",
+    "BHIN-24-020": "/files/bhin/BHIN-24-020-V.24.20.0-20240528.pdf",
+    "BHIN-25-013": "/files/bhin/BHIN-25-013-V.25.13.0-20250425.pdf",
+    "BHIN-26-015": "/files/bhin/BHIN-26-015-V.26.15.0-20260401.pdf",
+    "BHIN-26-023": "/files/bhin/BHIN-26-023-V.26.23.0-20260623.pdf"
+  },
+  "dates": {
+    "BHIN-18-011": "2018-02-13",
+    "BHIN-20-012": "2020-04-03",
+    "BHIN-21-023": "2021-05-24",
+    "BHIN-22-033": "2022-06-24",
+    "BHIN-23-041": "2023-08-30",
+    "BHIN-24-020": "2024-05-28",
+    "BHIN-25-013": "2025-04-25",
+    "BHIN-26-015": "2026-04-01",
+    "BHIN-26-023": "2026-06-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-023: 2026 Behavioral Health Network Adequacy Certification Requirements: Est…",
+  "topic": "2026 Behavioral Health Network Adequacy Certification Requirements: Est…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-023",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-26-015",
+    "BHIN-26-023"
+  ],
+  "quick": [
+    [
+      "BHIN-26-015",
+      "BHIN-26-023",
+      "BHIN-26-015 to BHIN-26-023"
+    ],
+    [
+      "BHIN-18-011",
+      "BHIN-26-023",
+      "BHIN-18-011 to BHIN-26-023"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-019": "/files/bhin/BHIN-23-019-V.23.19.0-20230609.pdf"
+  },
+  "dates": {
+    "BHIN-23-019": "2023-06-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-019: Administrative Day Rate for Fee-For-Service/Medi-Cal Hospitals for Fisc…",
+  "topic": "Administrative Day Rate for Fee-For-Service/Medi-Cal Hospitals for Fisc…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-019",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-019",
+    "BHIN-23-019"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

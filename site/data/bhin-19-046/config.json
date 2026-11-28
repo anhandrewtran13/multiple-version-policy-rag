@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-046": "/files/bhin/BHIN-19-046-V.19.46.0-20191003.pdf"
+  },
+  "dates": {
+    "BHIN-19-046": "2019-10-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-046: Mental Health Services Act (MHSA) County Population for Fiscal Year 201…",
+  "topic": "Mental Health Services Act (MHSA) County Population for Fiscal Year 201…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-046",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-046",
+    "BHIN-19-046"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

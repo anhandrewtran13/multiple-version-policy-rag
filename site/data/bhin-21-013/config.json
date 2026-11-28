@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-013": "/files/bhin/BHIN-21-013-V.21.13.0-20210415.pdf"
+  },
+  "dates": {
+    "BHIN-21-013": "2021-04-15"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-013: Implementation of the Family Urgent Response System (FURS), County Mobi…",
+  "topic": "Implementation of the Family Urgent Response System (FURS), County Mobi…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-013",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-013",
+    "BHIN-21-013"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

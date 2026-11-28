@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-060": "/files/bhin/BHIN-16-060-V.16.60.0-20161201.pdf"
+  },
+  "dates": {
+    "BHIN-16-060": "2016-12-01"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-060: California Guidelines for the Use of Psychotropic Medication with Child…",
+  "topic": "California Guidelines for the Use of Psychotropic Medication with Child…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-060",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-060",
+    "BHIN-16-060"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

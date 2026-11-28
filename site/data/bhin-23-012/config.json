@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-012": "/files/bhin/BHIN-23-012-V.23.12.0-20230328.pdf"
+  },
+  "dates": {
+    "BHIN-23-012": "2023-03-28"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-012: Medi-Cal Peer Support Specialist Certification Fee Schedule Requirement…",
+  "topic": "Medi-Cal Peer Support Specialist Certification Fee Schedule Requirement…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-012",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-012",
+    "BHIN-23-012"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

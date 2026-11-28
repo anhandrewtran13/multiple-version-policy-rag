@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-010": "/files/bhin/BHIN-21-010-V.21.10.0-20210226.pdf"
+  },
+  "dates": {
+    "BHIN-21-010": "2021-02-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-010: Fiscal Year 2019-20 Cost Report Policy",
+  "topic": "Fiscal Year 2019-20 Cost Report Policy",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-010",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-010",
+    "BHIN-21-010"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

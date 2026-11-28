@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-25-019": "/files/bhin/BHIN-25-019-V.25.19.0-20250512.pdf"
+  },
+  "dates": {
+    "BHIN-25-019": "2025-05-12"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-019: Transgender, Gender Diverse, or Intersex Cultural Competency Training P…",
+  "topic": "Transgender, Gender Diverse, or Intersex Cultural Competency Training P…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-25-019",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-25-019",
+    "BHIN-25-019"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

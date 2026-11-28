@@ -1,0 +1,22 @@
+{
+  "notice/REFERENCE|BHIN-21-047|BHIN-23-018": {
+    "level": "Minor",
+    "why": "Section title modified from 'DHCS telehealth policy' to add 'systems' ('DHCS systems telehealth policy'), but no substantive policy change indicated in the content.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-21-047|BHIN-23-018": {
+    "level": "Minor",
+    "why": "Title changed from 'Provide guidance on the Medi-Cal telehealth policy' to 'systems telehealth policy' - minor wording adjustment without substantive policy impact.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-21-047|BHIN-23-018": {
+    "level": "Substantive",
+    "why": "Major changes: (1) Removed temporary PHE flexibilities ending Dec 31, 2022 and stakeholder workgroup language; (2) Added formal telehealth definition from Bus. & Prof. Code § 2290.5; (3) Clarified telehealth includes synchronous audio-only and video but excludes asynchronous/remote monitoring; (4) Added reference to new Telehealth Policy Paper and 2022 statutory authority changes; (5) Added clinical appropriateness requirement.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-21-047|BHIN-23-018": {
+    "level": "Substantive",
+    "why": "Major policy changes: (1) Removed telephone modality, now only synchronous audio-only and video telehealth allowed; (2) Removed fee-for-service and managed care physical health from scope, now only SMHS, DMC-ODS, and DMC programs; (3) Added explicit patient right to request in-person services; (4) Removed COVID-19 PHE enforcement discretion language for HIPAA (Facebook Messenger, Skype, etc.); (5) Added new provider requirements including California licensure/enrollment and Business & Profession",
+    "areas": []
+  }
+}

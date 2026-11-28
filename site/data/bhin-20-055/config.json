@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-055": "/files/bhin/BHIN-20-055-V.20.55.0-20200924.pdf"
+  },
+  "dates": {
+    "BHIN-20-055": "2020-09-24"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-055: Disaster Management for Department of Health Care Services (DHCS) Licen…",
+  "topic": "Disaster Management for Department of Health Care Services (DHCS) Licen…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-055",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-055",
+    "BHIN-20-055"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

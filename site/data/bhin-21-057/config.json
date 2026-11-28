@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-057": "/files/bhin/BHIN-21-057-V.21.57.0-20210917.pdf"
+  },
+  "dates": {
+    "BHIN-21-057": "2021-09-17"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-057: Mental Health Services Act (MHSA) Allocation and Methodology for Fiscal…",
+  "topic": "Mental Health Services Act (MHSA) Allocation and Methodology for Fiscal…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-057",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-057",
+    "BHIN-21-057"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

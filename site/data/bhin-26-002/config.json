@@ -1,0 +1,42 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-043": "/files/bhin/BHIN-20-043-V.20.43.0-20200708.pdf",
+    "BHIN-21-073": "/files/bhin/BHIN-21-073-V.21.73.0-20211210.pdf",
+    "BHIN-26-002": "/files/bhin/BHIN-26-002-V.26.2.0-20260120.pdf"
+  },
+  "dates": {
+    "BHIN-20-043": "2020-07-08",
+    "BHIN-21-073": "2021-12-10",
+    "BHIN-26-002": "2026-01-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-002: Access Criteria to Specialty Mental Health Services Delivery System Enc…",
+  "topic": "Access Criteria to Specialty Mental Health Services Delivery System Enc…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-002",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-21-073",
+    "BHIN-26-002"
+  ],
+  "quick": [
+    [
+      "BHIN-21-073",
+      "BHIN-26-002",
+      "BHIN-21-073 to BHIN-26-002"
+    ],
+    [
+      "BHIN-20-043",
+      "BHIN-26-002",
+      "BHIN-20-043 to BHIN-26-002"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

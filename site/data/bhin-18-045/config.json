@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-045": "/files/bhin/BHIN-18-045-V.18.45.0-20181001.pdf"
+  },
+  "dates": {
+    "BHIN-18-045": "2018-10-01"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-045: Mental Health Services Act (MHSA) Reporting Veterans Spending",
+  "topic": "Mental Health Services Act (MHSA) Reporting Veterans Spending",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-045",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-045",
+    "BHIN-18-045"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

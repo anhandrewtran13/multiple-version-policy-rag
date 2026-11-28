@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-064": "/files/bhin/BHIN-22-064-V.22.64.0-20221219.pdf"
+  },
+  "dates": {
+    "BHIN-22-064": "2022-12-19"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-064: Superseded by BHIN 23-025 . Medi-Cal Mobile Crisis Services Benefit Imp…",
+  "topic": "Superseded by BHIN 23-025 . Medi-Cal Mobile Crisis Services Benefit Imp…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-064",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-064",
+    "BHIN-22-064"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

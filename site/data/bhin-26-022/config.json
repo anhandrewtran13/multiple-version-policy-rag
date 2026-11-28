@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-26-022": "/files/bhin/BHIN-26-022-V.26.22.0-20260622.pdf"
+  },
+  "dates": {
+    "BHIN-26-022": "2026-06-22"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-022: Narcotic Treatment Program (NTP) Counseling Unit Threshold and Manual R…",
+  "topic": "Narcotic Treatment Program (NTP) Counseling Unit Threshold and Manual R…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-26-022",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-26-022",
+    "BHIN-26-022"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

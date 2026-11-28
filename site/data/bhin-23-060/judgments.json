@@ -1,0 +1,42 @@
+{
+  "notice/BACKGROUND|BHIN-19-020|BHIN-20-062E": {
+    "level": "Substantive",
+    "why": "Added new regulatory framework: Managed Care Rule (May 2016) revising 42 CFR, MHPs classified as PIHPs, three parts of network adequacy standards (42 CFR 438.68, 438.206, 438.207), W&I Code 14197 with DHCS authority to interpret via IN. Removed specific Assessment Record data element details and two questions MHPs must answer. Changed document header/contact info.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-19-020|BHIN-20-062E": {
+    "level": "Substantive",
+    "why": "Complete restructure: Old version detailed Phase One/Two data element submission (90-day collection, 120-day submission deadlines, specific ARN fields). New version adds Section 1 on Network Adequacy Standards, references IN 20-012 requiring MHP reports with specific data elements (beneficiary name, request date, referral source, assessment date, explanation, appointments/no-shows), introduces Timely Access Data Tool (TADT) for interim standardized collection until CSI updates, notes Phase One b",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-19-020|BHIN-20-062E": {
+    "level": "Substantive",
+    "why": "New section added. Specifies this IN updates MHPs on network adequacy compliance data submission requirements and transition from Phase One to Phase Two of CSI Assessment Record. States this IN (20-062E) supersedes MHSUDS IN 19-020.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-19-020|BHIN-20-062E": {
+    "level": "Minor",
+    "why": "Added a REFERENCE section citing BHIN 20-012 and MHSUDS IN 19-020. This is a cross-reference addition with no substantive policy change to requirements, deadlines, eligibility, or processes.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-062E|BHIN-23-060": {
+    "level": "Substantive",
+    "why": "Removed references to 2015 waiver approval (July 1, 2015-June 30, 2020), STCs, MHSUDS IN 19-020, and July 19, 2017 timely access standards publication. Added March 2019 guidance on CSI Assessment Record, Phase One reporting starting August 2019, November 2020/January 2021 guidance, TADT development in July 2020, mandatory TADT submission in April 2021, and corrective action plans for non-compliance. Changed W&I Code subdivision (i) to (j).",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-062E|BHIN-23-060": {
+    "level": "Substantive",
+    "why": "Completely replaced policy content. Old version detailed network adequacy tracking requirements, 10 business day non-urgent non-psychiatry and 15 business day psychiatry appointment standards, IN 20-012 reporting requirements, specific data elements (beneficiary name, request date, referral source, assessment date, no-show info), CSI Assessment Record Phase One/Two, and TADT development. New version states effective August 30, 2023, MHPs no longer submit via CSI Assessment Record Type A, only vi",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-20-062E|BHIN-23-060": {
+    "level": "Minor",
+    "why": "Changed from 'transition from Phase One to Phase Two of the Client and ServiceInformation (CSI), Assessment Record data submission' to 'transition from the Client and Services Information (CSI) Assessment Record (CSI Record Type = A) data submission to the Timely Access Data Tool (TADT).' Removed reference to superseding MHSUDS IN 19-020. Corrected spacing in 'ServiceInformation' to 'Services Information.'",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-062E|BHIN-23-060": {
+    "level": "Minor",
+    "why": "The REFERENCE section was modified to cite different prior notices (BHIN 20-012 and MHSUDS IN 19-020), but without seeing the specific content change, this appears to be an update to cross-references only, which is a minor administrative change.",
+    "areas": []
+  }
+}

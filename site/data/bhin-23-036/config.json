@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-036": "/files/bhin/BHIN-23-036-V.23.36.0-20230814.pdf"
+  },
+  "dates": {
+    "BHIN-23-036": "2023-08-14"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-036: CalAIM Behavioral Health Payment Reform Allocation Enclosure 1: Allocat…",
+  "topic": "CalAIM Behavioral Health Payment Reform Allocation Enclosure 1: Allocat…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-036",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-036",
+    "BHIN-23-036"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

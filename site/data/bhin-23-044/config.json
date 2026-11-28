@@ -1,0 +1,42 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-053": "/files/bhin/BHIN-21-053-V.21.53.0-20211203.pdf",
+    "BHIN-22-063": "/files/bhin/BHIN-22-063-V.22.63.0-00000000.pdf",
+    "BHIN-23-044": "/files/bhin/BHIN-23-044-V.23.44.0-20230906.pdf"
+  },
+  "dates": {
+    "BHIN-21-053": "2021-12-03",
+    "BHIN-22-063": "0000-00-00",
+    "BHIN-23-044": "2023-09-06"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-044: Behavioral Health Audit for Specialty Mental Health Services (SMHS), Dr…",
+  "topic": "Behavioral Health Audit for Specialty Mental Health Services (SMHS), Dr…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-044",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-063",
+    "BHIN-23-044"
+  ],
+  "quick": [
+    [
+      "BHIN-22-063",
+      "BHIN-23-044",
+      "BHIN-22-063 to BHIN-23-044"
+    ],
+    [
+      "BHIN-21-053",
+      "BHIN-23-044",
+      "BHIN-21-053 to BHIN-23-044"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

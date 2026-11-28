@@ -1,0 +1,52 @@
+{
+  "notice/PURPOSE|BHIN-21-056|BHIN-22-043": {
+    "level": "Substantive",
+    "why": "Changed from informing counties about compliance monitoring activities beginning FY 2021/22 to informing about document submission and due date for FY 2022/23 ACMA. This shifts the purpose from announcing new monitoring activities to specifying submission requirements and deadlines for a different fiscal year.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-21-056|BHIN-22-043": {
+    "level": "Minor",
+    "why": "Updated cross-references: 1915(b) Waiver simplified from 'Special Terms and Conditions' to just section reference; MHP Contract changed Exhibit E Section C to 5(C); DMC-ODS changed from Interagency Agreement to Intergovernmental Agreement with updated article numbers (II.C, II.H.2, III.HH, III.RR, III.VV vs C, H.2, AA, EE, KK, OO); removed 1115 Waiver and DMC State-Plan Contract; updated BHIN number to 22-043 dated August 10, 2022.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-21-056|BHIN-22-043": {
+    "level": "Substantive",
+    "why": "Changed from announcing that CPOMB will start conducting Ongoing Compliance Monitoring (OCM) activities beginning FY 21/22 to stating that CPOMB began conducting these activities in FY 21/22 per BHIN 21-056, and officially renaming OCM to ACMA (Annual Compliance Monitoring Activities). This represents a shift from future implementation to past implementation plus formal renaming of the program.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-21-056|BHIN-22-043": {
+    "level": "Substantive",
+    "why": "Major reduction in required documentation submissions. FY 22/23 eliminates submission of Advance Directives, Beneficiary Handbook, Implementation Plan, Language/Format Requirements, MOU with MCP, and Provider Selection/Monitoring documents. Now only requires Provider Directories and DMC Provider Monitoring Reports, plus new attestation forms DHCS 1738 and DHCS 1730. Quarterly review schedule (Q2-Q4) removed entirely.",
+    "areas": []
+  },
+  "notice/NOTE|BHIN-21-056|BHIN-22-043": {
+    "level": "Substantive",
+    "why": "Eliminated entire quarterly review schedule (Q2: Advanced Directive, Provider Directory, Language/Formatting; Q3: Implementation Plan, Provider Selection/Monitoring, MOU; Q4: Attestation, Beneficiary Handbook). Changed CAP submission deadline from 60 days to unspecified. Changed submission method from secure email to managed file transfer system. Added 30 business day correction period. Updated contract references from 2017-2022 to 2022-2027.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-22-043|BHIN-23-047": {
+    "level": "Substantive",
+    "why": "Changed the fiscal year from FY 2022/23 to FY 2023-24 for ACMA compliance document submission and due date. This is a substantive change in the effective period and deadline for county behavioral health programs.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-043|BHIN-23-047": {
+    "level": "Minor",
+    "why": "Updated notice number from 22-043 to 23-047, date from August 10, 2022 to September 13, 2023, minor wording changes ('Regulation' to 'Regulations', added '(W&I)' abbreviation, removed 'DHCS' before 'DMC Contract'). No policy changes, only formatting and header updates.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-043|BHIN-23-047": {
+    "level": "Minor",
+    "why": "Renamed 'County/Provider Operations and Monitoring Branch' to 'Medi-Cal Behavioral Health Oversight and Monitoring Division (MCBH-OMD)', reordered 'DMC/DMC-ODS' to 'DMC-ODS/DMC', expanded 'BHIN' abbreviation. No substantive policy or requirement changes, only organizational name and wording updates.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-043|BHIN-23-047": {
+    "level": "Substantive",
+    "why": "Changed division name from 'A&I' to 'DHCS A&I Division' and 'MCBHD' to 'MCBH-OMD'. Removed 'KEY CHANGES' section describing FY 21/22 compliance improvements and reduction in documentation requirements. Removed references to attestation forms DHCS 1738 and DHCS 1730 and the list of requirements MHPs and DMC-ODS counties must comply with. This affects who is responsible and what processes apply.",
+    "areas": []
+  },
+  "notice/NOTE|BHIN-22-043|BHIN-23-047": {
+    "level": "Substantive",
+    "why": "Expanded scope: Language and Format Requirements now apply to DMC counties (previously 'These forms do not apply to DMC counties'). Added requirement for 'supporting documents' to be submitted with attestations for both MHP and DMC-ODS/DMC. Changed 'DMC-ODS Attestation' to 'DMC-ODS/DMC Attestation' and added DMC State Plan. Changed citation format (42 C.F.R. to 42 CFR, Cal. Code Regs. to CCR).",
+    "areas": []
+  }
+}

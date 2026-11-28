@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-027": "/files/bhin/BHIN-23-027-V.23.27.0-20230626.pdf"
+  },
+  "dates": {
+    "BHIN-23-027": "2023-06-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-027: Obligations Related to Indian Health Care Providers in Drug Medi-Cal (D…",
+  "topic": "Obligations Related to Indian Health Care Providers in Drug Medi-Cal (D…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-027",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-027",
+    "BHIN-23-027"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

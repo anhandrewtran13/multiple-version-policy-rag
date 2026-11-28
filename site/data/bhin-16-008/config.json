@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-008": "/files/bhin/BHIN-16-008-V.16.8.0-20160216.pdf"
+  },
+  "dates": {
+    "BHIN-16-008": "2016-02-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-008: Elimination of the Other Health Coverage Edit in the Short-Doyle Medi-C…",
+  "topic": "Elimination of the Other Health Coverage Edit in the Short-Doyle Medi-C…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-008",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-008",
+    "BHIN-16-008"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

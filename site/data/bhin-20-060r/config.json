@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-060R": "/files/bhin/BHIN-20-060R-V.20.60.0-20201016.pdf"
+  },
+  "dates": {
+    "BHIN-20-060R": "2020-10-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-060R: Co-Practitioner Claim Submission Requirements",
+  "topic": "Co-Practitioner Claim Submission Requirements",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-060r",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-060R",
+    "BHIN-20-060R"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

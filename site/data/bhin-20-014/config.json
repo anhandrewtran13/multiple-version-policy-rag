@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-014": "/files/bhin/BHIN-20-014-V.20.14.0-20210616.pdf"
+  },
+  "dates": {
+    "BHIN-20-014": "2021-06-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-014: Flexibility for Residential Mental Health Facilities during the COVID-1…",
+  "topic": "Flexibility for Residential Mental Health Facilities during the COVID-1…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-014",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-014",
+    "BHIN-20-014"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-023": "/files/bhin/BHIN-16-023-V.16.23.0-20160804.pdf"
+  },
+  "dates": {
+    "BHIN-16-023": "2016-08-04"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-023: Drug Medi-Cal Claims Adjudication and Certified Public Expenditure Tran…",
+  "topic": "Drug Medi-Cal Claims Adjudication and Certified Public Expenditure Tran…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-023",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-023",
+    "BHIN-16-023"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

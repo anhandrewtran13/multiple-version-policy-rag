@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-002": "/files/bhin/BHIN-20-002-V.20.2.0-20200107.pdf"
+  },
+  "dates": {
+    "BHIN-20-002": "2020-01-07"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-002: Mental Health Plan Claiming for Specialty Mental Health Services Provid…",
+  "topic": "Mental Health Plan Claiming for Specialty Mental Health Services Provid…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-002",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-002",
+    "BHIN-20-002"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

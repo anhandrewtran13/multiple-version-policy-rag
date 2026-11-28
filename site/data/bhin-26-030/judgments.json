@@ -1,0 +1,22 @@
+{
+  "notice/REFERENCE|BHIN-22-016|BHIN-26-030": {
+    "level": "Minor",
+    "why": "Entire REFERENCE section removed (previously cited W&I sections 14197.1(b) and 14184.402(i)). This is a formatting/structural change; the legal authority still exists, just not displayed in a separate section.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-22-016|BHIN-26-030": {
+    "level": "Minor",
+    "why": "Changed 'To communicate to county MHPs federal requirements' to 'To provide county MHPs with updated guidance'; changed 'including policy changes DHCS has made' to 'Including policy changes'. Removed footnote references and header info. Core purpose (authorization guidance, Parity Rule compliance) unchanged.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-016|BHIN-26-030": {
+    "level": "Minor",
+    "why": "Changed 'beneficiaries' to 'members' throughout. Moved footnote 2 (W&I 14184.402 authority) from PURPOSE into BACKGROUND text. Updated header from 'BHIN 22-016 Page 2 April 15, 2022' to 'BHIN 26-030 Page 3 August 20, 2026'. No substantive policy changes to UM requirements, authorization procedures, or MHP responsibilities.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-016|BHIN-26-030": {
+    "level": "Minor",
+    "why": "Notice number updated from 22-016 to 26-030, date changed from April 15, 2022 to August 20, 2026. Footnote numbering shifted (16-20 vs 18-20). Terminology changed from 'beneficiaries' to 'members' (appears 3 times). Removed 'SMHS access criteria' phrase, now just 'criteria'. Minor hyphen removed ('Medicaid-coverable' to 'Medicaidcoverable'). No substantive policy changes to medical necessity definitions, authorization requirements, or processes.",
+    "areas": []
+  }
+}

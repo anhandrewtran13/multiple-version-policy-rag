@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-050": "/files/bhin/BHIN-22-050-V.22.50.0-20220921.pdf"
+  },
+  "dates": {
+    "BHIN-22-050": "2022-09-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-050: Updated Guidance for CalAIM Behavioral Health Quality Improvement Progr…",
+  "topic": "Updated Guidance for CalAIM Behavioral Health Quality Improvement Progr…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-050",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-050",
+    "BHIN-22-050"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

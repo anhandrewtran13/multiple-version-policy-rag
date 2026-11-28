@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-066": "/files/bhin/BHIN-22-066-V.22.66.0-20221221.pdf",
+    "BHIN-23-003": "/files/bhin/BHIN-23-003-V.23.3.0-20230210.pdf"
+  },
+  "dates": {
+    "BHIN-22-066": "2022-12-21",
+    "BHIN-23-003": "2023-02-10"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-003: Extended Deadlines for Medi-Cal Peer Support Specialist Grandparenting…",
+  "topic": "Extended Deadlines for Medi-Cal Peer Support Specialist Grandparenting…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-003",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-066",
+    "BHIN-23-003"
+  ],
+  "quick": [
+    [
+      "BHIN-22-066",
+      "BHIN-23-003",
+      "BHIN-22-066 to BHIN-23-003"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

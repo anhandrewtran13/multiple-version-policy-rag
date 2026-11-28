@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-24-044": "/files/bhin/BHIN-24-044-V.24.44.0-20241223.pdf",
+    "BHIN-25-044": "/files/bhin/BHIN-25-044-V.25.44.0-20251226.pdf"
+  },
+  "dates": {
+    "BHIN-24-044": "2024-12-23",
+    "BHIN-25-044": "2025-12-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-044: Enforcement Actions: Monetary Sanctions for Failure to Meet Minimum Per…",
+  "topic": "Enforcement Actions: Monetary Sanctions for Failure to Meet Minimum Per…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-25-044",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-24-044",
+    "BHIN-25-044"
+  ],
+  "quick": [
+    [
+      "BHIN-24-044",
+      "BHIN-25-044",
+      "BHIN-24-044 to BHIN-25-044"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

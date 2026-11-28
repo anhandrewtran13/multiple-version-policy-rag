@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-14-004": "/files/bhin/BHIN-14-004-V.14.4.0-20140530.pdf"
+  },
+  "dates": {
+    "BHIN-14-004": "2014-05-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-14-004: Superseded by BHIN 21-003 .Notification of Amendments to Senate Bill 36…",
+  "topic": "Superseded by BHIN 21-003 .Notification of Amendments to Senate Bill 36…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-14-004",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-14-004",
+    "BHIN-14-004"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

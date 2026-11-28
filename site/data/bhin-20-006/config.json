@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-006": "/files/bhin/BHIN-20-006-V.20.6.0-20200212.pdf"
+  },
+  "dates": {
+    "BHIN-20-006": "2020-02-12"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-006: Updates to Alcohol and/or Other Drug (AOD) Program Certification Standa…",
+  "topic": "Updates to Alcohol and/or Other Drug (AOD) Program Certification Standa…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-006",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-006",
+    "BHIN-20-006"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

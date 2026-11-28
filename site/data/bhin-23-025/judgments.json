@@ -1,0 +1,67 @@
+{
+  "notice/REFERENCES|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Added cross-reference to BHIN 23-001, removed BHIN 21-075, and minor spacing change (21- 073 vs 21-073). No substantive policy, requirement, deadline, or process change—only updated list of related notices.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Changed notice number from 22-064 (Dec 19, 2022) to 23-025 (June 19, 2023), removed address/contact header text ('Behavioral Health MS 2710 P.O. Box...'), and expanded 'SMHS' acronym to 'Specialty Mental Health Services (SMHS)'. Removed implementation deadline 'by December 31, 2023'. Core policy unchanged.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Changed notice number from 22-064 (Dec 19, 2022) to 23-025 (June 19, 2023). Changed cross-reference from 'section VIII(d)' to 'section VIII(c)' for mobile crisis implementation plan. No change to requirements, eligibility, or who must do what—only formatting and internal reference update.",
+    "areas": []
+  },
+  "notice/I|BHIN-22-064|BHIN-23-025": {
+    "level": "Substantive",
+    "why": "Changed requirement for mobile crisis teams from 'equipped to respond to drug-related overdoses, if necessary' to 'will be carrying, trained, and able to administer naloxone.' This is a specific new requirement that teams must carry naloxone and be trained to administer it, changing what teams must do and have.",
+    "areas": []
+  },
+  "notice/II|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Changed 'mobile crisis services hotline' to 'crisis services hotline connected to the dispatch of mobile crisis teams' (clarifying language); added 'when appropriate' after 'dispatch mobile crisis teams'; changed cross-reference from section VIII(a) to VIII(c); changed bullet formatting from '•' to 'a)' for first subsection. No substantive policy changes.",
+    "areas": []
+  },
+  "notice/III|BHIN-22-064|BHIN-23-025": {
+    "level": "Substantive",
+    "why": "Major change: Previously required at least two providers physically onsite; now allows one of two required team members to participate via telehealth (audio-only or video) if necessary to avoid marked delay and no safety concerns exist. Changed naloxone requirement from 'at least one trained to administer' to 'at least one carrying, trained, and able to administer.'",
+    "areas": []
+  },
+  "notice/IV|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Changes are primarily wording improvements: removed 'by the mobile crisis team' (redundant), changed 'To be reimbursable under Medi-Cal' to simpler 'Each mobile crisis services encounter shall', changed 'prepared and staffed at all times' to 'able', changed 'de-escalate' to 'deescalate', changed 'immediately upon initial contact' to 'to evaluate', added reference to APL 22-006 and '(or superseding guidance)'. No substantive policy changes to requirements.",
+    "areas": []
+  },
+  "notice/V|BHIN-22-064|BHIN-23-025": {
+    "level": "Substantive",
+    "why": "Added new requirement: 'DHCS will provide ongoing technical assistance to Medi-Cal behavioral health delivery systems to review response times and adjust timeliness standards, as needed.' This establishes a new process for reviewing and potentially adjusting the 60-minute urban and 120-minute rural response time standards. Also moved community partner list and footnotes to different location (formatting).",
+    "areas": []
+  },
+  "notice/VI|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Removed footnote references 30 and 31 and their associated text about obtaining beneficiary consent and W&I § 14184.102(j). Moved footnote 32 and 33 references. Added text 'The mobile crisis team may check with the beneficiary or their significant support collateral(s), if appropriate; the beneficiary's MCP; or the' at end. These are formatting/organizational changes without substantive policy impact.",
+    "areas": []
+  },
+  "notice/VII|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Changes are primarily formatting: spacing in 'Community- Based' hyphenation, removal of double period after 'no modifier', relocation of footnotes 36-37 from mid-text to later in section, and updated notice header from '22-064 Page 24 December 19, 2022' to '23-025 Page 26 June 19, 2023'. No substantive policy, claiming procedure, reimbursement methodology, or requirement changes.",
+    "areas": []
+  },
+  "notice/VIII|BHIN-22-064|BHIN-23-025": {
+    "level": "Substantive",
+    "why": "Extended implementation deadline for 12 small counties (Alpine, Amador, Colusa, Del Norte, Glenn, Inyo, Mariposa, Modoc, Mono, Plumas, Sierra, Trinity) from December 31, 2023 to June 30, 2024. Changed implementation plan submission deadline for these counties to April 30, 2024 (vs. October 31, 2023 for others). Cross-reference updated from VIII(d) to VIII(c) and VIII(d) for training curriculum.",
+    "areas": []
+  },
+  "notice/IX|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Minor wording changes: added Oxford comma in 'demographic, process, and outcomes' and 'orientation, and gender'; changed 'Timing of follow-up check-ins provided' to 'Information about follow-up check-ins' (less specific wording but no policy change). Updated notice header from '22-064 Page 29 December 19, 2022' to '23-025 Page 32 June 19, 2023'.",
+    "areas": []
+  },
+  "notice/X|BHIN-22-064|BHIN-23-025": {
+    "level": "Minor",
+    "why": "Changed contact email from countysupport@dhcs.ca.gov to MCBHPD@dhcs.ca.gov. Updated signature block: Ivan Bhardwaj's title changed from 'Acting Chief Medi-Cal Behavioral Health Division' to 'Chief Medi-Cal Behavioral Health Policy Division'. Removed 'Enclosure' reference. No policy or requirement changes.",
+    "areas": []
+  }
+}

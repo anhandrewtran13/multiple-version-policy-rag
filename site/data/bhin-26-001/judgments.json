@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-20-043|BHIN-26-001": {
+    "level": "Substantive",
+    "why": "Complete change in scope: from ICD-10 diagnosis code updates effective October 1, 2019 to medical necessity criteria for psychiatric inpatient hospital services, psychiatric inpatient hospital professional services, and psychiatric health facility services. Different effective date (January 20, 2026), different subject matter, different requirements.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-043|BHIN-26-001": {
+    "level": "Substantive",
+    "why": "References changed from CFR Title 45 Section 162.1002 to W&I Code Sections 14059.5 and 14184.402, U.S. Code Title 42 Section 1396d, BHIN 26-002, BHIN 22-017. New background section added defining medical necessity criteria for BHPs, SMHS delivery system access criteria per W&I Code 14184.402(c)(d), and defining inpatient SMHS scope and requirements.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-043|BHIN-26-001": {
+    "level": "Substantive",
+    "why": "Entire section removed. Previously required MHPs to use ICD-10 diagnosis codes for SMHS claims reimbursement per Federal Financial Participation requirements. Removal eliminates this specific requirement and annual update notification.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-043|BHIN-26-001": {
+    "level": "Substantive",
+    "why": "Changed from listing 30 specific ICD-10 diagnosis codes added for inpatient SMHS (e.g., F10.159, F11.159, substance-induced psychotic disorders) to establishing medical necessity criteria per W&I Code 14059.5. New version requires member cannot be safely treated at lower level of care AND requires inpatient SMHS due to mental disorder. Added provisions for services prior to diagnosis, co-occurring SUD, concurrent NSMHS/SMHS. Supersedes BHIN 20-043 for outpatient per BHIN 21-073.",
+    "areas": []
+  }
+}

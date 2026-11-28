@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-028": "/files/bhin/BHIN-20-028-V.20.28.0-20200610.pdf"
+  },
+  "dates": {
+    "BHIN-20-028": "2020-06-10"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-028: Drug Medi-Cal Reimbursement Rates for Fiscal Year 2020-21 Exhibit A – D…",
+  "topic": "Drug Medi-Cal Reimbursement Rates for Fiscal Year 2020-21 Exhibit A – D…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-028",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-028",
+    "BHIN-20-028"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

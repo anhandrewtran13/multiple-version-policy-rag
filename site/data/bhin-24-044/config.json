@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-24-044": "/files/bhin/BHIN-24-044-V.24.44.0-20241223.pdf"
+  },
+  "dates": {
+    "BHIN-24-044": "2024-12-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-044: Enforcement Actions: Monetary Sanctions for Failure to Meet or Exceed M…",
+  "topic": "Enforcement Actions: Monetary Sanctions for Failure to Meet or Exceed M…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-24-044",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-24-044",
+    "BHIN-24-044"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

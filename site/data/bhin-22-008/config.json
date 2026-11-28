@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-008": "/files/bhin/BHIN-22-008-V.22.8.0-20220316.pdf"
+  },
+  "dates": {
+    "BHIN-22-008": "2022-03-16"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-008: Exemption from Registration or Certification Requirement: Assembly Bill…",
+  "topic": "Exemption from Registration or Certification Requirement: Assembly Bill…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-008",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-008",
+    "BHIN-22-008"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-032": "/files/bhin/BHIN-22-032-V.22.32.0-20220609.pdf"
+  },
+  "dates": {
+    "BHIN-22-032": "2022-06-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-032: County Mental Health Plan 274 Provider Network Data Reporting",
+  "topic": "County Mental Health Plan 274 Provider Network Data Reporting",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-032",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-032",
+    "BHIN-22-032"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

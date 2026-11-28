@@ -1,0 +1,177 @@
+{
+  "notice/PURPOSE|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Added explicit statement that BHIN encloses several notice templates (NGR, NOABD, NAR, 'Your Rights' attachment, member nondiscrimination notice, language assistance taglines) and specifies these notices provide members with required information about their rights under Medi-Cal program. This expands the scope and deliverables of the notice.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-070|BHIN-25-015": {
+    "level": "Minor",
+    "why": "Updated cross-references: changed '22 CCR Section 54341(p)' to 'CCR, Title 22, Section 51341.1(p)', changed 'Drug Medi-Cal Contract' to 'DMC Contract', removed subdivision citations '(c), (e)' from W&I Section 14197. Added notice number 25-015 and date April 24, 2024. No policy change, only formatting and reference updates.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Removed effective date 'January 1, 2023' for parity requirements. Added statement that 'This BHIN supersedes BHIN 22-070'. Changed 'beneficiaries' to 'members'. Removed Federal Register citation details and condensed Parity Rule description. Removal of specific effective date is a substantive change affecting when requirements apply.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Removed effective date of January 1, 2023 and FY 2023-2024 monitoring/feedback timeline. Changed 'beneficiaries' to 'members' throughout. Added new recordkeeping, monitoring, and review requirements for grievances and appeals. Specified claim form name 'MC 5312' and added footnote references to 42 C.F.R. § 438.420(b)(1) and 42 C.F.R. Part 438, subpart K. Changed 'DMC counties' to 'DMC Counties' with definition.",
+    "areas": []
+  },
+  "notice/A|BHIN-22-070|BHIN-25-015": {
+    "level": "Minor",
+    "why": "Changed 'beneficiaries' to 'members' throughout. Changed 'Discrimination Grievance' to lowercase 'discrimination grievance' in most instances. Added footnote 3 defining 'discrimination grievance' with protected characteristics. Changed 'DHCS Office of Civil Rights' to 'the DHCS Office of Civil Rights'. No substantive policy changes to requirements, processes, or deadlines.",
+    "areas": []
+  },
+  "notice/A-2|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Entire section on grievance requirements removed, including: definition of 'grievance' vs. 'Adverse Benefit Determination', prohibition on discouraging grievances, oral/written filing rights, reasonable assistance requirements, 5-day acknowledgment requirement, and distinction between grievances and inquiries. This eliminates detailed grievance process requirements previously mandated.",
+    "areas": []
+  },
+  "notice/B|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section B completely changed from detailing Adverse Benefit Determination (ABD) requirements and NOABD notice content to describing the grievance process. The new version defines grievances vs. inquiries, requires acknowledgment within 5 calendar days, mandates assistance with forms/interpreter services, and prohibits discouraging grievances. The ABD content moved to Section C.",
+    "areas": []
+  },
+  "notice/C|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section C changed from appeals process requirements to ABD/NOABD requirements. New version adds California statute clarification that ABD includes denials/modifications/delays for members seeking first-time, continuation, or new services, plus failure to meet appointment time standards per W&I Code §14197(d)(1)(A). Terminology changed from 'beneficiary' to 'member' throughout.",
+    "areas": []
+  },
+  "notice/D|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section D changed from expedited appeals resolution to standard appeals process. New version: removes expedited appeal details (72-hour resolution, transfer procedures); adds 60-day filing timeframe, exhaustion requirement, oral/written filing methods, 5-day acknowledgment requirement, 30-day resolution timeframe, and deemed exhaustion if County fails timing requirements. Adds requirement to inform members they won't be liable for continued benefit costs.",
+    "areas": []
+  },
+  "notice/E|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section E completely changed content. BHIN-22-070 covered NAR (Notice of Appeal Resolution) requirements, templates, and beneficiary rights. BHIN-25-015 Section E now covers expedited review process for appeals, including timeframes (72 hours for expedited resolution, 30 days for standard), oral notice requirements, and procedures when expedited requests are denied. The NAR content moved to Section F.",
+    "areas": []
+  },
+  "notice/F|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section F completely reorganized. BHIN-22-070 covered State Hearings process. BHIN-25-015 Section F now covers NAR requirements (moved from old Section E), including new requirement that members shall NOT be held liable for costs if State Hearing upholds County's ABD (changed from MAY be held liable), references to Enclosures 12 and 13, and terminology changed from beneficiary to member throughout.",
+    "areas": []
+  },
+  "notice/G|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section G completely changed content. BHIN-22-070 covered language assistance, nondiscrimination notice, taglines, translation requirements, Section 1557 of Affordable Care Act, and May 18, 2016 Final Rule (81 FR 31375). BHIN-25-015 Section G now covers State Hearings process including exhaustion requirements, 120 calendar day filing timeframe, 90 calendar days for standard resolution, 3 working days for expedited, and 72-hour service authorization after overturned decisions.",
+    "areas": []
+  },
+  "notice/H|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section H completely changed content. Before: detailed Grievance and Appeal System oversight requirements (written policies, notification procedures, forms availability, record maintenance). After: Aid Paid Pending (APP) requirements - members' right to continue services during appeals, specific timelines (10 calendar days), conditions for APP eligibility, and when services must continue or stop.",
+    "areas": []
+  },
+  "notice/I|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section I completely changed content. Before: Service Access Requirements including detailed provider directory requirements (provider information elements, update timelines of 30 days, beneficiary rights statement). After: Translation requirements for critical notices, Nondiscrimination Notice and Notice of Availability tagline templates (Enclosures 15-16), requirement to send with specific notices (NOABD, grievance/appeal letters, NAR).",
+    "areas": []
+  },
+  "notice/J|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section J completely changed content. Before: Timely Access standards with specific appointment timeframes (10 business days for outpatient/residential, 3 business days for NTP), references to W&I Code 14197(d) and H&S Code 1367.03, TADT reporting requirements. After: Grievance and Appeal System requirements (written policies, notification, forms availability, logging within one working day, record maintenance accessible to state/CMS).",
+    "areas": []
+  },
+  "notice/K|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "Section K completely changed from provider credentialing/re-credentialing requirements to service access requirements including a new Provider Directory mandate. New requirements specify what must be included in provider directories (provider name, address, phone, email, specialty, cultural/linguistic capabilities, disability accommodations, license info, etc.) and which provider types must be listed (physicians, hospitals, pharmacies, behavioral health providers). Adds member right statement re",
+    "areas": []
+  },
+  "notice/L|BHIN-22-070|BHIN-25-015": {
+    "level": "Substantive",
+    "why": "New section added establishing timely access standards per W&I Code 14197(d) and HSC 1367.03. Sets specific appointment wait time requirements: outpatient SUD services within 10 business days, residential within 10 business days, NTP within 3 business days. Introduces Timely Access Data Tool (TADT) reporting requirement with reporting period Feb 1-Apr 30, 2024, due Oct 1, 2024 for FY 2024-25 assessment. References BHIN 25-013 for FY 2025-26 forward.",
+    "areas": []
+  },
+  "notice/M|BHIN-22-070|BHIN-25-015": {
+    "level": "Minor",
+    "why": "Content from former section K (provider credentialing/re-credentialing) moved to new section M with minimal changes. Changed 'must' to 'shall' throughout. Updated footnote 7 to footnote 8 (SUD providers defined in Title 22 CCR 51051). Updated footnote 8 to footnote 9 (primary source definition). Renumbered verification items but requirements remain substantively the same. Added 'Attestation for Prospective Providers' heading at end (text cut off).",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Changed scope from DMC Counties guidance on parity requirements (Discrimination, Grievances, Appeals, State Hearings, Provider Directories, Timely Access, Credentialing) and notice templates (NGR, NOABD, NAR, Your Rights, nondiscrimination, language taglines) to MHPs, DMC counties, and DMC-ODS counties guidance on updated provider directory requirements only. Narrowed population and topic.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Replaced references from 42 CFR 431.244(f), W&I Code 14197, CCR Title 22 Section 51341.1(p), W&I Code 14197.1, DMC Contract Exhibit A Attachment 1 to CAA 2023, State Health Official Letter 24-003, 42 CFR 438.10. Changed legal authority and applicable regulations.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Replaced background on CMS Managed Care Final Rule (May 6, 2016) and Parity Rule (March 30, 2016) with CAA 2023 Division H, Title V, Section 5123 provider directory requirements. Changed effective date to July 1, 2025. New requirements: searchable electronic directories, telehealth service indication. Supersession of BHIN 22-070 removed. Shifted from parity compliance to directory mandates.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Complete replacement of policy content. Before: parity requirements, grievance/appeal processes, administrative claiming procedures (DMC Admin/QAUR forms, 'Prop 30 Federal' line). After: effective July 1, 2025, provider directory requirements with specific data elements (name, address, phone, email, specialty, accepting new members, cultural/linguistic capabilities, telehealth, disability accommodations). Entirely different requirements and effective date.",
+    "areas": []
+  },
+  "notice/A|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section removed. Before: required Counties to adopt discrimination grievance procedures, designate a Discrimination Grievance Coordinator, and submit detailed grievance information to DHCS.DiscriminationGrievances@dhcs.ca.gov within 10 calendar days. After: section completely eliminated. Removes mandatory process, coordinator role, and reporting deadline/email.",
+    "areas": []
+  },
+  "notice/B|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section removed. Before: required documented grievance process with specific requirements (acknowledge within 5 calendar days, decision-maker qualifications, member assistance, no discouragement of grievances, oral/written filing). After: section completely eliminated. Removes mandatory grievance handling procedures and timelines.",
+    "areas": []
+  },
+  "notice/C|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section C 'APPEALS' removed. This section defined Adverse Benefit Determination (6 specific actions including denial, reduction, suspension, termination, failure to provide timely services, etc.), written NOABD requirements, content requirements, clinical reasons for medical necessity denials, and member notification obligations. Removal eliminates these requirements.",
+    "areas": []
+  },
+  "notice/D|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section D 'Expedited Resolution of Appeals' removed. This section established: member must file appeal within 60 calendar days from NOABD date, oral or written filing methods, provider filing requires written consent, County must acknowledge within 5 calendar days, County must resolve within 30 calendar days, deemed exhaustion if County fails timing requirements.",
+    "areas": []
+  },
+  "notice/E|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section E 'NOTICE OF APPEAL RESOLUTION (NAR)' removed. This section required expedited review process when standard resolution could seriously jeopardize member's SUD condition/function, County must resolve expedited appeals within 72 hours of receipt, transfer to standard resolution if denied with 2 calendar day written notice, oral notice requirements.",
+    "areas": []
+  },
+  "notice/F|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section F. STATE HEARINGS removed. This eliminates requirements for Notice of Appeal Resolution (NAR) templates (Enclosures 12, 13), member rights to request State Hearing within 120 days, continuation of benefits during State Hearing, standard (90 days) and expedited (3 working days) resolution timeframes, and County obligations when decisions are overturned (72 hours to authorize services).",
+    "areas": []
+  },
+  "notice/G|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section G removed. This eliminates requirements for documented State Hearings process, exhaustion of appeals before State Hearing, 120-day filing timeframe for State Hearings, County participation in hearings, standard (90 days) and expedited (3 working days) resolution timeframes, and requirement to authorize/provide services within 72 hours when County's Adverse Benefit Determination is reversed.",
+    "areas": []
+  },
+  "notice/H|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section H removed. This eliminates Aid Paid Pending (APP) requirements: member's right to continue services during appeal/State Hearing, 5 conditions for APP eligibility (timely filing, termination/suspension/reduction of authorized service, provider-ordered, authorization not expired, filed within 10 days or before effective date), continuation until withdrawal/no State Hearing request/adverse decision, and prohibition on cost recovery.",
+    "areas": []
+  },
+  "notice/I|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section \"SERVICE ACCESS REQUIREMENTS\" removed from BHIN-25-026. This section previously mandated translation of critical notices (appeal, grievance, denial, termination) into prevalent non-English languages, required Nondiscrimination Notice and Notice of Availability taglines with specific notices (NOABD, grievance/appeal acknowledgment/resolution letters, NAR), and required use of DHCS templates. Removal eliminates these requirements.",
+    "areas": []
+  },
+  "notice/J|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section \"TIMELY ACCESS\" removed from BHIN-25-026. This section previously required Counties to establish/maintain a Grievance and Appeal System with specific requirements: written policies, member notification, forms availability at provider sites, adequate consideration of issues, logging within one working day, and maintaining records with specific data elements. Removal eliminates these process and deadline requirements.",
+    "areas": []
+  },
+  "notice/K|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section \"PROVIDER CREDENTIALING AND RE-CREDENTIALING\" removed from BHIN-25-026. This section previously required Counties to maintain provider directories (electronic and paper) with 11 specific data elements (name, address, phone, email, specialty, services, cultural/linguistic capabilities, accessibility, etc.) plus 4 rendering provider elements (practitioner type, NPI, license info, cultural competence training), and include statement affirming member rights to access any enrolled DMC-",
+    "areas": []
+  },
+  "notice/L|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section L. TIMELY ACCESS removed. This eliminates requirements for Counties to comply with California timely access standards (W&I Code §14197(d), HSC §1367.03, 28 CCR §1300.67.2.2), specific appointment wait time standards (10 business days for outpatient/residential, 3 business days for NTP), and the Timely Access Data Tool (TADT) reporting requirements (reporting period Feb 1-Apr 30, 2024, due Oct 1, 2024 for FY 2024-25).",
+    "areas": []
+  },
+  "notice/M|BHIN-25-015|BHIN-25-026": {
+    "level": "Substantive",
+    "why": "Entire section M. PROVIDER CREDENTIALING AND RE-CREDENTIALING removed. This eliminates County requirements to establish credentialing/re-credentialing processes, verify through primary sources: licenses/certifications, education, residency/training, continuing education, work history, hospital privileges, DEA/NPI numbers, malpractice insurance, liability claims, National Practitioner Data Bank info, Medicare/Medicaid sanctions, and state licensing sanctions per Title 22 CCR §51051.",
+    "areas": []
+  }
+}

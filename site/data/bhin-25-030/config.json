@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-25-030": "/files/bhin/BHIN-25-030-V.25.30.0-20250818.pdf"
+  },
+  "dates": {
+    "BHIN-25-030": "2025-08-18"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-030: Lanterman-Petris-Short (LPS) Act Quarterly Data Collection on Involunta…",
+  "topic": "Lanterman-Petris-Short (LPS) Act Quarterly Data Collection on Involunta…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-25-030",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-25-030",
+    "BHIN-25-030"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

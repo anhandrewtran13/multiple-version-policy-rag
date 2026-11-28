@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-063": "/files/bhin/BHIN-20-063-V.20.63.0-20201125.pdf"
+  },
+  "dates": {
+    "BHIN-20-063": "2020-11-25"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-063: National Provider Identifier: New Validation on 837I and 837P Claims in…",
+  "topic": "National Provider Identifier: New Validation on 837I and 837P Claims in…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-063",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-063",
+    "BHIN-20-063"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

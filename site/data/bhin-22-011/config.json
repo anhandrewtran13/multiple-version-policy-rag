@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-061": "/files/bhin/BHIN-16-061-V.16.61.0-20161209.pdf",
+    "BHIN-22-011": "/files/bhin/BHIN-22-011-V.22.11.0-20220331.pdf"
+  },
+  "dates": {
+    "BHIN-16-061": "2016-12-09",
+    "BHIN-22-011": "2022-03-31"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-011: No Wrong Door for Mental Health Services Policy",
+  "topic": "No Wrong Door for Mental Health Services Policy",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-22-011",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-16-061",
+    "BHIN-22-011"
+  ],
+  "quick": [
+    [
+      "BHIN-16-061",
+      "BHIN-22-011",
+      "BHIN-16-061 to BHIN-22-011"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

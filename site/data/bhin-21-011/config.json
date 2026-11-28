@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-011": "/files/bhin/BHIN-21-011-V.21.11.0-20210226.pdf"
+  },
+  "dates": {
+    "BHIN-21-011": "2021-02-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-011: County Contracts with Narcotic Treatment Programs and Cost Reimbursement",
+  "topic": "County Contracts with Narcotic Treatment Programs and Cost Reimbursement",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-011",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-011",
+    "BHIN-21-011"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

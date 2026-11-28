@@ -1,0 +1,7 @@
+{
+  "notice/REFERENCE|BHIN-16-016|BHIN-16-030": {
+    "level": "Substantive",
+    "why": "BHIN-16-030 corrects a requirement from BHIN-16-016: the primary diagnosis on 837P claims does NOT need to be on the SUD ICD-10 outpatient table; it can be any diagnosis at claim level, as long as at least one diagnosis code pointer in SV107 points to a valid SUD ICD-10 code. Also adds two omitted codes: F19930 and F19939. Changes who must do what for DMC Trading Partners.",
+    "areas": []
+  }
+}

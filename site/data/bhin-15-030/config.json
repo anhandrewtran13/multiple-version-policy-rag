@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-030": "/files/bhin/BHIN-15-030-V.15.30.0-20150731.pdf"
+  },
+  "dates": {
+    "BHIN-15-030": "2015-07-31"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-030: International Classification Of Diseases, Tenth Revision (ICD-10) Inclu…",
+  "topic": "International Classification Of Diseases, Tenth Revision (ICD-10) Inclu…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-030",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-030",
+    "BHIN-15-030"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

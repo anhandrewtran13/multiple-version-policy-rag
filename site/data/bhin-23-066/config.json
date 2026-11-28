@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-066": "/files/bhin/BHIN-23-066-V.23.66.0-20231120.pdf"
+  },
+  "dates": {
+    "BHIN-23-066": "2023-11-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-066: Substance Use Disorder (SUD) Recovery or Treatment Facilities’ Licensur…",
+  "topic": "Substance Use Disorder (SUD) Recovery or Treatment Facilities’ Licensur…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-066",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-066",
+    "BHIN-23-066"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

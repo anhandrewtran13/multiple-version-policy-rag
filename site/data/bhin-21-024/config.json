@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-024": "/files/bhin/BHIN-21-024-V.21.24.0-20210521.pdf"
+  },
+  "dates": {
+    "BHIN-21-024": "2021-05-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-024: Drug Medi-Cal Organized Delivery System (DMC-ODS) – Expanding Access to…",
+  "topic": "Drug Medi-Cal Organized Delivery System (DMC-ODS) – Expanding Access to…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-024",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-024",
+    "BHIN-21-024"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

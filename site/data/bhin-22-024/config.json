@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-024": "/files/bhin/BHIN-22-024-V.22.24.0-20220511.pdf"
+  },
+  "dates": {
+    "BHIN-22-024": "2022-05-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-024: Assessment of Tobacco Use Disorder in Substance Use Disorder (SUD) Reco…",
+  "topic": "Assessment of Tobacco Use Disorder in Substance Use Disorder (SUD) Reco…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-024",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-024",
+    "BHIN-22-024"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

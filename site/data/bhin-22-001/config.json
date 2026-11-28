@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-001": "/files/bhin/BHIN-22-001-V.22.1.0-20220105.pdf"
+  },
+  "dates": {
+    "BHIN-22-001": "2022-01-05"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-001: Use of Mental Health Services Act (MHSA) Funds for Prevention and Early…",
+  "topic": "Use of Mental Health Services Act (MHSA) Funds for Prevention and Early…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-001",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-001",
+    "BHIN-22-001"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

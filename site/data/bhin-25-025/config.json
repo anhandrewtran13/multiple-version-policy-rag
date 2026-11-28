@@ -1,0 +1,42 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-024": "/files/bhin/BHIN-23-024-V.23.24.0-20230628.pdf",
+    "BHIN-24-026": "/files/bhin/BHIN-24-026-V.24.26.0-20240708.pdf",
+    "BHIN-25-025": "/files/bhin/BHIN-25-025-V.25.25.0-20250627.pdf"
+  },
+  "dates": {
+    "BHIN-23-024": "2023-06-28",
+    "BHIN-24-026": "2024-07-08",
+    "BHIN-25-025": "2025-06-27"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-025: Drug Medi-Cal Organized Delivery System (DMC-ODS) Treatment Perception…",
+  "topic": "Drug Medi-Cal Organized Delivery System (DMC-ODS) Treatment Perception…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-25-025",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-24-026",
+    "BHIN-25-025"
+  ],
+  "quick": [
+    [
+      "BHIN-24-026",
+      "BHIN-25-025",
+      "BHIN-24-026 to BHIN-25-025"
+    ],
+    [
+      "BHIN-23-024",
+      "BHIN-25-025",
+      "BHIN-23-024 to BHIN-25-025"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

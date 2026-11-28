@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-22-068|BHIN-26-008": {
+    "level": "Substantive",
+    "why": "Changed scope from notifying MHPs and DMC-ODS counties about CMS Interoperability and Patient Access final rule requirements to updated CMS interoperability requirements. Broadens the subject matter from a specific 2020 final rule to updated requirements, indicating new or additional policy obligations.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-068|BHIN-26-008": {
+    "level": "Substantive",
+    "why": "Added new CMS-0057-F final rule (Jan 2024) requiring Provider Access, Payer-to-Payer, Prior Authorization APIs and Patient Access API enhancements by Jan 1, 2027; new operational provisions by Jan 1, 2026. Changed CMS partner from Office of National Coordinator to Assistant Secretary for Technology Policy. States BHIN 26-008 supersedes BHIN 22-068. New requirements and deadlines.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-068|BHIN-26-008": {
+    "level": "Substantive",
+    "why": "Added CMS-0057-F requirements: by Jan 1, 2026, BHPs must enhance FHIR API infrastructure per 45 CFR 170.213 & 170.215; comply with mandatory prior authorization decision timeframes per 42 CFR 438.210(d)6; communicate denial reasons per 42 CFR 438.242(b)(8) & 431.80(a); publicly report items/services requiring prior authorization & metrics per 42 CFR 438.210(f); report Patient Access API usage to CMS. New obligations, deadlines, processes.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-068|BHIN-26-008": {
+    "level": "Minor",
+    "why": "Added reference citation to two Federal Register entries (85 FR 25510-25640 and 89 FR 8758-8988). This is a documentation update adding source citations without changing any substantive requirements, eligibility, deadlines, or processes.",
+    "areas": []
+  }
+}

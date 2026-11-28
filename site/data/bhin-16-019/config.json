@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-019": "/files/bhin/BHIN-16-019-V.16.19.0-20160505.pdf"
+  },
+  "dates": {
+    "BHIN-16-019": "2016-05-05"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-019: Allocation of Funding for Substance Use Disorder Prevention, Treatment…",
+  "topic": "Allocation of Funding for Substance Use Disorder Prevention, Treatment…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-019",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-019",
+    "BHIN-16-019"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

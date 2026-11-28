@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-14-020": "/files/bhin/BHIN-14-020-V.14.20.0-20140530.pdf"
+  },
+  "dates": {
+    "BHIN-14-020": "2014-05-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-14-020: New Outpatient Medi-Cal Mental Health Services Covered by Medi-Cal Mana…",
+  "topic": "New Outpatient Medi-Cal Mental Health Services Covered by Medi-Cal Mana…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-14-020",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-14-020",
+    "BHIN-14-020"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

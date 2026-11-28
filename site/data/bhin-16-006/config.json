@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-006": "/files/bhin/BHIN-16-006-V.16.6.0-20160205.pdf"
+  },
+  "dates": {
+    "BHIN-16-006": "2016-02-05"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-006: Drug Medi-Cal Organized Delivery System Waiver County Implementation Fi…",
+  "topic": "Drug Medi-Cal Organized Delivery System Waiver County Implementation Fi…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-006",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-006",
+    "BHIN-16-006"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

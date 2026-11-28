@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-040": "/files/bhin/BHIN-22-040-V.22.40.0-20220727.pdf"
+  },
+  "dates": {
+    "BHIN-22-040": "2022-07-27"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-040: Updated Guidance for the Recovery Incentives Program: California’s Cont…",
+  "topic": "Updated Guidance for the Recovery Incentives Program: California’s Cont…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-040",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-040",
+    "BHIN-22-040"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

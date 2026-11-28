@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-026": "/files/bhin/BHIN-20-026-V.20.26.0-20200515.pdf"
+  },
+  "dates": {
+    "BHIN-20-026": "2020-05-15"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-026: Department of Health Care Services (DHCS) Substance Abuse Prevention an…",
+  "topic": "Department of Health Care Services (DHCS) Substance Abuse Prevention an…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-026",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-026",
+    "BHIN-20-026"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

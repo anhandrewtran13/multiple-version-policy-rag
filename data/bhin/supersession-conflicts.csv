@@ -1,0 +1,105 @@
+﻿type,notice,other_notice,website_says,pdf_says,detail,url
+notice_number_mismatch,22-007,,22-007,21-007,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-22-007-pdf/
+notice_number_mismatch,19-014,,19-014,17-067,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/mhsuds-information-notice-19-014-caade-approval-pdf/
+notice_number_mismatch,22-008,,22-008,23-008,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-23-008-pdf/
+notice_number_mismatch,22-007,,22-007,23-007,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-23-007-pdf/
+notice_number_mismatch,22-004,,22-004,21-004,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-22-004-state-funded-only-full-scope-aid-codes-for-immigrants-pdf/
+same_pdf_listed_under_different_numbers,23-048,22-048,23-048; 22-048,,,https://www.dhcs.ca.gov/file/bhin-23-048-mhp-dmc-ods-beneficiary-handbook-requirements-templates-pdf/
+notice_number_mismatch,22-040,,22-040,23-040,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-23-040-updated-guidance-for-the-recovery-incentives-program-pdf/
+notice_number_mismatch,21-061,,21-061,21-116,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-21-061-cdss-dhcs-ffpsa-aftercare-letter-pdf/
+same_pdf_listed_under_different_numbers,23-054,20-054; 19-033; 18-036; 16-048,23-054; 20-054; 19-033; 18-036; 16-048,,,https://www.dhcs.ca.gov/file/bhin-23-054-pdf/
+notice_number_mismatch,25-020,,25-020,21-073,number in site's first column != number on PDF page 1,https://www.dhcs.ca.gov/file/bhin-25-020-adult-and-youth-stts-for-medi-cal-mental-health-services-pdf/
+different_pdfs_same_number,21-007,,,/Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-21-007-V.21.7.0-20210122.pdf; /Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-22-007-V.22.7.0-20220316.pdf,,
+different_pdfs_same_number,17-067,,,/Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-17-067-V.17.67.0-20171204.pdf; /Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-19-014-V.19.14.0-20190311.pdf,,
+different_pdfs_same_number,21-004,,,/Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-21-004-V.21.4.0-20210121.pdf; /Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-22-004-V.22.4.0-20220303.pdf,,
+different_pdfs_same_number,21-073,,,/Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-21-073-V.21.73.0-20211210.pdf; /Users/anhtran/Documents/GitHub/multiple-version-policy-rag/data/bhin/BHIN-25-020-V.25.20.0-20250530.pdf,,
+superseded_notice_not_listed_on_website,18-056,18-035,,supersedes 18-035,,https://www.dhcs.ca.gov/file/mhsuds_information_notice_18-056_oversight_of_certifying_organizations-pdf/
+superseded_notice_not_listed_on_website,19-009,17-048,,supersedes 17-048,,https://www.dhcs.ca.gov/file/mhsuds_information_notice_19-009-naloxone_in_licensed_residential_and_certified_aod_programs-pdf/
+superseded_notice_not_listed_on_website,18-031,16-039,,supersedes 16-039,,https://www.dhcs.ca.gov/file/mhsuds_information_notice_18-031_incidental_medical_services20final207-20-18-pdf/
+superseded_notice_not_listed_on_website,18-017,17-016,,supersedes 17-016,,https://www.dhcs.ca.gov/file/mhsuds_info_notice_18-017_participation_in_cft_assessments_claiming-pdf/
+superseded_notice_not_listed_on_website,24-025,19-094,,supersedes 19-094,,https://www.dhcs.ca.gov/file/bhin2024-025-acl2024-4320presumptive20transfer20policy-pdf/
+superseded_notice_not_listed_on_website,24-025,19-041,,supersedes 19-041,,https://www.dhcs.ca.gov/file/bhin2024-025-acl2024-4320presumptive20transfer20policy-pdf/
+superseded_notice_not_listed_on_website,22-003,16-063,,supersedes 16-063,,https://www.dhcs.ca.gov/file/bhin-22-003-medi-cal-substance-use-disorder-treatment-services-for-beneficiaries-under-age-21-pdf/
+superseded_notice_not_listed_on_website,20-022,18-049,,supersedes 18-049,,https://www.dhcs.ca.gov/file/bhin-20-022-delegation-of-approval-tasks-pdf/
+superseded_notice_not_listed_on_website,20-005,17-016,,supersedes 17-016,,https://www.dhcs.ca.gov/file/bh-information-notice-no-20-005-strtp-interim-regulations-pdf/
+superseded_notice_not_listed_on_website,20-043,18-053,,supersedes 18-053,,https://www.dhcs.ca.gov/file/bhin-20-043-2020-international-classification-of-diseases-icd-10-included-code-sets-update-pdf/
+superseded_notice_not_listed_on_website,20-070,13-009,,supersedes 13-009,,https://www.dhcs.ca.gov/file/bhin-20-070-threshold-languages-pdf/
+superseded_notice_not_listed_on_website,25-001,10-008,,supersedes 10-008,,https://www.dhcs.ca.gov/file/bhin-25-001-update-to-protocols-for-collecting-and-reporting-discharge-data-in-california-outcomes-measurement-system-treatment-pdf/
+superseded_notice_not_listed_on_website,25-001,11-010,,supersedes 11-010,,https://www.dhcs.ca.gov/file/bhin-25-001-update-to-protocols-for-collecting-and-reporting-discharge-data-in-california-outcomes-measurement-system-treatment-pdf/
+superseded_notice_not_listed_on_website,24-041,23-052,,supersedes 23-052,,https://www.dhcs.ca.gov/file/bhin-24-041-care-act-and-reporting-guidelines-pdf/
+superseded_notice_not_listed_on_website,25-014,18-010E,,supersedes 18-010E,,https://www.dhcs.ca.gov/file/bhin-25-014-mental-health-plan-and-drug-medi-cal-organized-delivery-system-plan-grievance-and-appeal-requirements-with-revised-member-notice-templates-pdf/
+superseded_notice_not_listed_on_website,22-060,18-043,,supersedes 18-043,,https://www.dhcs.ca.gov/file/bhin-22-060-mhp-and-dmc-ods-beneficiary-handbook-requirements-and-template-pdf/
+superseded_notice_not_listed_on_website,22-053,20-065,,supersedes 20-065,,https://www.dhcs.ca.gov/file/bhin-22-053-obligations-related-to-indian-health-care-providers-in-dmc-ods-counties-pdf/
+superseded_notice_not_listed_on_website,22-045,18-024,,supersedes 18-024,,https://www.dhcs.ca.gov/file/bhin-22-045-enforcement-actions-admin-monetary-sanctions-contract-termination-revised-pdf/
+superseded_notice_not_listed_on_website,22-019,17-040,,supersedes 17-040,,https://www.dhcs.ca.gov/file/bhin-22-019-documentation-requirements-for-all-smhs-dmc-and-dmc-ods-services-pdf/
+superseded_notice_not_listed_on_website,21-020,17-034,,supersedes 17-034,,https://www.dhcs.ca.gov/file/bhin-21-020-dmc-ods-clarification-on-recovery-services-pdf/
+superseded_notice_not_listed_on_website,18-046,17-035,,supersedes 17-035,,https://www.dhcs.ca.gov/file/mhsuds-information-notice-18-046-pdf/
+superseded_notice_not_listed_on_website,18-058,16-059,,supersedes 16-059,,https://www.dhcs.ca.gov/file/mhsuds_information_notice_18_058_sabg_room_and_board_requirements-pdf/
+superseded_notice_not_listed_on_website,20-008,18-008,,supersedes 18-008,,https://www.dhcs.ca.gov/file/bhin-20-008-admin-days-pdf/
+superseded_notice_not_listed_on_website,20-018,19-007,,supersedes 19-007,,https://www.dhcs.ca.gov/file/bhin-20-018-criminal-justice-mental-health-mhsa-update-pdf/
+superseded_notice_not_listed_on_website,20-075,03-001,,supersedes 03-001,,https://www.dhcs.ca.gov/file/bhin-implementation-of-ab1976-pdf/
+superseded_notice_not_listed_on_website,22-029,99-014,,supersedes 99-014,,https://www.dhcs.ca.gov/file/bhin-22-029-pdf/
+superseded_notice_not_listed_on_website,20-069,10-003,,supersedes 10-003,,https://www.dhcs.ca.gov/file/bhin-20-069-mental-health-professional-licensure-waiver-pdf/
+superseded_notice_not_listed_on_website,97-002,94-017,,supersedes 94-017,,https://www.dhcs.ca.gov/file/mh-ltr97-02-pdf/
+superseded_notice_not_listed_on_website,22-016,19-026,,supersedes 19-026,,https://www.dhcs.ca.gov/file/bhin-22-016-authorization-of-outpatient-specialty-mental-health-services-pdf/
+superseded_notice_not_listed_on_website,21-053,20-061,,supersedes 20-061,,https://www.dhcs.ca.gov/file/bhin-21-053-annual-review-protocol-for-smhs-fy-2021-22-2-pdf/
+superseded_notice_not_listed_on_website,21-034,15-015,,supersedes 15-015,,https://www.dhcs.ca.gov/file/bhin-21-034-dispute-resolution-process-between-mhps-and-mcps-pdf/
+superseded_notice_not_listed_on_website,12-010,00-033,,supersedes 00-033,,https://www.dhcs.ca.gov/file/adp_bulletin_12-10-pdf/
+superseded_notice_not_listed_on_website,21-073,22-065,,supersedes 22-065,,https://www.dhcs.ca.gov/file/bhin-25-020-adult-and-youth-stts-for-medi-cal-mental-health-services-pdf/
+superseded_notice_not_listed_on_website,00-002,99-008,,supersedes 99-008,,https://www.dhcs.ca.gov/file/infonotice00-02-pdf/
+pdf_supersedes_not_shown_on_website,00-002,99-008,(nothing),00-002 supersedes 99-008,,https://www.dhcs.ca.gov/file/infonotice00-02-pdf/
+pdf_supersedes_not_shown_on_website,12-010,00-033,(nothing),12-010 supersedes 00-033,,https://www.dhcs.ca.gov/file/adp_bulletin_12-10-pdf/
+pdf_supersedes_not_shown_on_website,16-030,16-016,(nothing),16-030 supersedes 16-016,,https://www.dhcs.ca.gov/file/mhsuds20information20notice2016-03020-20icd201020final-pdf/
+pdf_supersedes_not_shown_on_website,18-017,17-016,(nothing),18-017 supersedes 17-016,,https://www.dhcs.ca.gov/file/mhsuds_info_notice_18-017_participation_in_cft_assessments_claiming-pdf/
+pdf_supersedes_not_shown_on_website,18-046,17-035,(nothing),18-046 supersedes 17-035,,https://www.dhcs.ca.gov/file/mhsuds-information-notice-18-046-pdf/
+pdf_supersedes_not_shown_on_website,20-005,17-016,(nothing),20-005 supersedes 17-016,,https://www.dhcs.ca.gov/file/bh-information-notice-no-20-005-strtp-interim-regulations-pdf/
+pdf_supersedes_not_shown_on_website,20-062E,19-020,(nothing),20-062E supersedes 19-020,,https://www.dhcs.ca.gov/file/bhin-20-062e-timely-access-submission-requirements-for-mental-health-plans-pdf/
+pdf_supersedes_not_shown_on_website,20-069,10-003,(nothing),20-069 supersedes 10-003,,https://www.dhcs.ca.gov/file/bhin-20-069-mental-health-professional-licensure-waiver-pdf/
+pdf_supersedes_not_shown_on_website,20-070,13-009,(nothing),20-070 supersedes 13-009,,https://www.dhcs.ca.gov/file/bhin-20-070-threshold-languages-pdf/
+pdf_supersedes_not_shown_on_website,20-075,03-001,(nothing),20-075 supersedes 03-001,,https://www.dhcs.ca.gov/file/bhin-implementation-of-ab1976-pdf/
+pdf_supersedes_not_shown_on_website,21-073,20-043,(nothing),21-073 supersedes 20-043,,https://www.dhcs.ca.gov/file/bhin-21-073-criteria-for-beneficiary-to-specialty-mhs-medical-necessity-and-other-coverage-req-pdf/
+pdf_supersedes_not_shown_on_website,22-003,16-063,(nothing),22-003 supersedes 16-063,,https://www.dhcs.ca.gov/file/bhin-22-003-medi-cal-substance-use-disorder-treatment-services-for-beneficiaries-under-age-21-pdf/
+pdf_supersedes_not_shown_on_website,22-005,20-056,(nothing),22-005 supersedes 20-056,,https://www.dhcs.ca.gov/file/bhin-22-005-recovery-services-components-that-are-reimbursable-under-the-dmc-ods-pdf/
+pdf_supersedes_not_shown_on_website,22-011,16-061,(nothing),22-011 supersedes 16-061,,https://www.dhcs.ca.gov/file/bhin-22-011-no-wrong-door-for-mental-health-services-policy-pdf/
+pdf_supersedes_not_shown_on_website,22-016,19-026,(nothing),22-016 supersedes 19-026,,https://www.dhcs.ca.gov/file/bhin-22-016-authorization-of-outpatient-specialty-mental-health-services-pdf/
+pdf_supersedes_not_shown_on_website,22-019,17-040,(nothing),22-019 supersedes 17-040,,https://www.dhcs.ca.gov/file/bhin-22-019-documentation-requirements-for-all-smhs-dmc-and-dmc-ods-services-pdf/
+pdf_supersedes_not_shown_on_website,22-029,99-014,(nothing),22-029 supersedes 99-014,,https://www.dhcs.ca.gov/file/bhin-22-029-pdf/
+pdf_supersedes_not_shown_on_website,22-035,20-075,(nothing),22-035 supersedes 20-075,,https://www.dhcs.ca.gov/file/bhin-22-035-aot-imp-and-rprtg-req-pdf/
+pdf_supersedes_not_shown_on_website,22-043,21-056,(nothing),22-043 supersedes 21-056,,https://www.dhcs.ca.gov/file/bhin-22-043-annual-acma-for-mhp-dmc-ods-dmc-for-fy-22-23-pdf/
+pdf_supersedes_not_shown_on_website,22-045,18-024,(nothing),22-045 supersedes 18-024,,https://www.dhcs.ca.gov/file/bhin-22-045-enforcement-actions-admin-monetary-sanctions-contract-termination-revised-pdf/
+pdf_supersedes_not_shown_on_website,22-053,20-065,(nothing),22-053 supersedes 20-065,,https://www.dhcs.ca.gov/file/bhin-22-053-obligations-related-to-indian-health-care-providers-in-dmc-ods-counties-pdf/
+pdf_supersedes_not_shown_on_website,22-060,18-043,(nothing),22-060 supersedes 18-043,,https://www.dhcs.ca.gov/file/bhin-22-060-mhp-and-dmc-ods-beneficiary-handbook-requirements-and-template-pdf/
+pdf_supersedes_not_shown_on_website,22-063,21-053,(nothing),22-063 supersedes 21-053,,https://www.dhcs.ca.gov/file/bhin-22-063-annual-review-protocol-for-fy-2022-23-pdf/
+pdf_supersedes_not_shown_on_website,23-001,20-074E,(nothing),23-001 supersedes 20-074E,,https://www.dhcs.ca.gov/file/bhin-23-001-dmc-ods-requirements-for-the-period-of-2022-2026-pdf/
+pdf_supersedes_not_shown_on_website,23-040,22-056,(nothing),23-040 supersedes 22-056,,https://www.dhcs.ca.gov/file/bhin-23-040-updated-guidance-for-the-recovery-incentives-program-pdf/
+pdf_supersedes_not_shown_on_website,23-044,22-063,(nothing),23-044 supersedes 22-063,,https://www.dhcs.ca.gov/file/bhin-23-044-bh-audit-for-smhs-dmc-ods-dmc-services-for-fy-2023-24-pdf/
+pdf_supersedes_not_shown_on_website,23-066,23-053,(nothing),23-066 supersedes 23-053,,https://www.dhcs.ca.gov/file/bhin-23-066-pdf/
+pdf_supersedes_not_shown_on_website,24-001,20-074E,(nothing),24-001 supersedes 20-074E,,https://www.dhcs.ca.gov/file/bhin-24-001-dmc-ods-requirements-for-the-period-of-2022-2026-pdf/
+pdf_supersedes_not_shown_on_website,24-001,21-024,(nothing),24-001 supersedes 21-024,,https://www.dhcs.ca.gov/file/bhin-24-001-dmc-ods-requirements-for-the-period-of-2022-2026-pdf/
+pdf_supersedes_not_shown_on_website,24-025,19-041,(nothing),24-025 supersedes 19-041,,https://www.dhcs.ca.gov/file/bhin2024-025-acl2024-4320presumptive20transfer20policy-pdf/
+pdf_supersedes_not_shown_on_website,24-025,19-094,(nothing),24-025 supersedes 19-094,,https://www.dhcs.ca.gov/file/bhin2024-025-acl2024-4320presumptive20transfer20policy-pdf/
+pdf_supersedes_not_shown_on_website,24-031,23-040,(nothing),24-031 supersedes 23-040,,https://www.dhcs.ca.gov/file/bhin-24-031-updated-guidance-for-the-ri-program-pdf/
+pdf_supersedes_not_shown_on_website,24-041,23-052,(nothing),24-041 supersedes 23-052,,https://www.dhcs.ca.gov/file/bhin-24-041-care-act-and-reporting-guidelines-pdf/
+pdf_supersedes_not_shown_on_website,25-001,10-008,(nothing),25-001 supersedes 10-008,,https://www.dhcs.ca.gov/file/bhin-25-001-update-to-protocols-for-collecting-and-reporting-discharge-data-in-california-outcomes-measurement-system-treatment-pdf/
+pdf_supersedes_not_shown_on_website,25-001,11-010,(nothing),25-001 supersedes 11-010,,https://www.dhcs.ca.gov/file/bhin-25-001-update-to-protocols-for-collecting-and-reporting-discharge-data-in-california-outcomes-measurement-system-treatment-pdf/
+pdf_supersedes_not_shown_on_website,25-010,21-041,(nothing),25-010 supersedes 21-041,,https://www.dhcs.ca.gov/file/updated-bhin-25-010-medical-peer-support-program-standards-pdf/
+pdf_supersedes_not_shown_on_website,25-010,22-006,(nothing),25-010 supersedes 22-006,,https://www.dhcs.ca.gov/file/updated-bhin-25-010-medical-peer-support-program-standards-pdf/
+pdf_supersedes_not_shown_on_website,25-010,22-018,(nothing),25-010 supersedes 22-018,,https://www.dhcs.ca.gov/file/updated-bhin-25-010-medical-peer-support-program-standards-pdf/
+pdf_supersedes_not_shown_on_website,25-026,22-068,(nothing),25-026 supersedes 22-068,,https://www.dhcs.ca.gov/file/bhin-25-026-update-to-provider-directory-requirements-pdf/
+pdf_supersedes_not_shown_on_website,97-002,94-017,(nothing),97-002 supersedes 94-017,,https://www.dhcs.ca.gov/file/mh-ltr97-02-pdf/
+website_claim_unverifiable,15-041,15-018,15-041 supersedes 15-018,(not on page 1),PDF of the newer notice missing/unreadable,
+website_supersedes_not_in_pdf,17-039,17-023,17-039 supersedes 17-023,(not on page 1),,https://www.dhcs.ca.gov/file/mhsuds20information20notice2017-03920-20same20day20billing20requirements-pdf/
+website_supersedes_not_in_pdf,17-045,17-002,17-045 supersedes 17-002,(not on page 1),,https://www.dhcs.ca.gov/file/mhsuds-information-notice-17-045-pdf/
+website_supersedes_not_in_pdf,17-067,17-006,17-067 supersedes 17-006,(not on page 1),,https://www.dhcs.ca.gov/file/mhsuds-information-notice-19-014-caade-approval-pdf/
+website_supersedes_not_in_pdf,19-018,17-060,19-018 supersedes 17-060,(not on page 1),,https://www.dhcs.ca.gov/file/mhsuds-in-19-018-dmc-ods-provider-selection-review-process-pdf/
+website_supersedes_not_in_pdf,20-012,18-011,20-012 supersedes 18-011,(not on page 1),,https://www.dhcs.ca.gov/file/behavioral-health-information-notice-20-012-2020-na-certification-4-3-20-pdf/
+website_supersedes_not_in_pdf,20-074E,19-013,20-074E supersedes 19-013,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-20-074e-pdf/
+website_supersedes_not_in_pdf,21-010,20-046,21-010 supersedes 20-046,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-010-pdf/
+website_supersedes_not_in_pdf,21-046,20-009,21-046 supersedes 20-009,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-046-pdf/
+website_supersedes_not_in_pdf,21-075,16-048,21-075 supersedes 16-048,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/
+website_supersedes_not_in_pdf,21-075,17-008,21-075 supersedes 17-008,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/
+website_supersedes_not_in_pdf,21-075,17-045,21-075 supersedes 17-045,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/
+website_supersedes_not_in_pdf,21-075,18-001,21-075 supersedes 18-001,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/
+website_supersedes_not_in_pdf,21-075,18-005,21-075 supersedes 18-005,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/
+website_supersedes_not_in_pdf,21-075,19-018,21-075 supersedes 19-018,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/
+website_supersedes_not_in_pdf,21-075,23-054,21-075 supersedes 23-054,(not on page 1),,https://www.dhcs.ca.gov/file/bhin-21-075-dmc-ods-requirements-for-the-period-2022-2026-pdf/

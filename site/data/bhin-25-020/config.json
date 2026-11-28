@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-25-020": "/files/bhin/BHIN-25-020-V.25.20.0-20250530.pdf"
+  },
+  "dates": {
+    "BHIN-25-020": "2025-05-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-020: Adult and Youth Screening and Transition of Care Tools for Medi-Cal Men…",
+  "topic": "Adult and Youth Screening and Transition of Care Tools for Medi-Cal Men…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-25-020",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-25-020",
+    "BHIN-25-020"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

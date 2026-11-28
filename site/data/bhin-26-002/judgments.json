@@ -1,0 +1,52 @@
+{
+  "notice/PURPOSE|BHIN-20-043|BHIN-21-073": {
+    "level": "Substantive",
+    "why": "Complete change in purpose. BHIN-20-043 informed MHPs of ICD-10 diagnosis code updates effective October 1, 2019 for SMHS claims. BHIN-21-073 shifts to updating SMHS delivery system and medical necessity/coverage requirements under CalAIM, effective January 1, 2022—different scope, effective date, and policy focus.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-043|BHIN-21-073": {
+    "level": "Minor",
+    "why": "Section removed entirely. BHIN-20-043 cited Code of Federal Regulations Title 45 Section 162.1002 (effective January 16, 2009) and contact info. BHIN-21-073 has no reference section. Removal of citation and header/contact details without substantive policy impact.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-043|BHIN-21-073": {
+    "level": "Substantive",
+    "why": "Complete policy shift. BHIN-20-043 described annual ICD-10 code updates for claims reimbursement. BHIN-21-073 introduces CalAIM initiative, AB 133 authority, revised medical necessity definitions/criteria effective January 1, 2022, supersedes CCR title 9 sections 1830.205 and 1830.210, and changes who/what/when for SMHS access—major requirement changes.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-043|BHIN-21-073": {
+    "level": "Substantive",
+    "why": "Complete policy replacement. Before: listed 30 ICD-10 diagnosis codes (F10.159, F10.259, etc.) added to covered inpatient SMHS effective October 1, 2019. After: defines medical necessity criteria per WIC 14184.402(a) for adults (21+) and 42 USC 1396d(r)(5) for under 21; establishes access criteria requiring (1) significant impairment or probability of deterioration AND (2) diagnosed mental health disorder. Fundamentally changes eligibility and requirements.",
+    "areas": []
+  },
+  "notice/REFERENCES|BHIN-20-043|BHIN-21-073": {
+    "level": "Minor",
+    "why": "New section added with reference to Welfare and Institutions Code section 14184.402. No substantive policy change in this section itself, just addition of a statutory citation reference.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-21-073|BHIN-26-002": {
+    "level": "Substantive",
+    "why": "Changed from updating medical necessity and coverage requirements to providing updated guidance on DHCS-approved youth trauma screening tools for BHPs to use for member access to SMHS delivery system. This narrows and refocuses the purpose from broad policy updates to specific screening tool guidance.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-21-073|BHIN-26-002": {
+    "level": "Minor",
+    "why": "Added reference citation (CFR Title 45, Section 162.1002) and notice header with number BHIN 26-002 and date January 20, 2026. This is administrative/formatting information without policy impact.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-21-073|BHIN-26-002": {
+    "level": "Substantive",
+    "why": "Major changes: (1) Changed 'beneficiaries' to 'members' throughout; (2) Changed 'Mental Health Plans (MHPs)' to 'Behavioral Health Plans (BHPs)' with new definition in footnote 1; (3) Removed AB 133 effective date of January 1, 2022 and supersession of CCR title 9 sections 1830.205 and 1830.2101; (4) Added that access criteria now apply to all SMHS including psychiatric hospital/facility services; (5) States this BHIN supersedes BHIN 21-073 and focuses on approved youth trauma screening tools.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-21-073|BHIN-26-002": {
+    "level": "Substantive",
+    "why": "Changed terminology from 'beneficiary' to 'member' throughout. Changed 'county mental health plan' to 'county BHP'. Added explicit scope statement that criteria apply to all SMHS including outpatient, residential, psychiatric health facility, and psychiatric inpatient hospital services. Added cross-reference to BHIN 26-001 for medical necessity criteria for specific inpatient services. Effective date context changed from December 10, 2021 to January 20, 2026.",
+    "areas": []
+  },
+  "notice/REFERENCES|BHIN-21-073|BHIN-26-002": {
+    "level": "Minor",
+    "why": "Section was removed entirely. This appears to be a structural/formatting change as the reference to Welfare and Institutions Code section 14184.402 is still cited within the policy text itself.",
+    "areas": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-070": "/files/bhin/BHIN-21-070-V.21.70.0-20211203.pdf"
+  },
+  "dates": {
+    "BHIN-21-070": "2021-12-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-070: Temporary COVID-19 Emergency Increased Administrative Day Rate for Fee-…",
+  "topic": "Temporary COVID-19 Emergency Increased Administrative Day Rate for Fee-…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-070",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-070",
+    "BHIN-21-070"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-029": "/files/bhin/BHIN-23-029-V.23.29.0-20230630.pdf"
+  },
+  "dates": {
+    "BHIN-23-029": "2023-06-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-029: Fiscal Year 2021-22 Cost Report Policy",
+  "topic": "Fiscal Year 2021-22 Cost Report Policy",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-029",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-029",
+    "BHIN-23-029"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

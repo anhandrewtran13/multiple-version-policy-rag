@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-016": "/files/bhin/BHIN-16-016-V.16.16.0-20160426.pdf",
+    "BHIN-16-030": "/files/bhin/BHIN-16-030-V.16.30.0-20160629.pdf"
+  },
+  "dates": {
+    "BHIN-16-016": "2016-04-26",
+    "BHIN-16-030": "2016-06-29"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-030: International Classification of Diseases, Tenth Revision (ICD-10) Inclu…",
+  "topic": "International Classification of Diseases, Tenth Revision (ICD-10) Inclu…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-16-030",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-16-016",
+    "BHIN-16-030"
+  ],
+  "quick": [
+    [
+      "BHIN-16-016",
+      "BHIN-16-030",
+      "BHIN-16-016 to BHIN-16-030"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

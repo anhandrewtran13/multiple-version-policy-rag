@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-031": "/files/bhin/BHIN-23-031-V.23.31.0-20230711.pdf"
+  },
+  "dates": {
+    "BHIN-23-031": "2023-07-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-031: Behavioral Health Information System (BHIS) Functional Assessment Scree…",
+  "topic": "Behavioral Health Information System (BHIS) Functional Assessment Scree…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-031",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-031",
+    "BHIN-23-031"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

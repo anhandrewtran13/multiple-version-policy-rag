@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-041": "/files/bhin/BHIN-21-041-V.21.41.0-20210722.pdf",
+    "BHIN-25-010": "/files/bhin/BHIN-25-010-V.25.10.0-20250404.pdf"
+  },
+  "dates": {
+    "BHIN-21-041": "2021-07-22",
+    "BHIN-25-010": "2025-04-04"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-010: Medi-Cal Peer Support Services, Medi-Cal Peer Support Specialist, and C…",
+  "topic": "Medi-Cal Peer Support Services, Medi-Cal Peer Support Specialist, and C…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-25-010",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-21-041",
+    "BHIN-25-010"
+  ],
+  "quick": [
+    [
+      "BHIN-21-041",
+      "BHIN-25-010",
+      "BHIN-21-041 to BHIN-25-010"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

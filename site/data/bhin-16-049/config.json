@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-049": "/files/bhin/BHIN-16-049-V.16.49.0-20161007.pdf"
+  },
+  "dates": {
+    "BHIN-16-049": "2016-10-07"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-049: Requirements and Guidelines for Creating and Providing a Child and Fami…",
+  "topic": "Requirements and Guidelines for Creating and Providing a Child and Fami…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-049",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-049",
+    "BHIN-16-049"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

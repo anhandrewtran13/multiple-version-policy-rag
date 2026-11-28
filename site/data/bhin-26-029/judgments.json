@@ -1,0 +1,82 @@
+{
+  "notice/PURPOSE|BHIN-22-060|BHIN-23-048": {
+    "level": "Substantive",
+    "why": "Changed from general notice of updated requirements with templates included as enclosures to specifically scoped notice for 2024 calendar year requirements. Removed mention of included templates. This narrows the temporal scope and changes what is being communicated to counties.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-060|BHIN-23-048": {
+    "level": "Minor",
+    "why": "Updated cross-references from multiple BHINs (21-073, 21-075, 22-011, 22-019) to single BHIN 22-068. Removed extensive background explanation about 2016 Final Rule, CalAIM initiatives, and contract supersession language. Changed citation format from 'Welf. & Inst. Code' to 'Welfare & Institutions Code'. No policy change, only reference updates.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-060|BHIN-23-048": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) Changed from 'MHPs and DMC-ODS counties' to 'BHPs' throughout; (2) Added new requirement for direct delivery via printed copy during in-person interactions; (3) Added specific 5 business day deadline for providing handbook upon request; (4) Expanded website posting requirements to specify 'primary BHP's website homepage'; (5) Added requirement to inform beneficiaries handbook available in paper form without charge; (6) Removed 30-day advance notice requirement f",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-060|BHIN-23-048": {
+    "level": "Substantive",
+    "why": "New section added establishing requirement for MHPs and DMC-ODS counties (Behavioral Health Plans) to distribute beneficiary handbooks under 2016 Medicaid/CHIP Managed Care Final Rule (42 CFR 438.10). Specifies updated handbook templates for calendar year 2024 included as enclosures. States BHIN policy supersedes contract/Intergovernmental Agreement terms if conflict exists.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-048|BHIN-24-034": {
+    "level": "Substantive",
+    "why": "Expanded population from MHPs and DMC-ODS counties to include DMC counties. Changed from 2024 to 2025 calendar year (effective date). Changed from 'updated requirements' to 'requirements' and from 'beneficiary handbooks' to 'integrated member handbook templates', indicating a new integrated approach.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-23-048|BHIN-24-034": {
+    "level": "Minor",
+    "why": "Removed cross-references: BHIN 22-068 and Welfare & Institutions Code § 14184.102(d) were deleted. No substantive policy change, only reference list modification.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-048|BHIN-24-034": {
+    "level": "Substantive",
+    "why": "Changed terminology from 'beneficiary' to 'member' throughout. Introduced new requirement for integrated member handbooks (combining MH and SUD services). Changed from 'BHP must provide' to 'must offer' handbook. Added two specific integrated templates: one for MHP/DMC Counties, another for MHP/DMC-ODS Counties. Added new 'Additional Information About Your County' section requirement.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-048|BHIN-24-034": {
+    "level": "Substantive",
+    "why": "Effective January 1, 2025, requirement expanded from MHPs and DMC-ODS counties only to include DMC counties. Terminology changed from 'Behavioral Health Plans (BHPs)' to 'Medi-Cal behavioral health delivery systems'. Changed from 'beneficiary handbooks' to 'member handbooks'. Added requirement for integrated member handbook based on templates. Population and who must comply changed.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-24-034|BHIN-25-042": {
+    "level": "Substantive",
+    "why": "Effective year changed from 2025 to 2026 calendar year. This is a substantive change in the effective date/timeline for when the integrated member handbook templates apply to MHPs, DMC counties, and DMC-ODS counties.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-24-034|BHIN-25-042": {
+    "level": "Substantive",
+    "why": "Added new BACKGROUND section with substantive policy content: establishes February 1, 2026 effective date for dissemination requirement; expands scope to include DMC counties (not just MHPs and DMC-ODS); clarifies BHIN supersedes contract terms in case of conflict; references 2016 Final Rule requirements.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-24-034|BHIN-25-042": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) Added 'and upon request thereafter' to handbook offer requirement; (2) Changed 'is requiring' to 'requires' (present tense); (3) Added restriction that handbook 'must not be altered or modified in any way' except designated bracketed areas; (4) Updated enclosure references (Language Taglines now called Notice of Availability, moved from BHIN 23-048 Enclosure 3 to this BHIN Enclosure 3); (5) Changed 'Behavioral Health' to lowercase 'behavioral health'.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-24-034|BHIN-25-042": {
+    "level": "Substantive",
+    "why": "Entire BACKGROUND section removed. The removed text explained the historical requirement under the 2016 Medicaid Final Rule (42 CFR 438.10) for MHPs and DMC-ODS counties to distribute member handbooks, and stated that effective January 1, 2025, MHPs, DMC-ODS counties, and DMC counties must disseminate an integrated member handbook based on templates. Removal eliminates context about regulatory basis and effective date.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-25-042|BHIN-26-029": {
+    "level": "Substantive",
+    "why": "Calendar year changed from 2026 to 2027. This is a substantive change because it affects the effective date and the time period for which the integrated member handbook templates apply.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-25-042|BHIN-26-029": {
+    "level": "Minor",
+    "why": "Entire BACKGROUND section content removed from REFERENCE section. The removed text provided historical context about the 2016 Final Rule and effective date of February 1, 2026, but did not contain current requirements. This appears to be a formatting/organizational change rather than a policy change.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-25-042|BHIN-26-029": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) Added new regulatory citation 45 CFR § 164.520(c)(1); (2) Changed timing requirement from 'at the time the member first accesses services' to 'within the behavioral health delivery system'; (3) Added new footnote 2 explaining enrollment vs. first access distinction; (4) Changed 'handbook' to 'enclosed member handbook templates' regarding alteration restrictions; (5) Reordered/restructured explanatory text about integrated handbooks.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-25-042|BHIN-26-029": {
+    "level": "Substantive",
+    "why": "Added new BACKGROUND section establishing effective date of January 1, 2027 for requirement that MHPs, DMC-ODS counties, and DMC counties must disseminate integrated member handbook based on templates. Cites 2016 Medicaid and CHIP Managed Care Final Rule as basis. States BHIN policy supersedes contract terms if conflict exists.",
+    "areas": []
+  }
+}

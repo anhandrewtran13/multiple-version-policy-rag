@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-010": "/files/bhin/BHIN-21-010-V.21.10.0-20210226.pdf",
+    "BHIN-21-067": "/files/bhin/BHIN-21-067-V.21.67.0-20211029.pdf"
+  },
+  "dates": {
+    "BHIN-21-010": "2021-02-26",
+    "BHIN-21-067": "2021-10-29"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-067: Fiscal Year 2020-21 Cost Report Policy",
+  "topic": "Fiscal Year 2020-21 Cost Report Policy",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-21-067",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-21-010",
+    "BHIN-21-067"
+  ],
+  "quick": [
+    [
+      "BHIN-21-010",
+      "BHIN-21-067",
+      "BHIN-21-010 to BHIN-21-067"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

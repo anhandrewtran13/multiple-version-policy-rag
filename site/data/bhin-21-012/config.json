@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-012": "/files/bhin/BHIN-21-012-V.21.12.0-20210312.pdf"
+  },
+  "dates": {
+    "BHIN-21-012": "2021-03-12"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-012: Actions Against Unlicensed Facilities Providing Treatment Services: Imp…",
+  "topic": "Actions Against Unlicensed Facilities Providing Treatment Services: Imp…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-012",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-012",
+    "BHIN-21-012"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

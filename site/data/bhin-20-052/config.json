@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-052": "/files/bhin/BHIN-20-052-V.20.52.0-20200904.pdf"
+  },
+  "dates": {
+    "BHIN-20-052": "2020-09-04"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-052: Regional Rates for Non-Contract Psychiatric Inpatient Hospitals Enclosu…",
+  "topic": "Regional Rates for Non-Contract Psychiatric Inpatient Hospitals Enclosu…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-052",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-052",
+    "BHIN-20-052"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

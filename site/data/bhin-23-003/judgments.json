@@ -1,0 +1,17 @@
+{
+  "notice/REFERENCE|BHIN-22-066|BHIN-23-003": {
+    "level": "Minor",
+    "why": "Added cross-reference to BHIN 22-066 in the reference section. No change to underlying policy requirements or substantive content.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-066|BHIN-23-003": {
+    "level": "Minor",
+    "why": "Only changes are notice number from 22-066 to 23-003 and date from December 21, 2022 to February 10, 2023 in header. Background content describing prior requirements remains identical.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-066|BHIN-23-003": {
+    "level": "Substantive",
+    "why": "Added new eligibility requirement: Peers employed as of January 1, 2022 must STILL BE EMPLOYED as a Peer on the date they submit application (between January 1, 2022 and June 30, 2023) to qualify for grandparenting. This is a new continuous employment requirement not present in BHIN 22-066. Also added footnote 2 referencing BHIN 21-041 Enclosure 1 Section 5 eligibility criteria.",
+    "areas": []
+  }
+}

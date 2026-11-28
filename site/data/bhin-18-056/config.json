@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-056": "/files/bhin/BHIN-18-056-V.18.56.0-20181120.pdf"
+  },
+  "dates": {
+    "BHIN-18-056": "2018-11-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-056: Supersedes MHSUDS IN 18-035 . Department of Health Care Services Oversi…",
+  "topic": "Supersedes MHSUDS IN 18-035 . Department of Health Care Services Oversi…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-056",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-056",
+    "BHIN-18-056"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

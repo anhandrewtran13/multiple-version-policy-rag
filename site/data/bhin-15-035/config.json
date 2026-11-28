@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-035": "/files/bhin/BHIN-15-035-V.15.35.0-20150826.pdf"
+  },
+  "dates": {
+    "BHIN-15-035": "2015-08-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-035: American Society of Addiction Medicine (ASAM) Designation for Residenti…",
+  "topic": "American Society of Addiction Medicine (ASAM) Designation for Residenti…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-035",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-035",
+    "BHIN-15-035"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

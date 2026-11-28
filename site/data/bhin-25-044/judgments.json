@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-24-044|BHIN-25-044": {
+    "level": "Substantive",
+    "why": "Changed population scope from 'Mental Health Plans (MHPs) and Drug Medi-Cal Organized Delivery System (DMC-ODS) Plans' to 'Behavioral Health Plans'. Removed specific references to W&I section 14197.7, BHIN 22-045, and BHIN 24-004. Changed policy language from 'failure to meet or exceed MPLs' to 'failure to meet MPLs', removing the 'exceed' requirement.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-24-044|BHIN-25-044": {
+    "level": "Substantive",
+    "why": "Changed terminology from 'Medi-Cal beneficiaries' to 'Medi-Cal members'. Changed 'MHPs and DMC-ODS Plans' to 'Specialty Mental Health Services (SMHS) and Drug Medi-Cal Organized Delivery System (DMC-ODS) Plans'. Removed references to MY 2023/RY 2024 start dates, BHIN 24-004 future use language, and DHCS's right to modify measures. Removed footnote references to CQS 2022 Table 4/5.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-24-044|BHIN-25-044": {
+    "level": "Substantive",
+    "why": "Major restructuring: removed W&I section 14197.7(e) citation, removed 2-tier enforcement system (Tier 1: 1 measure below MPL; Tier 2: 2+ measures below MPL), removed MY 2024 specific measures list (6 for MHPs, 5 for DMC-ODS). Added new MY25 forward-looking language, changed MPL definition to NCQA 50th percentile/CMS national median. Changed MY25 requirement to allow 5% improvement OR exceeding MPL, but MY26+ only exceeding MPL counts.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-24-044|BHIN-25-044": {
+    "level": "Minor",
+    "why": "Added reference section citing 42 U.S.C. § 438.330, W&I Code section 14197.7, BHIN 25-023, and BHIN 24-004. This is a new cross-reference list with no substantive policy change, just documentation of related authorities and notices.",
+    "areas": []
+  }
+}

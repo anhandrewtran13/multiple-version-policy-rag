@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-001": "/files/bhin/BHIN-18-001-V.18.1.0-20180104.pdf"
+  },
+  "dates": {
+    "BHIN-18-001": "2018-01-04"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-001: Superseded by BHIN 21-075 . Drug Medi-Cal Organized Delivery System Res…",
+  "topic": "Superseded by BHIN 21-075 . Drug Medi-Cal Organized Delivery System Res…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-001",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-001",
+    "BHIN-18-001"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

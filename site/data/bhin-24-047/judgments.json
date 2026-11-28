@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-20-020|BHIN-24-047": {
+    "level": "Substantive",
+    "why": "Entire PURPOSE section removed from BHIN-20-020. Original stated policy applied to SAMHSA subrecipients/contractors for specific programs (Substance Abuse Prevention and Treatment Block Grant, Community Services Mental Health Block Grant, PATH, SPF-PFS, State Opioid Response 1&2). Removal eliminates this foundational scope statement.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-020|BHIN-24-047": {
+    "level": "Substantive",
+    "why": "Changed CFR citation from Title 45 Part 75 to Title 2 Part 200. Removed detailed policy on ICR certification submission process including December 31 deadline, 3-year approval period, $35M threshold, and three options (Federally Negotiated, 10% rate, Negotiated rate). Changed terminology from subrecipient/contractor to recipient/subrecipient. Eliminated ICRP preparation/retention requirements and ICRcertification@dhcs.ca.gov mailbox reference.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-020|BHIN-24-047": {
+    "level": "Substantive",
+    "why": "Changed CFR citation from Title 45 Part 75 to Title 2 Part 200. Removed contact info (ICRcertification@dhcs.ca.gov, Ivan Bhardwaj 916-345-7483, Marlies Perez signature). Added new PURPOSE content describing policy updates, changed program names (e.g., 'Substance Use Prevention, Treatment, and Recovery Services Block Grant' vs. 'Substance Abuse Prevention and Treatment Block Grant'). Notice number changed from 20-021 to 24-047, date from May 22, 2020 to December 30, 2024.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-020|BHIN-24-047": {
+    "level": "Substantive",
+    "why": "Entire POLICY section added establishing new ICR policy for SAMHSA-funded contracts effective October 1, 2024. Requires recipients/subrecipients to submit ICR certification to ICRcertification@dhcs.ca.gov. Sets three options: federally negotiated ICR, 15% de minimis rate, or negotiated rate capped at 25%. Certifications valid 3 years. Deadline December 31, 2024 for SFY 2024-25 through 2025-26 with retroactive application from October 1, 2024.",
+    "areas": []
+  }
+}

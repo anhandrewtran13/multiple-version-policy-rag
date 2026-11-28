@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-16-037": "/files/bhin/BHIN-16-037-V.16.37.0-20160721.pdf"
+  },
+  "dates": {
+    "BHIN-16-037": "2016-07-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-16-037: Medically Monitored and Medically Managed Detoxification/Withdrawal Man…",
+  "topic": "Medically Monitored and Medically Managed Detoxification/Withdrawal Man…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-16-037",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-16-037",
+    "BHIN-16-037"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

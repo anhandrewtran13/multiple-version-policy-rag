@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-17-017": "/files/bhin/BHIN-17-017-V.17.17.0-20170524.pdf"
+  },
+  "dates": {
+    "BHIN-17-017": "2017-05-24"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-17-017: Alcohol and/or Other Drug Program Certification Standards Enclosure",
+  "topic": "Alcohol and/or Other Drug Program Certification Standards Enclosure",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-17-017",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-17-017",
+    "BHIN-17-017"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

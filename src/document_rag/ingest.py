@@ -29,7 +29,7 @@ from document_rag.index import (
     chroma_client,
     embedding_namespace,
 )
-from document_rag.versions import annotate_versions
+from document_rag.versions import annotate_versions, apply_bhin_supersession
 
 EXTRACTION_VERSION = "langchain-pypdf-pages-v1"
 SCHEMA = """
@@ -69,7 +69,7 @@ def documents_from_dir(data_dir):
             raise RagError(f"PDF filename stem is missing or duplicated: {path.name}")
         seen.add(doc_id)
         documents.append({"id": doc_id, "title": doc_id, "filename": path.name})
-    return annotate_versions(documents)
+    return apply_bhin_supersession(annotate_versions(documents), data_dir)
 
 
 def chunks_for_page(doc, page, text):

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-018": "/files/bhin/BHIN-19-018-V.19.18.0-20190320.pdf"
+  },
+  "dates": {
+    "BHIN-19-018": "2019-03-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-018: Superseded by BHIN 21-075 . Supersedes MHSUDS IN 17-060 . Department of…",
+  "topic": "Superseded by BHIN 21-075 . Supersedes MHSUDS IN 17-060 . Department of…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-018",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-018",
+    "BHIN-19-018"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-039": "/files/bhin/BHIN-20-039-V.20.39.0-20200624.pdf"
+  },
+  "dates": {
+    "BHIN-20-039": "2020-06-24"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-039: Approval of Regulations Package 14-026 for Narcotic Treatment Programs…",
+  "topic": "Approval of Regulations Package 14-026 for Narcotic Treatment Programs…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-039",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-039",
+    "BHIN-20-039"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

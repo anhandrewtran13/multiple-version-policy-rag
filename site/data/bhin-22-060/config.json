@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-060": "/files/bhin/BHIN-22-060-V.22.60.0-20221212.pdf"
+  },
+  "dates": {
+    "BHIN-22-060": "2022-12-12"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-060: Mental Health Plan and Drug Medi-Cal Organized Delivery System Benefici…",
+  "topic": "Mental Health Plan and Drug Medi-Cal Organized Delivery System Benefici…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-060",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-060",
+    "BHIN-22-060"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

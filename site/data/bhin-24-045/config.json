@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-24-045": "/files/bhin/BHIN-24-045-V.24.45.0-20241223.pdf"
+  },
+  "dates": {
+    "BHIN-24-045": "2024-12-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-045: Drug Medi-Cal (DMC) and Drug Medi-Cal Organized Delivery System (DMC-OD…",
+  "topic": "Drug Medi-Cal (DMC) and Drug Medi-Cal Organized Delivery System (DMC-OD…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-24-045",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-24-045",
+    "BHIN-24-045"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-060": "/files/bhin/BHIN-22-060-V.22.60.0-20221212.pdf",
+    "BHIN-23-048": "/files/bhin/BHIN-23-048-V.23.48.0-20230915.pdf",
+    "BHIN-24-034": "/files/bhin/BHIN-24-034-V.24.34.0-20241001.pdf",
+    "BHIN-25-042": "/files/bhin/BHIN-25-042-V.25.42.0-20251126.pdf",
+    "BHIN-26-029": "/files/bhin/BHIN-26-029-V.26.29.0-20260821.pdf"
+  },
+  "dates": {
+    "BHIN-22-060": "2022-12-12",
+    "BHIN-23-048": "2023-09-15",
+    "BHIN-24-034": "2024-10-01",
+    "BHIN-25-042": "2025-11-26",
+    "BHIN-26-029": "2026-08-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-029: Informs county Mental Health Plan (MHPs), Drug Medi-Cal Organized Deliv…",
+  "topic": "Informs county Mental Health Plan (MHPs), Drug Medi-Cal Organized Deliv…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-029",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-25-042",
+    "BHIN-26-029"
+  ],
+  "quick": [
+    [
+      "BHIN-25-042",
+      "BHIN-26-029",
+      "BHIN-25-042 to BHIN-26-029"
+    ],
+    [
+      "BHIN-22-060",
+      "BHIN-26-029",
+      "BHIN-22-060 to BHIN-26-029"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

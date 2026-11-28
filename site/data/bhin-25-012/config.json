@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-25-012": "/files/bhin/BHIN-25-012-V.25.12.0-20250418.pdf"
+  },
+  "dates": {
+    "BHIN-25-012": "2025-04-18"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-012: BHIN 25-012 Facility Referrals to the Community Assistance, Recovery, a…",
+  "topic": "BHIN 25-012 Facility Referrals to the Community Assistance, Recovery, a…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-25-012",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-25-012",
+    "BHIN-25-012"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

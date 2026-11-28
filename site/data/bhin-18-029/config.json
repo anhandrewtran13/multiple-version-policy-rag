@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-18-029": "/files/bhin/BHIN-18-029-V.18.29.0-20180709.pdf"
+  },
+  "dates": {
+    "BHIN-18-029": "2018-07-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-18-029: Clarification Regarding Sharing of Child and Adolescent Needs and Stren…",
+  "topic": "Clarification Regarding Sharing of Child and Adolescent Needs and Stren…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-18-029",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-18-029",
+    "BHIN-18-029"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

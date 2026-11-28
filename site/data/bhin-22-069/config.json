@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-069": "/files/bhin/BHIN-22-069-V.22.69.0-20221230.pdf"
+  },
+  "dates": {
+    "BHIN-22-069": "2022-12-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-069: Guidance to Counties and Providers on Short-Term Residential Therapeuti…",
+  "topic": "Guidance to Counties and Providers on Short-Term Residential Therapeuti…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-069",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-069",
+    "BHIN-22-069"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

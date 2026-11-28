@@ -1,0 +1,42 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-056": "/files/bhin/BHIN-22-056-V.22.56.0-20221017.pdf",
+    "BHIN-23-040": "/files/bhin/BHIN-23-040-V.23.40.0-20230821.pdf",
+    "BHIN-24-031": "/files/bhin/BHIN-24-031-V.24.31.0-20240822.pdf"
+  },
+  "dates": {
+    "BHIN-22-056": "2022-10-17",
+    "BHIN-23-040": "2023-08-21",
+    "BHIN-24-031": "2024-08-22"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-031: Updated Guidance for the Recovery Incentives Program: California’s Cont…",
+  "topic": "Updated Guidance for the Recovery Incentives Program: California’s Cont…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-24-031",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-23-040",
+    "BHIN-24-031"
+  ],
+  "quick": [
+    [
+      "BHIN-23-040",
+      "BHIN-24-031",
+      "BHIN-23-040 to BHIN-24-031"
+    ],
+    [
+      "BHIN-22-056",
+      "BHIN-24-031",
+      "BHIN-22-056 to BHIN-24-031"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

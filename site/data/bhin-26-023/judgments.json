@@ -1,0 +1,442 @@
+{
+  "notice/PURPOSE|BHIN-18-011|BHIN-20-012": {
+    "level": "Substantive",
+    "why": "Scope narrowed from both MHPs and DMC-ODS pilot counties to MHPs only. Changed from initial issuance of network adequacy requirements to an update (\"This IN is an update to IN 18-011\"). Removed references to Parity Rule compliance and MHPAEA alignment. Added provider to beneficiary ratios as a new standard. Changed CFR citation format and removed specific AB 205 reference.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-18-011|BHIN-20-012": {
+    "level": "Substantive",
+    "why": "Removed DMC-ODS pilot counties from scope, now MHPs only. Removed July 1, 2018 effective date. Added new section titled \"REQUIREMENTS\" with 8 specific elements (anticipated enrollment, utilization, population characteristics, provider numbers/types, providers accepting new patients, geographic location, language access, physical access) that DHCS must consider per 42 CFR 438.68 and W&I Code 14197.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-18-011|BHIN-20-012": {
+    "level": "Minor",
+    "why": "New section added as cross-reference to Information Notice 18-011, consistent with PURPOSE statement that this is an update to IN 18-011.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Expanded population scope from MHPs only to both county MHPs and DMC-ODS Plans. Removed specific year (2020 annual network certification) and detailed enumeration of standards (time/distance, provider-to-beneficiary ratios, timely access, certification requirements per 42 CFR 438.207). Changed from specific certification process to general requirements statement.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Expanded population from MHPs to MHPs and DMC-ODS Counties (\"Plans\"). Changed classification from PIHPs to \"Prepaid Inpatient Health Plans under federal law.\" Changed monitoring requirement from \"in a timely manner\" to \"in accordance with timely access and time and distance standards.\" Updated CFR citation format (42 CFR to 42 C.F.R.). Added footnote reference \"1\" to standards requirement.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-012|BHIN-21-023": {
+    "level": "Minor",
+    "why": "Section title changed from \"REFERENCE: Information Notice 18-011\" with no content to same title with empty content field. No substantive policy change, just formatting/structure adjustment.",
+    "areas": []
+  },
+  "notice/I|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Added new Section I 'Network Capacity and Composition' with three subsections: (a) MHP Beneficiary to Provider Ratios, (b) DMC-ODS Availability of Services, and (c) Additional Options to meet Provider and Capacity Requirements. Establishes new requirements for network adequacy measurement and compliance options.",
+    "areas": []
+  },
+  "notice/II|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Added new Section II 'Time and Distance Standards' with subsections on Geographic Maps Methodology, Alternative Access Standard, Alternative Access Standard Request Template, Additional Options, and Timely Access Data Tool (TADT). TADT required for MHPs only until further notice per Section III p.20. Establishes new geographic access requirements and compliance processes.",
+    "areas": []
+  },
+  "notice/IV|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Added new Section IV 'Language Assistance Capabilities' with two subsections: (a) Language Capacity and (b) Telephonic language Line Encounters Analysis. Establishes new requirements for language access measurement and telephonic interpretation tracking.",
+    "areas": []
+  },
+  "notice/V|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Added new section V listing mandatory provider types: American Indian Health Facilities and Intensive Care Coordination/Intensive Home Based Services providers. Also added Section I defining Network Adequacy Standards with specific beneficiary-to-provider ratios, productivity calculations (2,080 hours/year, 60% productivity rate = 74,880 productive minutes per FTE), and average minutes calculations using FY 2017/2018 claims data. New requirements for who must be in network.",
+    "areas": []
+  },
+  "notice/IV-2|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Added new Section IV on Language Assistance Capabilities. New requirements: Plans must submit subcontracts for interpretation/language line services, report cultural/linguistic capabilities in provider directory and NACT including ASL and cultural competence training completion. Plans must provide oral interpretation/auxiliary aids free of charge. New requirement to submit monthly analysis of telephonic language line encounters by language for 24/7 access, face-to-face, and telehealth encounters",
+    "areas": []
+  },
+  "notice/V-2|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "Added new Section V-2 detailing mandatory provider type requirements per 42 C.F.R. part 438.14. Plans must document good-faith efforts to contract with all American Indian Health Facilities in service area; if no contract exists, must submit explanation with supporting documentation to DHCS. MHPs specifically required to include ICC and IHBS providers in network per MHP Contract, to be reported in NACT Exhibit A-3. New compliance obligations for Plans.",
+    "areas": []
+  },
+  "notice/VI|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "New section added requiring MHPs to report all continuity of care requests and approvals to DHCS. Specifies mandatory data elements: request date, beneficiary name, pre-existing provider name, provider office address/location, provider agreement to terms/conditions, and request status with decision deadline. Requires attestation if no requests received.",
+    "areas": []
+  },
+  "notice/VII|BHIN-20-012|BHIN-21-023": {
+    "level": "Substantive",
+    "why": "New section added requiring annual submission of supporting documentation. MHPs and DMC-ODS must report grievances/appeals for access, availability, accessibility, and timeliness. MHPs must submit provider directories with URLs, organizational charts, executed provider/subcontractor agreements covering certification period, and policies/procedures for network adequacy monitoring, OON access, timely access, service availability, and physical accessibility.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-21-023|BHIN-22-033": {
+    "level": "Minor",
+    "why": "Added period punctuation and changed 'DMC-ODS Plans' spacing from 'DMC-ODS' to 'DMC- ODS'. No substantive policy change.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-21-023|BHIN-22-033": {
+    "level": "Minor",
+    "why": "Reformatted citations (42 C.F.R. part 438.68 to §438.68; parts to §§), changed 'DMC-ODS Counties' to 'DMC-ODS Plans', updated header info (BHIN 21-023 May 24, 2021 to BHIN 22-033 June 24, 2022), changed numbering style from parenthetical to periods (1) to 1.), added 'referred to as' for Managed Care Rule, and clarified 'W&I Section 14197' references. No substantive requirement changes.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-21-023|BHIN-22-033": {
+    "level": "Minor",
+    "why": "Added 'Code Section 14197' as additional reference alongside existing Information Notice 18-011. Cross-reference addition only, no substantive policy change.",
+    "areas": []
+  },
+  "notice/I|BHIN-21-023|BHIN-22-033": {
+    "level": "Minor",
+    "why": "Section I changed from 'Beneficiary to Provider Ratios' to 'Provider to Beneficiary Ratios' (word order swap). Added references to sections 'II. Time or Distance Standards' and 'III. Timely Access' in the outline. No substantive policy change to requirements or processes.",
+    "areas": []
+  },
+  "notice/II|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section II 'Time and Distance Standards' was removed entirely, eliminating content on Geographic Maps Methodology, Alternative Access Standard, Alternative Access Standard Request Template, and Additional Options to meet Time and Distance Standards. This restructuring affects how plans must meet standards.",
+    "areas": []
+  },
+  "notice/IV|BHIN-21-023|BHIN-22-033": {
+    "level": "Minor",
+    "why": "Section IV changed 'Telephonic language Line Encounters Analysis' to 'Telephonic language Line Encounters' (removed word 'Analysis'). Added citation '42 C.F.R., § 438.207(c)(3) (2020)' and notice header 'BHIN No.: 22-033 Page 7 Date: June 24, 2022'. Changed 'b.' from semicolon to period. No policy change.",
+    "areas": []
+  },
+  "notice/V|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section V title changed from 'Mandatory Provider Types' to different content. The 'before' text includes detailed Network Adequacy Standards with specific beneficiary-to-provider ratios, productivity calculations (2,080 hours/year, 60% productivity rate, 74,880 productive minutes per FTE), and methodology for DHCS evaluation. The 'after' text only lists two provider types: American Indian Health Facilities and Intensive Care Coordination/IHBS (MHPs only). This represents a major structural chang",
+    "areas": []
+  },
+  "notice/IV-2|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section IV-2 title changed from 'Language Assistance Capabilities' to 'Language Assistance Capabilities'. Content completely replaced: 'before' detailed language assistance requirements including interpretation services, subcontracts, provider directory reporting per 42 C.F.R. §438.10(h)(1)(vii) and §438.206(b)(1), telephonic language line encounter analysis with specific reporting categories (24/7 access, face-to-face, telehealth). 'After' addresses American Indian protections per 42 C.F.R. §43",
+    "areas": []
+  },
+  "notice/V-2|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section V-2 title changed from 'Mandatory Provider Type' to same title. Content completely replaced: 'before' addressed American Indian Health Facilities good-faith contracting efforts per 42 C.F.R. §438.14, ICC/IHBS provider requirements per MHP Contract footnote 32, with NACT Attachment A references (A.1 Exhibit B-2, A.2 Exhibit B-1). 'After' requires continuity of care reporting per IN 18-059 using CoC Report Template (Attachment F), specifies FY 22-23 optional submission becoming mandatory F",
+    "areas": []
+  },
+  "notice/VI|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section VI changed from 'Continuity of Care Report' requirements (reporting requests/approvals, beneficiary names, provider info, deadlines, attestation if no requests) to 'Network Adequacy Standards – Provider to Beneficiary Ratios' with detailed productivity calculations (2,080 hrs/yr, 60% productivity rate, 74,880 productive minutes per FTE), average minutes calculations using FY 2017/2018 claims data, and new MHP network capacity requirements. Complete change in topic and requirements.",
+    "areas": []
+  },
+  "notice/VII|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section VII 'System Infrastructure' was removed entirely. Previously required annual submission of: grievances/appeals (with specific ABGAR categories for MHPs), provider directories with URLs, organizational charts, executed provider agreements/subcontracts covering certification period, auto-renewal attestations, and policies/procedures for network adequacy monitoring, OON access, timely access, service availability, and physical accessibility. All these submission requirements eliminated.",
+    "areas": []
+  },
+  "notice/III|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Section III 'Language Assistance Capabilities' was added. New requirements include: submitting interpreter subcontracts, reporting cultural/linguistic capabilities in provider directory and NACT, maintaining network for LEP beneficiaries per W&I §14197 and 42 CFR §438.206(b)(4), providing free oral interpretation/TTY/ASL per 42 CFR §438.10(h)(1)(vii), language subcontracts covering oral interpretation/written translation/ASL, and monthly telephonic language line encounter analysis by language ty",
+    "areas": []
+  },
+  "notice/VI-2|BHIN-21-023|BHIN-22-033": {
+    "level": "Substantive",
+    "why": "Added new annual submission requirements for Plans: DMC-ODS Plans must submit grievances/appeals for access, availability, accessibility, timeliness; MHPs must submit grievances matching specific ABGAR categories (services not available/accessible, timeliness, 24/7 line, linguistic, other access, authorization/timely access notices). Added Organizational Provider Contract submission requirements with specific sample sizes per county size per WIC §14197, detailed in Tables 7-8.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Changed scope from general requirements for county MHP and DMC-ODS Plans to specific requirements for the FY 2023-24 certification period, narrowing the temporal applicability and adding an effective date constraint.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Added new terminology (BHPs for Behavioral Health Plans), added WIC section 14184.102(d) authorization for CalAIM implementation including SMHS and DMC-ODS programs, changed subdivision (i) to (j) in WIC 14197, added definition of Medi-Cal and DHCS role, changed 'time and distance' to 'time or distance' standard.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-033|BHIN-23-041": {
+    "level": "Minor",
+    "why": "Added cross-references to 42 CFR 438.207 and expanded 'Code Section 14197' to 'Welfare and Institutions Code (WIC) section 14197' for clarity. No policy change, just more complete citation formatting.",
+    "areas": []
+  },
+  "notice/IV|BHIN-22-033|BHIN-23-041": {
+    "level": "Minor",
+    "why": "Removed footer citation '7 42 C.F.R., § 438.207(c)(3) (2020). Behavioral Health Information Notice No.: 22-033 Page 7 Date: June 24, 2022' from the section. The substantive content listing Language Capacity and Telephonic language Line Encounters remains unchanged. This is a formatting/header cleanup.",
+    "areas": []
+  },
+  "notice/V|BHIN-22-033|BHIN-23-041": {
+    "level": "Minor",
+    "why": "Added acronyms/clarifications: 'American Indian Health Facilities' now shows '(AIHF)', 'Intensive Care Coordination' now shows '(ICC)', and 'Intensive Home Based Services' now shows '(IHBS)'. Also changed 'Intensive Home Based Services' to 'Intensive Home-Based Services' (added hyphen). No change to required provider types.",
+    "areas": []
+  },
+  "notice/IV-2|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Entire section removed. Previously detailed compliance requirements for American Indians/AIHFs per 42 C.F.R. §438.14, including good-faith contracting efforts, documentation/explanation requirements to DHCS, and ICC/IHBS provider network requirements for MHPs with references to specific NACT attachments (A.1 Exhibit B-2, A.2 Exhibit B-1, A-3). Removal eliminates these process and documentation requirements.",
+    "areas": []
+  },
+  "notice/V-2|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Entire section removed. Previously required MHPs to report all continuity of care requests per IN 18-059 using CoC Report Template (Attachment F). Specified optional submission for FY 22-23 but mandatory for FY 23-24. Listed required data elements (request date, beneficiary name, provider name/address, agreement status, request status/deadline). Required submission via Secure Data Portal (BHIS). Removal eliminates these reporting requirements and deadlines.",
+    "areas": []
+  },
+  "notice/VI|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Section extensively modified. Before: referenced IN 18-051 and IN 18-059, detailed System Infrastructure, Network Adequacy Standards with provider-beneficiary ratios, productivity calculations (2,080 hours/year, 60% productivity rate, 74,880 productive minutes per FTE), average minutes calculations using FY 2017/2018 claims data. After: brief references to MHSUDS IN 18-059 (MHP) and IN 18-051 (DMC-ODS), lists submission requirements with Attachments A-J, November 1, 2023 deadline, BHIS submissio",
+    "areas": []
+  },
+  "notice/III|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Entire section removed. Previously required Plans to submit subcontracts with interpreters, report cultural/linguistic capabilities in provider directory and NACT, maintain network for LEP beneficiaries per W&I §14197 and 42 C.F.R. §438.206(b)(4). Required oral interpretation/auxiliary aids (TTY/TDY, ASL) free of charge. Mandated language assistance subcontracts covering oral interpretation, written translation, ASL. Required monthly telephonic language line encounter analysis by language for 24",
+    "areas": []
+  },
+  "notice/VI-2|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Removed entire section detailing annual submission requirements for grievances/appeals (MHP ABGAR categories: services not available/accessible, timeliness, 24/7 access line, linguistic services; DMC-ODS access-related grievances) and organizational provider contract submission requirements with specific sample sizes per county size per WIC §14197. Eliminates specific documentation obligations.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Added new policy section establishing DHCS annual certification requirement to CMS per 42 CFR 438.207(d), 438.68, 438.206, 438.207 and WIC 14197(g)(1). Requires BHPs to submit documentation/data annually demonstrating network adequacy (sufficient number, mix, geographic distribution) for adult/pediatric services separately. Specifies MHPs must provide all SMHS, DMC-ODS all covered services per IA.",
+    "areas": []
+  },
+  "notice/A|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Added new section defining sufficiency methodology for DMC-ODS Plans: maximum beneficiaries served per treatment modality must meet/exceed expected utilization. If Plan projections are lower than DHCS Seeking Treatment Estimate (based on SAMHSA National Survey on Drug Use and Health data), DHCS applies percent difference to increase estimate (new need estimate) for network sufficiency determination.",
+    "areas": []
+  },
+  "notice/A-2|BHIN-22-033|BHIN-23-041": {
+    "level": "Substantive",
+    "why": "Added new definition of sufficiency (max beneficiaries served per modality meets/exceeds need estimate) and introduced new LoS analysis methodology for residential capacity. Specifies adult avg LoS=48 days (8x turnover), youth=36 days (10x turnover). Adds requirement for DMC-ODS Plans to report unique beneficiary counts via Attachment H when deficient. Changes how residential capacity is calculated from simple bed count to bed turnover model.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Effective date changed from FY 2023-24 certification period to FY 2024-25 certification period. This changes the timeframe when the requirements apply.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Entire background section removed. Previously contained detailed regulatory context including CMS Managed Care Rule (May 6, 2016), 42 CFR Parts 438.68, 438.206, 438.207, WIC sections 14197, 14184.102(d), 14184.400(a), 14184.401(a), definitions of MHPs, DMC-ODS Plans, BHPs, and DHCS authority. Complete removal of substantive regulatory framework.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-23-041|BHIN-24-020": {
+    "level": "Minor",
+    "why": "Added page header 'Behavioral Health Information Notice No.: 24-020 Page 2 May 28, 2024' and 'Table of Contents' text. Core regulatory references (42 CFR 438.207, WIC 14197, Information Notice 18-011) remain unchanged. Only formatting/header additions.",
+    "areas": []
+  },
+  "notice/I|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section I changed from a simple outline (MHP ratios, DMC-ODS availability, additional options) to detailed network adequacy requirements. Added specific legal citations (WIC 14197, 42 CFR 438.68, 438.206, 438.207), mandated MHPs report SMHS via monthly 274 file, mandated DMC-ODS Plans report via NACT Exhibit A-2 Site tab, and enumerated nine specific elements per 42 CFR 438.68(c)(1) that standards must consider (enrollment, utilization, population needs, provider types, etc.).",
+    "areas": []
+  },
+  "notice/II|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section II (Time and Distance Standards) was entirely new. Established state FY 2024-25 submission deadline of August 1, 2024 for NACT/274 file. Discontinued NACT reporting for MHPs effective FY 2024-25; DHCS now uses monthly 274 file for compliance verification. Specified submission process via BHIS folders (DHCS-NAOS-MHP, DHCS-NAOS-DMC-ODS). Late/incomplete 274 files subject to CAP/enforcement. Defined point-in-time reporting for DMC-ODS Plans. Prohibited unauthorized NACT modifications.",
+    "areas": []
+  },
+  "notice/IV|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section IV changed from Language Assistance Capabilities (Language Capacity, Telephonic language Line Encounters) to Corrective Action Plans. New content requires BHPs with deficiencies to develop and submit CAPs for DHCS approval, submit supporting data/documentation per CAP deadlines, and DMC-ODS Plans must submit Supplemental Data Tools if deficient. CAP submission due 30 days after notice. Non-compliance may result in monetary sanctions; DHCS monitors monthly until standards met.",
+    "areas": []
+  },
+  "notice/V|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section V changed from listing mandatory provider types (AIHF, ICC, IHBS for MHPs) to detailing monetary sanctions authority under WIC §14197.7(e),(f),(o). Added specific bases for sanctions: failure to meet network adequacy standards (time/distance, timely access, provider-to-member ratios), failure to demonstrate adequate network for anticipated utilization, failure to submit timely/accurate network data. References BHIN 22-045, 21-008, MHSUDS IN 19-024. Requires OON coverage when network defi",
+    "areas": []
+  },
+  "notice/VI|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section VI changed from submission requirements/attachments list (NACT, Time/Distance Standards, templates A-J, November 1, 2023 deadline, BHIS upload instructions, naming conventions, point-in-time reporting) to significant change requirements. Now defines significant change (network decrease, composition/payment changes, benefit/geographic/population changes, contract terminations, administrative staffing impacts). Requires Attachment J submission within 10 business days to NAOS@dhcs.ca.gov. C",
+    "areas": []
+  },
+  "notice/III|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section III newly added. Requires Director/CAO certification of NACT accuracy/completeness as condition for Medicaid payments per 42 CFR §438.600(b). Establishes MHP network capacity requirements with provider-to-member ratios per 42 CFR §438.206(b)(1). Details 5-step DHCS evaluation process: productivity calculation (2,080 hrs/FTE, 60% productivity rate = 74,880 productive minutes/year), average minutes calculation for psychiatry using FY 2020-21 claims data parsed by adults/children, provider ",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Complete restructuring from narrative policy statement to table of contents format. Original text described federal/state certification requirements, annual submission obligations, documentation requirements per 42 CFR 438.207, WIC 14197, provider network sufficiency standards, and MHP/DMC-ODS contract obligations. Replaced with numbered outline of sections (I-III) covering Network Certification, BHP Submission, provider ratios, FTE calculations, residential services, etc.",
+    "areas": []
+  },
+  "notice/A|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section removed entirely. Original defined 'sufficiency' as maximum beneficiaries served per treatment modality meeting/exceeding expected utilization, referenced SAMHSA research on substance use/mental health data from National Survey on Drug Use and Health, and described DHCS methodology for adjusting DMC-ODS Plan projections when lower than DHCS Seeking Treatment Estimate by applying percent difference to reported utilization.",
+    "areas": []
+  },
+  "notice/A-2|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Section removed entirely. Original defined sufficiency for residential capacity using new need estimate, introduced Length of Stay (LoS) methodology replacing prior bed-count-only approach, specified LoS analysis application when point-in-time capacity doesn't meet annual utilization, included Table 3 with Adult (48 days, turnover rate 8) and Youth (36 days, turnover rate 10) LoS standards, and described monthly utilization data analysis for deficient plans.",
+    "areas": []
+  },
+  "notice/BACKGROUND-2|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Added entire BACKGROUND section establishing legal framework: CMS Managed Care Rule published May 6, 2016; MHPs and DMC-ODS Plans classified as Prepaid Inpatient Health Plans; network adequacy standards in 42 CFR Parts 438.68, 438.206, 438.207; WIC 14197 and 14184.102(d) authorize DHCS to implement standards by information notice. Establishes foundational authority and requirements.",
+    "areas": []
+  },
+  "notice/POLICY-2|BHIN-23-041|BHIN-24-020": {
+    "level": "Substantive",
+    "why": "Added entire POLICY section establishing requirements: DHCS must monitor/certify BHP network adequacy annually; DHCS submits assurance to CMS annually and when significant operational changes occur; BHPs must submit documentation/data annually, when significant changes occur, and upon DHCS request per 42 CFR 438.207(c) and WIC 14197(g)(1); DHCS has sanction authority per WIC 14197.7; documentation must show compliance separately for adults and children/youth.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Effective date changed from state fiscal year 2024-25 certification period to FY 2025-26 certification period, altering the timeframe when requirements apply.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-24-020|BHIN-25-013": {
+    "level": "Minor",
+    "why": "Section marked as modified but no before/after text provided; no substantive change evident from the data.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Added new legal reference WIC 14197.1 to existing citations (438.207, WIC 14197). Notice number updated from 24-020 (May 28, 2024) to 25-013 (April 25, 2025). New statute reference may impose additional requirements.",
+    "areas": []
+  },
+  "notice/I|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Added IBHPs and DMC-IBHDS as new populations subject to network adequacy monitoring. Changed DMC-ODS reporting from NACT Exhibit A-2 Site tab to monthly 274 file. Changed terminology from 'beneficiaries' to 'members' throughout. Removed reference to 'tele-medicine' (hyphen removed). These changes affect who must comply and how/where they report.",
+    "areas": []
+  },
+  "notice/II|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Changed submission deadline from August 1, 2024 to July 1, 2025 for FY 2025-26. DMC-ODS Plans now use 274 file instead of NACT (effective FY 2025-26). Changed BHIN reference from 22-032 to 23-042. Added IBHPs and DMC-IBHDS to submission requirements. Changed folder structure: DMC-ODS Plans/IBHPs use DMC-ODS folder; MHPs/DMC-IBHDS use MHP folder. Added alternative submission process via NAOS@dhcs.ca.gov.",
+    "areas": []
+  },
+  "notice/IV|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Entire section replaced. Before: described Corrective Action Plans (CAP) process for deficient BHPs, including submission requirements, Supplemental Data Tools for DMC-ODS, 30-day notice, monthly monitoring, and potential sanctions. After: describes Significant Change to Network requirements, 10 business day submission deadline, definition of significant change, Significant Change Disclosure Form (Attachment J). Complete process change.",
+    "areas": []
+  },
+  "notice/V|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Section V changed from describing monetary sanctions/temporary withholds (WIC §14197.7) to describing Corrective Action Plans (CAPs). New requirements added: BHP/IBHP/DMC-IBHDS must develop and submit CAP via standardized CAP Tool when deficient, submit supporting data per approved CAP deadlines, DMC-ODS Plan/IBHP must submit Supplemental Data Tools if deficient in capacity/composition, DHCS communicates submission due date 30 days prior, monthly monitoring until compliance.",
+    "areas": []
+  },
+  "notice/VI|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Section VI changed from 'Significant Change to Network' requirements (10 business day notification via Attachment J to NAOS@dhcs.ca.gov for provider network decreases, benefit/geographic/population changes) to monetary sanctions/temporary withholds provisions (WIC §14197.7(e)(f)(o)). Content moved: sanctions now in VI instead of V, added IBHP and DMC-IBHDS to all requirements, added 'or subsequent guidance' for BHIN 22-045 reference, added contact info and signature block.",
+    "areas": []
+  },
+  "notice/III|BHIN-24-020|BHIN-25-013": {
+    "level": "Minor",
+    "why": "Minor wording changes: added 'of the Behavioral Health agency' to Director/CAO certification, removed 'NACT and' (now just 'supporting documentation'), expanded 'limited English proficiency' to include '(LEP)' acronym, changed 'DHCS assumed' to 'DHCS determined' for productivity baseline, clarified productivity calculation formula '(124,800 minutes x 60% = 74,880 minutes)', changed 'parsed' to 'parse'. No policy changes to provider-member ratio requirements or calculations.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Table of contents restructured with new sections added (e.g., 'BHP, IBHP and DMC-IBHDS Submission Requirements' replaces 'BHP Submission Requirements'; new sections for Timely Access Standards for SMHS, DMC-ODS, DMC State Plan Counties; new sections on Language Assistance, Mandatory Provider Types, Continuity/Transition of Care, System Infrastructure, Provider Service Validation, Organizational Provider Subcontract, Policies/Procedures, Network Adequacy Monitoring, Significant Change, Semi-Annua",
+    "areas": []
+  },
+  "notice/BACKGROUND-2|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Expanded scope to include IBHPs (integrated MHP and DMC-ODS) and DMC-IBHDS (integrated MHP and DMC benefits) as new populations subject to network certification. Added footnote references to CalAIM Section 1915(b) waiver and note that DMC State Plan Counties Timely Access requirements from BHIN 22-070 now included. Changed 'the DHCS' to 'DHCS' and 'which includes' to 'which include' (minor wording). Clarified PIHPs acronym.",
+    "areas": []
+  },
+  "notice/POLICY-2|BHIN-24-020|BHIN-25-013": {
+    "level": "Substantive",
+    "why": "Expanded requirements to explicitly include IBHPs and DMC-IBHDS throughout. All references to 'BHP' now read 'BHP, IBHP and DMC-IBHDS' or 'BHPs, IBHPs and DMC-IBHDS,' making these entities subject to the same annual network certification, submission, sanction, and documentation requirements. This broadens who must comply with network adequacy, timely access, and provider network standards.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "Removed specific fiscal year reference 'FY 2025-26 certification period' and replaced with generic 'requirements.' This is a wording simplification without changing the underlying policy or requirements.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "No visible text change shown in the before/after comparison. Both before and after fields are empty strings, indicating no substantive modification to background content.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-25-013|BHIN-26-015": {
+    "level": "Substantive",
+    "why": "Added new statutory reference WIC 14197.7. Notice number updated from 25-013 to 26-015, effective date changed from April 25, 2025 to April 1, 2026. The addition of WIC 14197.7 expands the legal authority/reference framework.",
+    "areas": []
+  },
+  "notice/I|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "Removed footnote references (3, 4, 5) from body text and relocated footnote 5 to later in document. Changed 'DMC- IBHDS' to 'DMC-IBHDS' (spacing). Updated BHIN number from 25-013 to 26-015, page from 5 to 6, and date from April 25, 2025 to April 1, 2026. No substantive policy, requirement, or process changes.",
+    "areas": []
+  },
+  "notice/II|BHIN-25-013|BHIN-26-015": {
+    "level": "Substantive",
+    "why": "Changed FY from 2025-26 to 2026-27. Moved deadline from July 1, 2025 to June 10, 2026. Removed entire paragraph stating 'Effective FY 2025-26, DMC-ODS Plans will no longer report provider data using the NACT.' Changed submission system from 'BHIS' to 'MOVEit' throughout. Updated file naming examples from FY 2025-26 to FY 2026-27. These are substantive changes to deadlines, fiscal year, and submission process.",
+    "areas": []
+  },
+  "notice/IV|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "Changed punctuation and formatting: 'BHP, IBHP and DMC-IBHDS' to 'BHP, IBHP, and DMC-IBHDS' (added commas). Changed 'or,' to 'or' (removed comma). Replaced 'DHCS recommends the plan report the change' with 'contact DHCS at NAOS@dhcs.ca.gov'. Changed 'determine, or redetermine' to 'assess'. Updated footnote numbers 39-41 to 47-49. Updated BHIN from 25-013 page 53 to 26-015 page 56. No substantive requirement changes.",
+    "areas": []
+  },
+  "notice/V|BHIN-25-013|BHIN-26-015": {
+    "level": "Substantive",
+    "why": "Changed CAP submission trigger from 'for the ANC Reporting Period' to 'specified in this BHIN or subsequent communications as part of the ANC process'; changed CAP approval process from 'Upon CAP approval' to 'Upon receipt and acknowledgement'; changed monitoring frequency from 'monthly at minimum' to 'monthly, or at an interval set at the discretion of DHCS'; updated cross-reference from BHIN 22-045 to BHIN 25-023; changed effective date from April 25, 2025 to April 1, 2026.",
+    "areas": []
+  },
+  "notice/VI|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "Changed 'provider to member ratio' to 'provider-to-member ratio' (hyphenation); changed 'time and distance' to 'time or distance'; updated cross-reference from BHIN 22-045 to BHIN 25-023; reformatted attachments list from paragraph to bullet format; changed 'please see BHIN 21-008 for MHPs and MHSUDS IN 19-024 for DMC-ODS Plans' to 'please see BHIN 21-008 (MHP) and MHSUDS IN 19-024 (DMC-ODS plans)'; updated page numbers and effective date.",
+    "areas": []
+  },
+  "notice/III|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "Changed 'BHP, IBHP or DMC-IBHDS' to 'BHP, IBHP, or DMC-IBHDS' (added serial comma); changed 'provider to member' to 'provider-to-member' (hyphenation); changed numbered list format from '1), 2), 3), 4), and 5)' to 'i), ii), iii), iv), and v)'; changed 'per state FY' to 'per FY'; changed 'full-time equivalent' to 'fulltime equivalent' (removed hyphen); updated page numbers and effective date from April 25, 2025 to April 1, 2026.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-25-013|BHIN-26-015": {
+    "level": "Substantive",
+    "why": "Changed from 'Semi-Annual Attestation Reporting Requirement' to 'Annual Attestation Reporting Requirement' (page references changed from 52-53 to 55-56), reducing reporting frequency from twice yearly to once yearly. Added new section 'd. Ongoing Monitoring' and 'V. Non-Compliance with Network Adequacy Standards' with 'a. Corrective Action Plans'. Minor formatting changes to punctuation and page numbers.",
+    "areas": []
+  },
+  "notice/BACKGROUND-2|BHIN-25-013|BHIN-26-015": {
+    "level": "Minor",
+    "why": "Expanded 'MHPs and DMC-ODS Plans' to full names 'County Mental Health Plans (MHPs) and Drug Medi-Cal Organized Delivery Systems (DMC-ODS Plans)'. Changed 'integrated an MHP and DMC-ODS program' to 'an integrated MHP and DMC-ODS Plan'. Removed '(WIC § 14197(j).)' period-in-parentheses formatting. Moved footnote 2 placement. Reorganized text but no policy changes.",
+    "areas": []
+  },
+  "notice/POLICY-2|BHIN-25-013|BHIN-26-015": {
+    "level": "Substantive",
+    "why": "Changed enforcement authority from 'sanction BHPs, IBHPs and DMC-IBHDS that are out-of-compliance' to 'impose financial penalties on any BHPs, IBHPs, and DMC-IBHDS that is not in compliance', specifying the type of sanction as financial penalties. Changed submission timing from 'annually, each time' to 'annually, and each time' (comma placement). Minor formatting/punctuation changes throughout.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Updated BHIN number from 26-015 to 26-023 and date from April 1, 2026 to June 23, 2026. No policy or requirement changes, only document header information updated.",
+    "areas": []
+  },
+  "notice/I|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Updated BHIN number from 26-015 to 26-023 and date from April 1, 2026 to June 23, 2026 in footer. All substantive content regarding network capacity requirements, provider responsibilities, and consideration elements remains identical.",
+    "areas": []
+  },
+  "notice/II|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Updated BHIN number from 26-015 to 26-023 and date from April 1, 2026 to June 23, 2026 in footer. All substantive requirements remain unchanged: June 10, 2026 submission deadline, 274 file verification process, MOVEit submission procedures, and naming conventions all identical.",
+    "areas": []
+  },
+  "notice/IV|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Notice number updated from 26-015 to 26-023, effective date changed from April 1, 2026 to June 23, 2026, page number changed from 56 to 55. Footnote placement moved. Text at end slightly truncated but no substantive policy change to significant change reporting requirements or definitions.",
+    "areas": []
+  },
+  "notice/V|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Notice number updated from 26-015 to 26-023, effective date changed from April 1, 2026 to June 23, 2026, page number changed from 58 to 58. No changes to CAP requirements, submission deadlines, enforcement actions, or monitoring procedures. Only header/footer formatting updated.",
+    "areas": []
+  },
+  "notice/VI|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Notice number updated from 26-015 to 26-023, effective date changed from April 1, 2026 to June 23, 2026, page numbers changed from 59-60 to 59. Footnote placement moved earlier in text. No changes to monetary sanctions basis, temporary withhold authority, OON coverage requirements, or contact information.",
+    "areas": []
+  },
+  "notice/III|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Only the notice number changed from 26-015 to 26-023 and the date changed from April 1, 2026 to June 23, 2026 in the header/footer. All substantive content regarding Language Assistance Capabilities, provider-to-member ratios, productivity calculations (60% rate, 124,800 minutes, 74,880 productive minutes), and policy requirements remained identical.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Page number references in the table of contents were updated: section f. Mandatory Provider Types changed from page 48 to 47, section i. Provider Service Validation changed from page 51 to 50, section IV. Network Adequacy Monitoring changed from page 55 to 54, subsections a and b shifted from pages 55-56 to 54-55, and subsection d changed from page 57 to 56. No policy content changed.",
+    "areas": []
+  },
+  "notice/BACKGROUND-2|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Only the notice number changed from 26-015 to 26-023 and the date changed from April 1, 2026 to June 23, 2026 in the header/footer. All substantive background content regarding CMS Managed Care Rule, federal regulations (42 CFR Parts 438.68, 438.206, 438.207), WIC sections, plan types (MHPs, DMC-ODS, IBHPs, DMC-IBHDS), and BHIN 22-070 reference remained identical.",
+    "areas": []
+  },
+  "notice/POLICY-2|BHIN-26-015|BHIN-26-023": {
+    "level": "Minor",
+    "why": "Only changes are the notice number updated from 26-015 to 26-023 and the effective date changed from April 1, 2026 to June 23, 2026 in the header. All policy requirements, submission requirements, compliance standards, and documentation obligations remain identical.",
+    "areas": []
+  }
+}

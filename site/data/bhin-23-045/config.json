@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-045": "/files/bhin/BHIN-23-045-V.23.45.0-20230905.pdf"
+  },
+  "dates": {
+    "BHIN-23-045": "2023-09-05"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-045: California Ethical Treatment for Persons with Substance Use Disorder (S…",
+  "topic": "California Ethical Treatment for Persons with Substance Use Disorder (S…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-045",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-045",
+    "BHIN-23-045"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

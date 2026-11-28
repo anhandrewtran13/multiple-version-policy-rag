@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-064": "/files/bhin/BHIN-22-064-V.22.64.0-20221219.pdf",
+    "BHIN-23-025": "/files/bhin/BHIN-23-025-V.23.25.0-20230620.pdf"
+  },
+  "dates": {
+    "BHIN-22-064": "2022-12-19",
+    "BHIN-23-025": "2023-06-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-025: Medi-Cal Mobile Crisis Services Benefit Implementation Enclosure 1: Att…",
+  "topic": "Medi-Cal Mobile Crisis Services Benefit Implementation Enclosure 1: Att…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-23-025",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-064",
+    "BHIN-23-025"
+  ],
+  "quick": [
+    [
+      "BHIN-22-064",
+      "BHIN-23-025",
+      "BHIN-22-064 to BHIN-23-025"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

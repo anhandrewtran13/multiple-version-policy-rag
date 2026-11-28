@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-19-017": "/files/bhin/BHIN-19-017-V.19.17.0-20190320.pdf"
+  },
+  "dates": {
+    "BHIN-19-017": "2019-03-20"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-19-017: Mental Health Services Act (MHSA): Implementation of Welfare and Instit…",
+  "topic": "Mental Health Services Act (MHSA): Implementation of Welfare and Instit…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-19-017",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-19-017",
+    "BHIN-19-017"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

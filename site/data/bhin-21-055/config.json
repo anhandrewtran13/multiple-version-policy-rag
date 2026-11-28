@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-055": "/files/bhin/BHIN-21-055-V.21.55.0-20210908.pdf"
+  },
+  "dates": {
+    "BHIN-21-055": "2021-09-08"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-055: Family First Prevention Services Act Implementation in California",
+  "topic": "Family First Prevention Services Act Implementation in California",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-055",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-055",
+    "BHIN-21-055"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

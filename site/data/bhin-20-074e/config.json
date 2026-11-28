@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-074E": "/files/bhin/BHIN-20-074E-V.20.74.0-20210811.pdf"
+  },
+  "dates": {
+    "BHIN-20-074E": "2021-08-11"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-074E: Supersedes MHSUDS IN 19-013 . International Classification of Diseases,…",
+  "topic": "Supersedes MHSUDS IN 19-013 . International Classification of Diseases,…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-074e",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-074E",
+    "BHIN-20-074E"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

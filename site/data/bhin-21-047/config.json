@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-047": "/files/bhin/BHIN-21-047-V.21.47.0-20211006.pdf"
+  },
+  "dates": {
+    "BHIN-21-047": "2021-10-06"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-047: Superseded by BHIN 23-018 . Telehealth guidance for specialty mental he…",
+  "topic": "Superseded by BHIN 23-018 . Telehealth guidance for specialty mental he…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-047",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-047",
+    "BHIN-21-047"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

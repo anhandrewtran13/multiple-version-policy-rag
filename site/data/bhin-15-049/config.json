@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-15-049": "/files/bhin/BHIN-15-049-V.15.49.0-20151021.pdf"
+  },
+  "dates": {
+    "BHIN-15-049": "2015-10-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-15-049: Mental Health Services Act: Methodology For Distributions To Local Ment…",
+  "topic": "Mental Health Services Act: Methodology For Distributions To Local Ment…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-15-049",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-15-049",
+    "BHIN-15-049"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

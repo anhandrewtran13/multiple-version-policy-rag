@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-016": "/files/bhin/BHIN-22-016-V.22.16.0-20220415.pdf",
+    "BHIN-26-030": "/files/bhin/BHIN-26-030-V.26.30.0-20260819.pdf"
+  },
+  "dates": {
+    "BHIN-22-016": "2022-04-15",
+    "BHIN-26-030": "2026-08-19"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-030: Authorization of Outpatient Specialty Mental Health Services: Provides…",
+  "topic": "Authorization of Outpatient Specialty Mental Health Services: Provides…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-26-030",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-22-016",
+    "BHIN-26-030"
+  ],
+  "quick": [
+    [
+      "BHIN-22-016",
+      "BHIN-26-030",
+      "BHIN-22-016 to BHIN-26-030"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

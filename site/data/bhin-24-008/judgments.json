@@ -1,0 +1,27 @@
+{
+  "notice/BACKGROUND|BHIN-21-032|BHIN-24-008": {
+    "level": "Substantive",
+    "why": "Expanded scope from DMC/DMC-ODS billing to include CalAIM Justice-Involved initiative with 90-day prerelease services via FFS delivery system. Added justice-involved populations as eligible for prerelease services. Changed terminology from 'beneficiary' to 'member'. Added SMHS to covered services. Expanded County of Residence definition to include county where justice-involved individuals plan to reside upon release.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-21-032|BHIN-24-008": {
+    "level": "Substantive",
+    "why": "Added MHP and SMHS to County of Responsibility coverage. Created new exception for members being released from prison/jail/youth correctional facilities (beyond existing ICT exception). County of Residence now responsible for payment once ICT initiated for incarcerated individuals. Added specific prior authorization requirements: prohibited for SUD except residential in DMC-ODS counties; prohibited for SMHS except specified services (Intensive Home-Based, Day Treatment Intensive, etc.). Supersed",
+    "areas": []
+  },
+  "notice/QUESTIONS|BHIN-21-032|BHIN-24-008": {
+    "level": "Minor",
+    "why": "Section removed entirely. Contact information (CountySupport@dhcs.ca.gov) and signature block deleted. No policy impact, only administrative contact information removed.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-21-032|BHIN-24-008": {
+    "level": "Substantive",
+    "why": "Added new purpose clarifying which county MHP and DMC-ODS counties are responsible to pay claims for SUD treatment and/or SMHS provided to members who move to another county. This establishes a new policy scope regarding payment responsibility and population (members who move).",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-21-032|BHIN-24-008": {
+    "level": "Minor",
+    "why": "Added cross-references to BHIN 21-032 & BHIN 21-072. This is a documentation change adding reference citations without changing substantive policy requirements.",
+    "areas": []
+  }
+}

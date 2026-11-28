@@ -1,0 +1,32 @@
+{
+  "notice/PURPOSE|BHIN-22-056|BHIN-23-040": {
+    "level": "Minor",
+    "why": "Added the word 'Program' after 'Recovery Incentives Program,' creating 'Recovery Incentives Program, Program, which...' - appears to be a minor wording/formatting change with no policy impact.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-056|BHIN-23-040": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) Added specific federal waiver reference (Section 1115(a) Demonstration Waiver No. 11-W-00193/9); (2) Extended pilot end date from March 2024 to December 31, 2026; (3) Changed 'standards' to 'requirements' and 'must' to 'shall' for county obligations; (4) Clarified Recovery Incentives Program 'only covers CM for StimUD'; (5) Added language about potential expansion to additional DMC-ODS counties.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-056|BHIN-23-040": {
+    "level": "Minor",
+    "why": "Changed bullet point formatting from '•' symbols to '•' symbols in the beneficiary eligibility conditions list. No substantive policy changes to eligibility criteria, service structure, or requirements.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-040|BHIN-24-031": {
+    "level": "Minor",
+    "why": "Changed terminology from 'beneficiaries' to 'members' when referring to Medi-Cal recipients with stimulant use disorder (StimUD). No change to policy, eligibility, or program requirements—only consistent terminology update.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-040|BHIN-24-031": {
+    "level": "Substantive",
+    "why": "Changed pilot from select counties to expansion allowing any DMC-ODS county to provide CM services following completion and DHCS approval of an Implementation Plan. Changed 'will pilot' to 'piloted' (past tense). Added 'and expand' to pilot extension. Changed 'This Behavioral Health Information Notice (BHIN)' to 'This BHIN'. Added '(SUDs)' acronym after substance use disorders.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-040|BHIN-24-031": {
+    "level": "Substantive",
+    "why": "Added new subsection (a) 'Recovery Incentives Program Opt-In Process' requiring DMC-ODS counties to complete and submit Implementation Plan to DHCS for approval, with reference to webpage. Renumbered existing subsections from a/b to b/c. Changed 'beneficiaries' to 'members'. Modified therapeutic interventions list to add 'community reinforcement' and reordered examples.",
+    "areas": []
+  }
+}

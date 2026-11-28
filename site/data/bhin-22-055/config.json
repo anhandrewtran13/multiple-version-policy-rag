@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-055": "/files/bhin/BHIN-22-055-V.22.55.0-20221017.pdf"
+  },
+  "dates": {
+    "BHIN-22-055": "2022-10-17"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-055: Peer Services Funding Sources",
+  "topic": "Peer Services Funding Sources",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-055",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-055",
+    "BHIN-22-055"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

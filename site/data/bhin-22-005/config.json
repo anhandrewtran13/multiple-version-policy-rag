@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-056": "/files/bhin/BHIN-20-056-V.20.56.0-20201113.pdf",
+    "BHIN-22-005": "/files/bhin/BHIN-22-005-V.22.5.0-20220303.pdf"
+  },
+  "dates": {
+    "BHIN-20-056": "2020-11-13",
+    "BHIN-22-005": "2022-03-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-005: Recovery Services components that are reimbursable under the Drug Medi-…",
+  "topic": "Recovery Services components that are reimbursable under the Drug Medi-…",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-22-005",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-20-056",
+    "BHIN-22-005"
+  ],
+  "quick": [
+    [
+      "BHIN-20-056",
+      "BHIN-22-005",
+      "BHIN-20-056 to BHIN-22-005"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

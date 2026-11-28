@@ -1,0 +1,37 @@
+{
+  "notice/PURPOSE|BHIN-22-045|BHIN-25-023": {
+    "level": "Substantive",
+    "why": "Expanded scope to add new enforcement tiers for timely access violations. Changed from clarifying existing policy to providing notice of new enforcement tiers DHCS will use when determining whether to take enforcement action regarding timely access violations. Also changed 'DMC-ODS counties' to 'DMC-ODS Plans' and 'policy' to 'policies'.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-22-045|BHIN-25-023": {
+    "level": "Minor",
+    "why": "Removed reference to Title 42 USC Chapter 7 Subchapter 19 section 1396 et seq. This is a cross-reference change only, not a substantive policy change.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-22-045|BHIN-25-023": {
+    "level": "Substantive",
+    "why": "Reorganized and updated legal framework. Changed 'DMC-ODS counties' to 'DMC-ODS Plans' (population terminology change). Added that this BHIN reflects changes to the law made by Proposition 1 and supersedes BHIN 22-045 issued August 19, 2022. Removed detailed contact info (MS 2710, P.O. Box, phone, URL). Restructured legal authority discussion.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-22-045|BHIN-25-023": {
+    "level": "Substantive",
+    "why": "Major restructuring: added explicit requirement that BHPs ensure subcontractors comply with obligations; added definition of 'good cause' including specific examples (improper denial/delay, patient endangerment, network disruption, claims issues); added footnote explaining Proposition 1 (March 5, 2024 election) eliminated separate MHP appeals process effective January 1, 2025; reorganized enforcement actions with CAPs now listed as item 1.",
+    "areas": []
+  },
+  "notice/C|BHIN-22-045|BHIN-25-023": {
+    "level": "Substantive",
+    "why": "Significant content change: removed detailed specification that network adequacy violations include 'time or distance, timely access, and provider-to-beneficiary ratio requirements pursuant to standards and formulae set forth in federal or state law, regulation, state plan or contract, and posted in advance to DHCS' internet website.' Now simply states each violation 'constitutes a separate violation.' Footnote changed from 13 to 12.",
+    "areas": []
+  },
+  "notice/D|BHIN-22-045|BHIN-25-023": {
+    "level": "Substantive",
+    "why": "Massive content removal: eliminated items E-H (failure to submit timely/accurate network data, violation of laws, failure to meet CAP requirements, failure to meet quality benchmarks); removed entire monetary sanction structure ($25,000/$50,000/$100,000 for first/second/subsequent violations); removed 42 CFR 438.704 sanctions ($25,000 for failing to provide services/misrepresentation, $100,000 for discrimination); removed offset provisions.",
+    "areas": []
+  },
+  "notice/E|BHIN-22-045|BHIN-25-023": {
+    "level": "Substantive",
+    "why": "New section added detailing sanction collection process: DHCS collects by offsetting from specific accounts (Behavioral Health Subaccount, Mental Health Subaccount, Mental Health Equity Subaccount, Vehicle License Collection Account, Mental Health Account); maximum 25% offset per month; continues until full collection; sanctions redistributed to non-sanctioned counties. Also adds sections on temporary suspension/termination of personnel/subcontractors and contract termination procedures.",
+    "areas": []
+  }
+}

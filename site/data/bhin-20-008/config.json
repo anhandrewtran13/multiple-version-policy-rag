@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-008": "/files/bhin/BHIN-20-008-V.20.8.0-20200326.pdf"
+  },
+  "dates": {
+    "BHIN-20-008": "2020-03-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-008: Supersedes MHSUDS IN 18-008. County responsibility to pay for acute psy…",
+  "topic": "Supersedes MHSUDS IN 18-008. County responsibility to pay for acute psy…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-008",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-008",
+    "BHIN-20-008"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

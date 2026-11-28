@@ -1,0 +1,22 @@
+{
+  "notice/PURPOSE|BHIN-20-075|BHIN-22-035": {
+    "level": "Substantive",
+    "why": "Removed specific effective date of July 1, 2021, and reference to AB 1976, Chapter 140, Statutes of 2020. Removed statement that BHIN supersedes DMH No. 03-01. Changed from implementation notice tied to specific legislation to general program requirements notice.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-20-075|BHIN-22-035": {
+    "level": "Minor",
+    "why": "Added cross-reference to BHIN 20-75 and reformatted DMH Letter 03-01 reference. No change to underlying statutory authority (W&I Code Section 5345-5349.1) or policy requirements.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-20-075|BHIN-22-035": {
+    "level": "Substantive",
+    "why": "Replaced AB 1976 implementation details (July 1, 2021 effective date, opt-out provisions, county partnership requirements, implementation plan guidance, superior court judge as petitioner) with SB 507 (Eggman, Chapter 426, Statutes of 2021) provisions expanding AOT criteria to include preventing relapse/deterioration likely to result in grave disability/serious harm without requiring substantially deteriorating condition, adding eligible conservatees as qualified persons, and requiring mental he",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-20-075|BHIN-22-035": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) W&I Code Section reference corrected from 5349 to 5349(c) for voluntary program mandate; (2) Added W&I Code Section 5349(d) replacing 5349.1(a) regarding training/education with MOU requirement for collaborative counties; (3) Added new eligible population: 'eligible conservatees' (persons subject to pending conservatorship termination petitions); (4) Added requirement for examining mental health professional to determine capacity for informed consent on psychotr",
+    "areas": []
+  }
+}

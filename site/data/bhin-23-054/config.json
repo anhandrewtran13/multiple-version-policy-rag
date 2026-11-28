@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-23-054": "/files/bhin/BHIN-23-054-V.23.54.0-20231009.pdf"
+  },
+  "dates": {
+    "BHIN-23-054": "2023-10-09"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-23-054: Medications for Addiction Treatment (MAT) Services Requirements for Lic…",
+  "topic": "Medications for Addiction Treatment (MAT) Services Requirements for Lic…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-23-054",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-23-054",
+    "BHIN-23-054"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

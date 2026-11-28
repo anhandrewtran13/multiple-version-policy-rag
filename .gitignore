@@ -1,0 +1,23 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Chroma index generations (rebuild: uv run document-rag ingest --data-dir data/bhin)
+/index/
+
+# Downloaded source PDFs (rebuild: uv run python file_download.py)
+data/**/*.pdf
+data/bhin/cache/
+data/bhin/toc.html
+data/bhin/download.log
+
+# Quality-pass and probe output
+eval/results/

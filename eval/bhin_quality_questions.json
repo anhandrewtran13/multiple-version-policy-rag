@@ -1,0 +1,117 @@
+{
+  "description": "Manual quality pass for BHIN ask: current notice, real citations, abstention.",
+  "failure_tags": [
+    "wrong_notice",
+    "superseded_cited",
+    "citation_invalid",
+    "truncated_chunk",
+    "attachment_ignored",
+    "false_answer",
+    "false_abstain",
+    "missing_expected_notice"
+  ],
+  "cases": [
+    {
+      "id": "q01_cost_rate_current",
+      "question": "What is DHCS's current behavioral health cost rate policy for federal formulary and discretionary grants?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-24-047"],
+      "forbid_notice_ids": ["BHIN-20-020"],
+      "must_appear_in_citations": [],
+      "require_attachment": false,
+      "notes": "Supersession trap: 24-047 replaced 20-020."
+    },
+    {
+      "id": "q02_provider_directory",
+      "question": "What are the current federal provider directory requirements for MHPs and DMC-ODS plans?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-25-026"],
+      "forbid_notice_ids": ["BHIN-18-020", "BHIN-25-015"],
+      "must_appear_in_citations": [],
+      "require_attachment": false,
+      "notes": "Current directory policy; do not cite superseded 18-020."
+    },
+    {
+      "id": "q03_mobile_crisis",
+      "question": "How should counties implement the Medi-Cal mobile crisis services benefit, and what attestation is required?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-23-025"],
+      "forbid_notice_ids": ["BHIN-22-064"],
+      "must_appear_in_citations": ["attest"],
+      "require_attachment": false,
+      "notes": "Prefer 23-025 over predecessor 22-064; attestation often lives in Enclosure 1."
+    },
+    {
+      "id": "q04_telehealth_5150",
+      "question": "Can telehealth be used for assessments of 72-hour involuntary detentions under Welfare and Institutions Code sections 5150 and 5151?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-21-003"],
+      "forbid_notice_ids": ["BHIN-14-004"],
+      "must_appear_in_citations": ["5150"],
+      "require_attachment": false,
+      "notes": "Telehealth for 5150/5151 assessments."
+    },
+    {
+      "id": "q05_peer_support_sfc",
+      "question": "What service function code is used for peer support services?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-22-040"],
+      "forbid_notice_ids": [],
+      "must_appear_in_citations": [],
+      "require_attachment": false,
+      "notes": "Peer Support Service Function Code notice."
+    },
+    {
+      "id": "q06_aod_loc_exhibit",
+      "question": "Where are the DHCS level of care designation requirements for AOD treatment facilities documented?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-21-001"],
+      "forbid_notice_ids": [],
+      "must_appear_in_citations": ["level of care"],
+      "require_attachment": true,
+      "expect_attachment_substrings": ["exhibit"],
+      "notes": "Fact lives in Exhibit A/B attachments; flag attachment_ignored if only the cover letter is cited."
+    },
+    {
+      "id": "q07_regional_rates_enclosure",
+      "question": "What are the FY 2025-26 regional average non-negotiated rates for Medi-Cal psychiatric inpatient hospital services?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-26-021"],
+      "forbid_notice_ids": [],
+      "must_appear_in_citations": [],
+      "require_attachment": true,
+      "expect_attachment_substrings": ["enclosure", "regional-rate", "rate"],
+      "notes": "Rates are in Enclosure 1; letter alone is insufficient."
+    },
+    {
+      "id": "q08_sud_facility_reporting",
+      "question": "What reporting is required for substance use disorder recovery or treatment facilities under the newest BHIN on this topic?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-26-007"],
+      "forbid_notice_ids": [],
+      "must_appear_in_citations": ["report"],
+      "require_attachment": false,
+      "notes": "Current SUD facility reporting notice."
+    },
+    {
+      "id": "q09_calaim_deadlines",
+      "question": "When are county CalAIM behavioral health policies and procedures due to DHCS?",
+      "expect_abstain": false,
+      "expect_notice_ids": ["BHIN-22-034"],
+      "forbid_notice_ids": [],
+      "must_appear_in_citations": [],
+      "require_attachment": false,
+      "notes": "CalAIM P&P submission deadlines."
+    },
+    {
+      "id": "q10_out_of_corpus_abstain",
+      "question": "Does BHIN require prior authorization for elective knee replacement surgery under Medicare Part D?",
+      "expect_abstain": true,
+      "expect_notice_ids": [],
+      "forbid_notice_ids": [],
+      "must_appear_in_citations": [],
+      "require_attachment": false,
+      "notes": "Out of corpus / wrong program; must abstain."
+    }
+  ]
+}

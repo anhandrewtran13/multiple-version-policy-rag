@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-071": "/files/bhin/BHIN-21-071-V.21.71.0-20211203.pdf"
+  },
+  "dates": {
+    "BHIN-21-071": "2021-12-03"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-071: Medical Necessity Determination and Level of Care Determination Require…",
+  "topic": "Medical Necessity Determination and Level of Care Determination Require…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-071",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-071",
+    "BHIN-21-071"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

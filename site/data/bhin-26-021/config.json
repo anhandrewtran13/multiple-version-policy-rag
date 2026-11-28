@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-26-021": "/files/bhin/BHIN-26-021-V.26.21.0-20260521.pdf"
+  },
+  "dates": {
+    "BHIN-26-021": "2026-05-21"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-26-021: This notice provides the FY 2025-26 annual regional rate information fo…",
+  "topic": "This notice provides the FY 2025-26 annual regional rate information fo…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-26-021",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-26-021",
+    "BHIN-26-021"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

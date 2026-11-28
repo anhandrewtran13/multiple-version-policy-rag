@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-062E": "/files/bhin/BHIN-20-062E-V.20.62.0-20210127.pdf"
+  },
+  "dates": {
+    "BHIN-20-062E": "2021-01-27"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-062E: Timely Access Submission Requirements for Mental Health Plans",
+  "topic": "Timely Access Submission Requirements for Mental Health Plans",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-062e",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-062E",
+    "BHIN-20-062E"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

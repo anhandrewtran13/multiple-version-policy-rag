@@ -1,0 +1,97 @@
+{
+  "notice/PURPOSE|BHIN-25-017|BHIN-26-004": {
+    "level": "Substantive",
+    "why": "Effective date of the fee increase changed from July 1, 2025 to July 1, 2026 - a one-year delay in when the licensing and certification fee increase for residential and outpatient SUD facilities commences.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-25-017|BHIN-26-004": {
+    "level": "Minor",
+    "why": "Only notice number changed from 25-017 to 26-004 and date changed from April 25, 2025 to February 9, 2026. No policy or requirement changes, just header/administrative updates.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-25-017|BHIN-26-004": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) Current fees effective date changed from July 1, 2024 for FY 2024-25 to July 1, 2025 for FY 2025-26; (2) New fee increase effective date changed from July 1, 2025 to July 1, 2026; (3) Fee increase percentage reduced from twenty percent (20%) to fifteen percent (15%).",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-25-017|BHIN-26-004": {
+    "level": "Substantive",
+    "why": "Effective date changed from July 1, 2025 to July 1, 2026. All fee amounts increased for FY 2026-27: Initial Residential Licensure from $5,270 to $6,061; per bed fees from $560 to $644; Adolescent Waiver from $2,604 to $2,995; Dependent Children from $1,822 to $2,095; Supplemental Application from $1,787 to $2,055; Facility Address Update from $1,742 to $2,003; Initial Outpatient Certification from $5,064 to $5,824; Biennial Outpatient Certification from $6,564 to $7,549.",
+    "areas": []
+  },
+  "notice/body|BHIN-14-022|BHIN-23-053": {
+    "level": "Substantive",
+    "why": "Entire body section removed. Original BHIN-14-022 detailed a 10% fee increase effective December 1, 2014, authorized by SB 857 (Chapter 31, 2014), explained rationale for fee adjustment (insufficient revenue due to increased complaints/administrative actions), and described licensing/certification activities funded by fees.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-14-022|BHIN-23-053": {
+    "level": "Substantive",
+    "why": "Added new purpose statement specifying fee increase for residential and outpatient SUD facilities commencing July 1, 2023. This represents a new effective date (July 1, 2023 vs. December 1, 2014 in removed body) and clarifies scope to SUD facilities specifically.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-14-022|BHIN-23-053": {
+    "level": "Minor",
+    "why": "Added reference section citing Health and Safety Code Section 11833.02, Senate Bill 104 (2023 Legislative Session), and Title 9 CCR Division 4, Chapter 5.5. Updates statutory authority from SB 857 (2014) to SB 104 (2023) to align with new effective date.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-14-022|BHIN-23-053": {
+    "level": "Substantive",
+    "why": "Added new section establishing authority under HSC 11833.02 to collect licensing/certification fees for SUD facilities. Senate Bill 104 amended Budget Act of 2023, directing DHCS to increase fees by up to 20% each fiscal year through FY 2026-27 for cumulative 75% increase. Effective date July 1, 2023, fees increased by 20%. Defines scope of activities funded by fees.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-14-022|BHIN-23-053": {
+    "level": "Substantive",
+    "why": "Added new section with effective date July 1, 2023, implementing 20% fee increases across all SUD facility licensing/certification categories. Examples: Initial Residential Licensure Application Fee increased from $3,050 to $3,660; Initial Biennial Residential Licensure Fee from $324 to $389 per bed; Initial Outpatient Certification from $2,931 to $3,517. All fee amounts changed.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-053|BHIN-23-066": {
+    "level": "Substantive",
+    "why": "Effective date changed from July 1, 2023 to October 16, 2023. Added new authority: SB 137 authorized DHCS to increase fees up to 5% annually once the 75% increase has been met. Notice number changed from 23-053 (October 9, 2023) to 23-066 (November 20, 2023). Formatting change: '20%' and '75 %' spacing.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-053|BHIN-23-066": {
+    "level": "Substantive",
+    "why": "Effective date changed from July 1, 2023 to October 16, 2023. All fee amounts remain identical (e.g., Initial Residential Licensure Application Fee $3,050 to $3,660, per bed fees $324 to $389, etc.). Notice number changed from 23-053 (October 9, 2023) to 23-066 (November 20, 2023).",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-23-066|BHIN-24-022": {
+    "level": "Substantive",
+    "why": "Effective date changed from July 1, 2023 to July 1, 2024. This is a one-year shift in when the fee increase commences, directly affecting when facilities must pay the increased licensing and certification fees.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-23-066|BHIN-24-022": {
+    "level": "Minor",
+    "why": "No change detected between before and after text. Both versions reference the same Health and Safety Code Section 11833.02, Senate Bill 104 (2023 Leg. Session), and Title 9, California Code of Regulations, Division 4, Chapter 5.5.",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-23-066|BHIN-24-022": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: (1) Current fees now in effect since FY 2023-24 (was FY 2014-15); (2) Effective date changed from October 16, 2023 to July 1, 2024; (3) Added new requirement that DHCS will issue separate BHIN detailing hardship fee waiver process and eligibility by July 1, 2024 per HSC 11833.02(g); (4) Removed reference to SB 137 authorizing 5% annual increases after 75% increase met.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-23-066|BHIN-24-022": {
+    "level": "Substantive",
+    "why": "Effective date changed from October 16, 2023 to July 1, 2024. All fee amounts increased substantially (e.g., Initial Residential Licensure Application Fee from $3,660 to $4,392; Initial Biennial Residential Licensure Fee from $389 to $467 per bed; Initial Outpatient Certification Application Fee from $3,517 to $4,220; Initial Biennial Outpatient Certification Fee from $4,558 to $5,470). Column headers changed from FEE/NEW FEE to FY 2023-24 FEE/FY 2024-25 FEE.",
+    "areas": []
+  },
+  "notice/PURPOSE|BHIN-24-022|BHIN-25-017": {
+    "level": "Substantive",
+    "why": "Effective date changed from July 1, 2024 to July 1, 2025. This is a substantive change because it alters when the licensing and certification fee increase for residential and outpatient SUD facilities takes effect, impacting the deadline for compliance.",
+    "areas": []
+  },
+  "notice/REFERENCE|BHIN-24-022|BHIN-25-017": {
+    "level": "Minor",
+    "why": "Added header information including agency details, contact information, notice number (25-017), and date (April 25, 2025). These are formatting and document metadata changes that do not alter the substantive legal references (HSC 11833.02, SB 104, Title 9 CCR).",
+    "areas": []
+  },
+  "notice/BACKGROUND|BHIN-24-022|BHIN-25-017": {
+    "level": "Substantive",
+    "why": "Multiple substantive changes: 1) Effective date changed from July 1, 2024 to July 1, 2025 for the 20% fee increase; 2) Current fees now stated as effective since July 1, 2024 for FY 2024-25 (vs. FY 2023-24); 3) Removed entire paragraph about HSC 11833.02(g) hardship fee waiver process and separate BHIN by July 1, 2024. These affect deadlines and requirements.",
+    "areas": []
+  },
+  "notice/POLICY|BHIN-24-022|BHIN-25-017": {
+    "level": "Substantive",
+    "why": "Effective date changed from July 1, 2024 to July 1, 2025. Multiple fee amounts increased: Initial Residential Licensure Application Fee $4,392→$5,270; Initial Biennial Residential Licensure Fee $467→$560 per bed; Biennial Residential Licensure Extension Fee $467→$560 per bed; Adolescent Waiver Application Fee $2,170→$2,604; Dependent Children Application Fee $1,518→$1,822; Supplemental Application Fee $1,489→$1,787; Facility Address Update $1,452→$1,742; Initial Outpatient Certification Applicat",
+    "areas": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-069": "/files/bhin/BHIN-20-069-V.20.69.0-20201211.pdf",
+    "BHIN-24-033": "/files/bhin/BHIN-24-033-V.24.33.0-20240830.pdf"
+  },
+  "dates": {
+    "BHIN-20-069": "2020-12-11",
+    "BHIN-24-033": "2024-08-30"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-033: Mental Health Professional Licensure Waiver",
+  "topic": "Mental Health Professional Licensure Waiver",
+  "issued": "Issued",
+  "chainLabel": "Supersession chain",
+  "fileStem": "bhin-24-033",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Pairings follow DHCS supersession chains.",
+  "judgedLabel": "AI draft · needs review",
+  "defaultPair": [
+    "BHIN-20-069",
+    "BHIN-24-033"
+  ],
+  "quick": [
+    [
+      "BHIN-20-069",
+      "BHIN-24-033",
+      "BHIN-20-069 to BHIN-24-033"
+    ]
+  ],
+  "front": [],
+  "status": "current"
+}

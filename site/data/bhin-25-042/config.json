@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-25-042": "/files/bhin/BHIN-25-042-V.25.42.0-20251126.pdf"
+  },
+  "dates": {
+    "BHIN-25-042": "2025-11-26"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-25-042: effective February 1, 2026. 2026 Integrated Behavioral Health Member Ha…",
+  "topic": "effective February 1, 2026. 2026 Integrated Behavioral Health Member Ha…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-25-042",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-25-042",
+    "BHIN-25-042"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

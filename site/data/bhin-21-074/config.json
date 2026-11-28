@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-074": "/files/bhin/BHIN-21-074-V.21.74.0-20211210.pdf"
+  },
+  "dates": {
+    "BHIN-21-074": "2021-12-10"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-074: CalAIM Behavioral Health Quality Improvement Program (BHQIP) Enclosure…",
+  "topic": "CalAIM Behavioral Health Quality Improvement Program (BHQIP) Enclosure…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-074",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-074",
+    "BHIN-21-074"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

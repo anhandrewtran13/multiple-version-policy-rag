@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-21-031": "/files/bhin/BHIN-21-031-V.21.31.0-20210629.pdf"
+  },
+  "dates": {
+    "BHIN-21-031": "2021-06-29"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-21-031: Social Rehabilitation Programs Notification of Change in Program Direct…",
+  "topic": "Social Rehabilitation Programs Notification of Change in Program Direct…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-21-031",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-21-031",
+    "BHIN-21-031"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-054": "/files/bhin/BHIN-20-054-V.20.54.0-20200923.pdf"
+  },
+  "dates": {
+    "BHIN-20-054": "2020-09-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-054: Revised Medication Assisted Treatment Reimbursement Rates for Fiscal Ye…",
+  "topic": "Revised Medication Assisted Treatment Reimbursement Rates for Fiscal Ye…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-054",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-054",
+    "BHIN-20-054"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

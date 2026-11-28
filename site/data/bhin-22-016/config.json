@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-22-016": "/files/bhin/BHIN-22-016-V.22.16.0-20220415.pdf"
+  },
+  "dates": {
+    "BHIN-22-016": "2022-04-15"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-22-016: Superseded by BHIN 26-030 . Authorization of Outpatient Specialty Menta…",
+  "topic": "Superseded by BHIN 26-030 . Authorization of Outpatient Specialty Menta…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-22-016",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-22-016",
+    "BHIN-22-016"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "superseded"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-24-029": "/files/bhin/BHIN-24-029-V.24.29.0-20240802.pdf"
+  },
+  "dates": {
+    "BHIN-24-029": "2024-08-02"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-24-029: Prudent Reserve Funding Levels Enclosure 1: FY 23-24 PR Maximum",
+  "topic": "Prudent Reserve Funding Levels Enclosure 1: FY 23-24 PR Maximum",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-24-029",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-24-029",
+    "BHIN-24-029"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

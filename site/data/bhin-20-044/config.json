@@ -1,0 +1,27 @@
+{
+  "kind": "pdf",
+  "strip": "^BHIN-",
+  "prefix": "BHIN-",
+  "noun": "notice",
+  "pdf": {
+    "BHIN-20-044": "/files/bhin/BHIN-20-044-V.20.44.0-20200723.pdf"
+  },
+  "dates": {
+    "BHIN-20-044": "2020-07-23"
+  },
+  "srcName": "PDF",
+  "docTitle": "BHIN-20-044: Mental Health Services Act (MHSA) Revenue and Expenditure Report for Fi…",
+  "topic": "Mental Health Services Act (MHSA) Revenue and Expenditure Report for Fi…",
+  "issued": "Issued",
+  "chainLabel": "Notice",
+  "fileStem": "bhin-20-044",
+  "sourceNote": "Text extracted from BHIN PDFs in data/bhin using PURPOSE / BACKGROUND / POLICY headings. Single-notice edition (no supersession pair on file).",
+  "judgedLabel": "none yet",
+  "defaultPair": [
+    "BHIN-20-044",
+    "BHIN-20-044"
+  ],
+  "quick": [],
+  "front": [],
+  "status": "current"
+}

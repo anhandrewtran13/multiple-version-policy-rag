@@ -7,10 +7,13 @@ from dotenv import load_dotenv
 
 load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
-CHAT_MODEL = "claude-opus-5-5"
+# Deployments point these elsewhere: Ollama in a sidecar rather than on
+# localhost, or a different model. EMBED_MODEL is recorded in the index
+# manifest, so changing it without re-ingesting fails the check in Index().
+CHAT_MODEL = os.environ.get("CHAT_MODEL", "claude-opus-5-5").strip()
 HF_CHAT_MODEL = os.environ.get("HF_CHAT_MODEL", "Qwen/Qwen2.5-3B-Instruct").strip()
-EMBED_MODEL = "embeddinggemma:300m"
-OLLAMA_HOST = "http://localhost:11434"
+EMBED_MODEL = os.environ.get("EMBED_MODEL", "embeddinggemma:300m").strip()
+OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://localhost:11434").strip()
 # EmbeddingGemma's context is about 2K tokens. Stay under a 1,900-byte input.
 EMBED_INPUT_BYTES = 1900
 CHUNK_BYTES = 1400

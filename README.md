@@ -27,7 +27,9 @@ The Change Tracker lists **every primary BHIN PDF** under `data/bhin/`: multi-ed
 - [Ollama](https://ollama.com/), for the local embedding model
 - An Anthropic API key, unless you generate text with a local Hugging Face model
 
-Embeddings always run locally (`embeddinggemma:300m` through Ollama). Answers use Claude Opus 5.5 by default (`CHAT_MODEL` in `src/document_rag/config.py`).
+Embeddings always run locally (`embeddinggemma:300m` through Ollama). Answers use Claude Opus 5.5 by default.
+
+`CHAT_MODEL`, `EMBED_MODEL` and `OLLAMA_HOST` override the defaults, so a deployment can point at Ollama in a sidecar or a different model. The chat model is not a request field: every ask spends the server's own API key. Changing `EMBED_MODEL` without re-ingesting fails the index check.
 
 ## Setup
 
@@ -76,6 +78,8 @@ uv run document-rag-site
 ```
 
 Open http://127.0.0.1:8765 (`HOST`, `PORT`, `INDEX_DIR`, `SITE_DIR`, `BHIN_FILES_DIR`, `RELOAD=1` override).
+
+`/files/bhin/` serves the notice PDFs only; the rest of `data/bhin` (catalog, logs, cached page text) is not exposed.
 
 PDFs for tracker links are served from `data/bhin` at `/files/bhin/...`.
 

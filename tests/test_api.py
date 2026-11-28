@@ -100,7 +100,7 @@ def test_search_returns_sources(client, monkeypatch):
             ]
 
     monkeypatch.setattr(api, "Retriever", FakeRetriever)
-    monkeypatch.setattr(api, "_chat_models", lambda provider, model: object())
+    monkeypatch.setattr(api, "_chat_models", lambda provider: object())
 
     response = test_client.post(
         "/v1/search",
@@ -140,7 +140,7 @@ def test_ask_returns_answer(client, monkeypatch):
         }
 
     monkeypatch.setattr(api, "ask", fake_ask)
-    monkeypatch.setattr(api, "_chat_models", lambda provider, model: object())
+    monkeypatch.setattr(api, "_chat_models", lambda provider: object())
 
     response = test_client.post(
         "/v1/ask", json={"question": "What is the current fee increase?"}
@@ -155,7 +155,7 @@ def test_ask_returns_answer(client, monkeypatch):
 def test_ask_maps_rag_error(client, monkeypatch):
     test_client, _ = client
     monkeypatch.setattr(api, "resolve_files", lambda db, files: None)
-    monkeypatch.setattr(api, "_chat_models", lambda provider, model: object())
+    monkeypatch.setattr(api, "_chat_models", lambda provider: object())
 
     def boom(*args, **kwargs):
         raise RagError("No indexed text matches the selected files.")
@@ -203,7 +203,7 @@ def test_api_ask_routes_to_index(client, monkeypatch):
         }
 
     monkeypatch.setattr(api, "ask", fake_ask)
-    monkeypatch.setattr(api, "_chat_models", lambda provider, model: object())
+    monkeypatch.setattr(api, "_chat_models", lambda provider: object())
 
     response = test_client.post(
         "/api/ask",
@@ -246,7 +246,7 @@ def test_api_ask_routes_to_tracker(client, monkeypatch):
         }
 
     monkeypatch.setattr(api, "ask_document", fake_ask_document)
-    monkeypatch.setattr(api, "_chat_models", lambda provider, model: object())
+    monkeypatch.setattr(api, "_chat_models", lambda provider: object())
 
     response = test_client.post(
         "/api/ask",
@@ -260,6 +260,66 @@ def test_api_ask_routes_to_tracker(client, monkeypatch):
     body = response.json()
     assert body["corpus"] == "tracker"
     assert body["sources"][0]["href"].startswith("#bhin-26-023")
+
+
+def test_bhin_files_serves_notices_but_nothing_else(tmp_path, monkeypatch):
+    """The data directory also holds the scraper's catalog, logs and cache."""
+    files = tmp_path / "bhin"
+    (files / "cache").mkdir(parents=True)
+    (files / "BHIN-26-004-V.26.4.0-20260209.pdf").write_bytes(b"%PDF-1.7\n")
+    (files / "download.log").write_text("fetched ...", encoding="utf-8")
+    (files / "catalog.json").write_text("{}", encoding="utf-8")
+    (files / "cache" / "page1.txt").write_text("cached", encoding="utf-8")
+    (tmp_path / "secret.txt").write_text("not for serving", encoding="utf-8")
+    monkeypatch.setattr(api, "_bhin_files_dir", lambda: files)
+
+    with TestClient(api.create_app()) as client:
+        ok = client.get("/files/bhin/BHIN-26-004-V.26.4.0-20260209.pdf")
+        assert ok.status_code == 200
+        assert ok.headers["content-type"] == "application/pdf"
+        for blocked in [
+            "download.log",
+            "catalog.json",
+            "cache/page1.txt",
+            "../secret.txt",
+            "../../etc/hosts",
+        ]:
+            assert client.get(f"/files/bhin/{blocked}").status_code == 404, blocked
+
+
+def test_the_caller_cannot_choose_the_model(client, monkeypatch):
+    """Every ask spends the server's own API key, so the model is not a request field."""
+    seen = {}
+
+    def fake_chat_models(provider=None):
+        seen["provider"] = provider
+        return SimpleNamespace(chat_model="configured-model", provider="anthropic")
+
+    monkeypatch.setattr(api, "_chat_models", fake_chat_models)
+    def fake_ask_document(data_dir, models, question, **kwargs):
+        return {
+            "answer": "ok",
+            "supported": True,
+            "sources": [],
+            "chat_model": models.chat_model,
+        }
+
+    monkeypatch.setattr(api, "ask_document", fake_ask_document)
+    test_client, _ = client
+    response = test_client.post(
+        "/api/ask",
+        json={
+            "question": "What is the fee?",
+            "document_id": "bhin-26-023",
+            "corpus": "tracker",
+            "model": "some-expensive-model",
+        },
+    )
+    assert response.status_code == 200
+    assert response.json()["chat_model"] == "configured-model"
+    # The field is gone from the schema, so a caller that sends one is ignored.
+    assert "model" not in api.SiteAskRequest.model_fields
+    assert "model" not in api.AskRequest.model_fields
 
 
 def test_resolve_corpus_auto():

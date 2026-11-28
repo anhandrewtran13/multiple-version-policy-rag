@@ -64,14 +64,15 @@ def _public_source(source: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def _chat_models(provider: ProviderName | None, model: str | None) -> ApiModels:
+def _chat_models(provider: ProviderName | None) -> ApiModels:
+    """The configured model for a provider.
+
+    The model is deliberately not a request field: every ask spends tokens on
+    the server's own API key, so the caller picks the provider, not what it
+    costs. Set CHAT_MODEL or HF_CHAT_MODEL to change it.
+    """
     provider = provider or configured_provider()  # type: ignore[assignment]
-    if model:
-        chat_model = model
-    elif provider == "huggingface":
-        chat_model = HF_CHAT_MODEL
-    else:
-        chat_model = CHAT_MODEL
+    chat_model = HF_CHAT_MODEL if provider == "huggingface" else CHAT_MODEL
     return ApiModels(chat_model, provider=provider)
 
 
@@ -125,7 +126,6 @@ class AskRequest(BaseModel):
     question: str = Field(..., min_length=1)
     files: list[str] = Field(default_factory=list)
     provider: ProviderName | None = None
-    model: str | None = None
 
     @field_validator("question")
     @classmethod
@@ -142,7 +142,6 @@ class SiteAskRequest(BaseModel):
     question: str = Field(..., min_length=1)
     document_id: str | None = None
     provider: ProviderName | None = None
-    model: str | None = None
     corpus: CorpusName = "auto"
     files: list[str] = Field(default_factory=list)
 
@@ -240,7 +239,7 @@ def create_app() -> FastAPI:
     def search_endpoint(body: SearchRequest, index: Index = Depends(get_index)):
         started = time.perf_counter()
         try:
-            models = _chat_models(body.provider, None)
+            models = _chat_models(body.provider)
             file_ids, where = scope_for_question(
                 body.question, resolve_files(index.db, body.files)
             )
@@ -261,7 +260,7 @@ def create_app() -> FastAPI:
     def ask_endpoint(body: AskRequest, index: Index = Depends(get_index)):
         started = time.perf_counter()
         try:
-            models = _chat_models(body.provider, body.model)
+            models = _chat_models(body.provider)
             result = ask(
                 index,
                 models,
@@ -299,7 +298,7 @@ def create_app() -> FastAPI:
         corpus = resolve_corpus(
             body.corpus, body.document_id, site_data, question=body.question
         )
-        models = _chat_models(body.provider, body.model)
+        models = _chat_models(body.provider)
         try:
             if corpus == "tracker":
                 result = ask_document(
@@ -347,12 +346,20 @@ def create_app() -> FastAPI:
 
     bhin_files = _bhin_files_dir()
     if bhin_files.is_dir():
+        bhin_root = bhin_files.resolve()
+
         # Before the site catch-all so /files/bhin/<pdf> resolves to data/bhin.
-        app.mount(
-            "/files/bhin",
-            StaticFiles(directory=bhin_files),
-            name="bhin-files",
-        )
+        # A route rather than StaticFiles: the data directory also holds the
+        # scraper's catalog, logs and cached page text, and only the notices
+        # themselves are meant to be served.
+        @app.get("/files/bhin/{filename:path}")
+        def bhin_file(filename: str):
+            if not filename.lower().endswith(".pdf"):
+                raise HTTPException(status_code=404, detail="Not found")
+            path = (bhin_root / filename).resolve()
+            if path.parent != bhin_root or not path.is_file():
+                raise HTTPException(status_code=404, detail="Not found")
+            return FileResponse(path, media_type="application/pdf")
 
     site_dir = _site_dir()
     if site_dir.is_dir():

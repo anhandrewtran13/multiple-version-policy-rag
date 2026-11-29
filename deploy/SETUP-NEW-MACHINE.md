@@ -16,11 +16,14 @@ than steps:
 key in *your* `.env`. Billing follows the key, not the asker, so use
 your own and expect your own bill. Do not reuse a colleague's.
 
-**A domain on Cloudflare.** The tunnel publishes a hostname under a
-domain already in your Cloudflare account. No domain, no tunnel. If you
-do not have one and do not want one, skip to "Serve it on your network
-instead" at the end -- for colleagues who share a network that is the
-simpler answer anyway.
+**How you will publish it.** Three routes, and the choice decides steps
+8 and 9. A **named tunnel with Access** gives one permanent hostname
+under your own domain and real per-person sign-in, and needs a domain
+already in your Cloudflare account. A **quick tunnel** needs no account
+and no domain, works from anywhere over HTTPS, but hands out a new
+random hostname every time it restarts and leaves the shared password as
+the only gate. Or skip Cloudflare and **serve it on your network**, if
+everyone who needs it is on one. Steps 1-7 are the same either way.
 
 ## 1. Install the tools
 
@@ -155,9 +158,21 @@ When the hostname serves the app, make it permanent:
 
     sudo cloudflared service install
 
-Do not use a quick tunnel (`cloudflared tunnel --url`) as a shortcut.
-The random `trycloudflare.com` address it gives you cannot be put behind
-Access, so it would publish the app to anyone who guesses the URL.
+### No domain: the quick tunnel instead
+
+    ./deploy/install-quick-tunnel.sh
+
+That installs `cloudflared` as a launch agent, waits for Cloudflare to
+assign a random `trycloudflare.com` hostname, and prints it. Read it
+again later with `./deploy/tunnel-url.sh`, because it changes every time
+the tunnel restarts.
+
+Know what you give up: such a hostname cannot be put behind Access, so
+step 9 does not apply and the shared password from step 5 is the only
+thing standing between the public internet and your API key. The script
+refuses to install without one. Cloudflare also offers no uptime
+guarantee on account-less tunnels. Fine for a demo or a few days of
+review; the named tunnel above is what to use if it is staying up.
 
 ## 9. Lock it down before sharing the link
 

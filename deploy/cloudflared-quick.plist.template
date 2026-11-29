@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.bhin-tunnel</string>
+
+  <!-- A quick tunnel: no Cloudflare account, no domain, and a fresh
+       random trycloudflare.com hostname every time it starts. The app's
+       shared password is the only thing guarding it, so SITE_PASSWORD
+       must be set before this runs. Autoupdate is off so cloudflared does
+       not restart itself mid-session; brew upgrades it instead. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>__CLOUDFLARED__</string>
+    <string>tunnel</string>
+    <string>--no-autoupdate</string>
+    <string>--url</string>
+    <string>http://127.0.0.1:__PORT__</string>
+  </array>
+
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <!-- Without this a tunnel that cannot reach Cloudflare respawns in a
+       tight loop and fills the log. -->
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+
+  <key>StandardOutPath</key>
+  <string>__PROJECT_DIR__/deploy/logs/tunnel.log</string>
+  <key>StandardErrorPath</key>
+  <string>__PROJECT_DIR__/deploy/logs/tunnel.log</string>
+</dict>
+</plist>

@@ -1,11 +1,20 @@
 # Running the tracker for internal users
 
 The app serves the Change Tracker, Ask, and the notice PDFs from one
-FastAPI process on port 8765. Two ways to reach it from another machine:
-bind it to the local network behind a shared password (section 4), or
-keep it on localhost and publish it through a Cloudflare tunnel with
-Access in front (section 4b). This machine uses the first. Neither
-forwards a port on the router.
+FastAPI process on port 8765. Three ways to reach it from another
+machine:
+
+- **Local network** (section 4): bind it to the LAN behind the shared
+  password. Same-network only, plain HTTP.
+- **Cloudflare quick tunnel** (section 4b): keep it on localhost and
+  publish it at a random `trycloudflare.com` hostname over HTTPS.
+  Reachable from anywhere; no Cloudflare account and no domain needed;
+  the shared password is the only gate. **This machine uses this one.**
+- **Cloudflare named tunnel with Access** (section 4c): the same, but at
+  a hostname under your own domain with per-person sign-in in front.
+  Needs a domain on Cloudflare.
+
+None of them forwards a port on the router.
 
 Embeddings stay on this machine through Ollama, so the Chroma index keeps
 working unchanged. Answers call the Anthropic API with the key in `.env`.
@@ -54,9 +63,9 @@ Check it:
 
 ## 4. Serve it on the local network
 
-This is the route taken here: no domain, no tunnel, no Cloudflare
-account. Install the agent with `HOST` set, which binds the app to
-every interface instead of localhost:
+For colleagues who share this network, and nothing else to set up.
+Install the agent with `HOST` set, which binds the app to every
+interface instead of localhost:
 
     HOST=0.0.0.0 ./deploy/install-launch-agent.sh
 
@@ -103,25 +112,88 @@ happens to be up, which can carry it well beyond the room. To bind just
 the one interface, pass that address instead -- `HOST=192.168.x.y`, from
 `ipconfig` -- which needs the address to be static.
 
-## 4b. Or publish it with Cloudflare
+## 4b. Publish it with a Cloudflare quick tunnel
 
-Only needed if people must reach the app from outside the network: from
-home, or on a phone over cellular. Unlike the LAN route this one
-authenticates, through Cloudflare Access.
+This is the route in use here. People reach the app from anywhere --
+home, a phone on cellular -- at an HTTPS hostname Cloudflare hands out,
+with no account, no domain and nothing opened on the router.
+`cloudflared` runs on this machine and dials out to Cloudflare, which
+proxies requests back down that connection to the app on localhost.
+
+    brew install cloudflared
+    ./deploy/set-password.sh          # if SITE_PASSWORD is not set yet
+    ./deploy/install-launch-agent.sh  # no HOST: localhost only
+    ./deploy/install-quick-tunnel.sh
+
+The last script installs `cloudflared` as a second launch agent
+(`local.bhin-tunnel`), waits for Cloudflare to assign a hostname, and
+prints it. It refuses to install without `SITE_PASSWORD`, because a
+quick tunnel is the public internet: the password is the only thing
+between a stranger and the Anthropic key.
+
+Hand out the hostname and the password together. Both are needed; the
+browser prompts for the password, and the username is ignored.
+
+Re-run `install-launch-agent.sh` with no `HOST` first if the app is
+still bound to `0.0.0.0` from section 4. The tunnel reaches the app over
+loopback, so binding wider only leaves the port answering on the LAN as
+well.
+
+### The hostname changes
+
+A quick tunnel gets a fresh random hostname every time `cloudflared`
+starts: on reboot, after a crash, after a network drop. Yesterday's link
+dies with the old process. Read the current one with:
+
+    ./deploy/tunnel-url.sh
+
+That is the real cost of skipping the domain, and it is why this route
+suits a demo or a few days of review better than a standing service. A
+named tunnel (section 4c) keeps one hostname forever.
+
+### What it is and is not
+
+Cloudflare terminates TLS, so the password and the questions cross the
+internet encrypted -- unlike the LAN route. The hostname is four random
+words and is not published anywhere, but obscurity is not the control:
+the password is. Anyone who ends up with the URL and the password is in.
+
+Cloudflare's own terms say account-less tunnels carry no uptime
+guarantee and are not meant for production. Expect the occasional drop;
+`KeepAlive` reconnects, with a new hostname.
+
+Stop publishing at any time:
+
+    launchctl unload ~/Library/LaunchAgents/local.bhin-tunnel.plist
+
+The app keeps running on localhost; only the public hostname goes away.
+
+### When the tunnel will not start
+
+    tail -20 deploy/logs/tunnel.log
+    launchctl print gui/$(id -u)/local.bhin-tunnel | grep 'last exit'
+
+`last exit code = 78: EX_CONFIG` with an **empty** log means launchd
+could not open the log file rather than anything about cloudflared --
+a `tunnel.log` created by another process can carry file attributes
+that stop launchd opening it. Delete it and reinstall; the install
+script removes it for that reason.
+
+## 4c. Or a named tunnel with Cloudflare Access
+
+Worth the setup if the app is staying up: one fixed hostname that does
+not change on restart, and real per-person sign-in instead of one shared
+password.
 
 It needs a domain already on Cloudflare; the tunnel publishes a
-hostname under it. A quick tunnel (`cloudflared tunnel --url`) gives a
-random `trycloudflare.com` address that Access cannot protect, so it is
-not a substitute here. With no domain in the account, register one
-under Domain Registration in the Cloudflare dashboard -- Cloudflare
-Registrar sells at cost and sets the nameservers itself -- or add a
-domain registered elsewhere as a site and repoint its nameservers.
+hostname under it. With no domain in the account, register one under
+Domain Registration in the Cloudflare dashboard -- Cloudflare Registrar
+sells at cost and sets the nameservers itself -- or add a domain
+registered elsewhere as a site and repoint its nameservers.
 
-Leave `HOST` at its `127.0.0.1` default for this route. The tunnel
-connects to the app locally, so binding `0.0.0.0` would expose it on
-the LAN outside of Access without gaining anything. `SITE_PASSWORD` is
-then optional, since Access authenticates ahead of the app; keeping it
-set does no harm beyond one more prompt.
+Leave `HOST` at its `127.0.0.1` default for this route too.
+`SITE_PASSWORD` is then belt and braces, since Access authenticates
+first; keep it set for the day the tunnel config is wrong.
 
     brew install cloudflared
     cloudflared tunnel login
@@ -152,3 +224,8 @@ ask spends Anthropic tokens on the key in `.env`. Cloudflare Access
 fixes the first (real accounts, per-user revocation) but not the second.
 For a handful of colleagues both are usually fine; they are what to fix
 if usage grows or the audience widens.
+
+On the quick tunnel there is one more: the app is now reachable from
+anywhere, so a leaked password is no longer limited by who can get onto
+the network. Rotating it is `./deploy/set-password.sh`, and unloading
+the tunnel agent takes the app off the internet outright.

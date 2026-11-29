@@ -71,11 +71,19 @@ hand round rather than two.
 
     curl -u any:"$SITE_PASSWORD" http://<this-mac>:8765/health
 
+Set or rotate it with:
+
+    ./deploy/set-password.sh
+
+It prompts without echoing, so the password stays out of shell history
+and the process list, then restarts the app, which reads `.env` at
+startup. There is one password for everyone, so a colleague leaving
+means rotating it for all.
+
 The app **refuses to start** when `HOST` is anything but `127.0.0.1`
 and no password is set, rather than quietly serving the network: anyone
-who reaches the port spends the Anthropic key. Changing the password
-means editing `.env` and reloading the agent; there is one password for
-everyone, so a departing colleague means rotating it for all.
+who reaches the port spends the Anthropic key. A password is required, not
+merely recommended, for that reason.
 
 What this does not defend against: the LAN carries plain HTTP, so the
 password crosses it base64-encoded, which is encoding and not

@@ -46,27 +46,52 @@ Check it:
 
     curl -s localhost:8765/health
 
-## 4. Publish it with Cloudflare
+## 4. Serve it on the local network
 
-This needs a domain already on Cloudflare; the tunnel publishes a
+This is the route taken here: no domain, no tunnel, no Cloudflare
+account. Install the agent with `HOST` set, which binds the app to
+every interface instead of localhost:
+
+    HOST=0.0.0.0 ./deploy/install-launch-agent.sh
+
+Users reach it at `http://<this-mac>:8765`. Find the address with:
+
+    ipconfig getifaddr en0
+
+DHCP can hand this Mac a different address after a reboot or a lease
+expiry. Reserve it in the router, or give the machine a static address,
+or users will find the link dead one morning.
+
+**The app has no authentication.** Anything that can open the port can
+ask questions, and every question spends your Anthropic key. Binding
+`0.0.0.0` therefore trusts every device on the network, which on a
+`/22` subnet is up to a thousand addresses, guest devices included. It
+also binds any VPN interface that happens to be up, so a corporate
+tunnel can carry the port further than the room. Decide that it is
+acceptable before sharing the link; `HOST=127.0.0.1` reverts it.
+
+To narrow it without adding authentication, bind the one interface
+rather than all of them -- `HOST=192.168.x.y`, the address from
+`ipconfig` -- which keeps a VPN from reaching it. That address must
+then be static.
+
+## 4b. Or publish it with Cloudflare
+
+Only needed if people must reach the app from outside the network: from
+home, or on a phone over cellular. Unlike the LAN route this one
+authenticates, through Cloudflare Access.
+
+It needs a domain already on Cloudflare; the tunnel publishes a
 hostname under it. A quick tunnel (`cloudflared tunnel --url`) gives a
 random `trycloudflare.com` address that Access cannot protect, so it is
-not a substitute here.
+not a substitute here. With no domain in the account, register one
+under Domain Registration in the Cloudflare dashboard -- Cloudflare
+Registrar sells at cost and sets the nameservers itself -- or add a
+domain registered elsewhere as a site and repoint its nameservers.
 
-### If you have no domain yet
-
-Register one in the Cloudflare dashboard under Domain Registration.
-Cloudflare Registrar sells at cost and a domain bought there is already
-in the account with its nameservers set, which skips the delegation
-step. A domain registered elsewhere works too: add it as a site in
-Cloudflare and point its nameservers at the ones Cloudflare gives you.
-
-A domain is only worth it if the app has to be reachable from anywhere.
-If every user is on the same network or already on a VPN, skip this
-section: leave the app on `127.0.0.1` and reach it over the network you
-already have. A device-based mesh VPN such as Tailscale also covers
-this without a domain, at the cost of asking each user to install a
-client.
+Leave `HOST` at its `127.0.0.1` default for this route. The tunnel
+connects to the app locally, so binding `0.0.0.0` would expose it on
+the LAN outside of Access without gaining anything.
 
     brew install cloudflared
     cloudflared tunnel login
@@ -88,13 +113,12 @@ hostname and a policy allowing your team's email domain. Until that
 policy exists the hostname is public, so add it before sharing the link.
 Follow Cloudflare's current documentation for the dashboard steps.
 
-Leave `HOST` at `127.0.0.1`. The tunnel connects to the app locally, so
-binding `0.0.0.0` would expose it on the LAN outside of Access without
-gaining anything.
-
 ## What this does not cover
 
-Rate limiting. Access controls *who* can reach the app, not how often;
-every ask spends Anthropic tokens on the key in `.env`. For a handful of
-colleagues that is usually fine, but it is the thing to watch if usage
-grows or the audience widens.
+Authentication and rate limiting. On the LAN route there is neither:
+reaching the port is the only credential, and nothing caps how often
+anyone asks. The Cloudflare route adds the first through Access but not
+the second -- Access controls *who* can reach the app, not how often.
+Either way every ask spends Anthropic tokens on the key in `.env`. For a
+handful of colleagues on a trusted network that is usually fine; it is
+the thing to fix if usage grows or the audience widens.

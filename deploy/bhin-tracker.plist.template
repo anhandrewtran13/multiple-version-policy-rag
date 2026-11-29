@@ -20,10 +20,12 @@
   <dict>
     <key>PATH</key>
     <string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
-    <!-- Stays on localhost: Cloudflare Tunnel connects locally, so binding
-         0.0.0.0 would only expose the app on the LAN, outside Access. -->
+    <!-- Filled in by install-launch-agent.sh, which defaults to localhost.
+         Pass HOST=0.0.0.0 to that script to serve the local network; the
+         app has no authentication, so only do that on a network whose
+         every device you trust with the Anthropic key. -->
     <key>HOST</key>
-    <string>127.0.0.1</string>
+    <string>__HOST__</string>
     <key>PORT</key>
     <string>8765</string>
   </dict>

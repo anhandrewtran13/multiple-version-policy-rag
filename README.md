@@ -87,6 +87,8 @@ PDFs for tracker links are served from `data/bhin` at `/files/bhin/...`.
 
 Ask needs Ollama for semantic ranking (keyword fallback if Ollama is down). Anthropic answers need `ANTHROPIC_API_KEY`.
 
+Setting this up on another machine, from clone to published hostname: [deploy/SETUP-NEW-MACHINE.md](deploy/SETUP-NEW-MACHINE.md).
+
 `SITE_PASSWORD` puts every route behind one shared password (HTTP Basic; the username is ignored). Unset it for localhost-only work. Binding `HOST` to anything but `127.0.0.1` requires it — the app refuses to start otherwise, since anyone who reaches the port spends the key. See [deploy/README.md](deploy/README.md) for serving it to other machines.
 
 ## HTTP API

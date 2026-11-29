@@ -1,12 +1,18 @@
 # Running the tracker for internal users
 
 The app serves the Change Tracker, Ask, and the notice PDFs from one
-FastAPI process on `127.0.0.1:8765`. Cloudflare Tunnel publishes that
-local port at a hostname, and Cloudflare Access decides who may open it.
-Nothing listens on the network directly and no port is forwarded.
+FastAPI process on port 8765. Two ways to reach it from another machine:
+bind it to the local network behind a shared password (section 4), or
+keep it on localhost and publish it through a Cloudflare tunnel with
+Access in front (section 4b). This machine uses the first. Neither
+forwards a port on the router.
 
 Embeddings stay on this machine through Ollama, so the Chroma index keeps
 working unchanged. Answers call the Anthropic API with the key in `.env`.
+
+Setting the app up on a second machine from scratch, for a colleague
+who will run their own copy: [SETUP-NEW-MACHINE.md](SETUP-NEW-MACHINE.md).
+This file is the reference for the machine already running it.
 
 ## 1. Stop the machine sleeping
 

@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import base64
 import os
+import secrets
 import time
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -25,6 +27,8 @@ ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_INDEX = ROOT / "index"
 DEFAULT_SITE = ROOT / "site"
 DEFAULT_BHIN_FILES = ROOT / "data" / "bhin"
+# Anything else is treated as network-facing, which requires a password.
+LOOPBACK_HOSTS = frozenset({"127.0.0.1", "::1", "localhost"})
 ProviderName = Literal["anthropic", "huggingface"]
 CorpusName = Literal["auto", "tracker", "index"]
 
@@ -42,6 +46,26 @@ def _site_dir() -> Path:
 def _bhin_files_dir() -> Path:
     raw = os.environ.get("BHIN_FILES_DIR", "").strip()
     return Path(raw) if raw else DEFAULT_BHIN_FILES
+
+
+def _site_password() -> str:
+    return os.environ.get("SITE_PASSWORD", "").strip()
+
+
+def _password_ok(header: str | None, password: str) -> bool:
+    """True when an HTTP Basic header carries the shared password.
+
+    The username is ignored: there is one secret to hand round, not two.
+    """
+    scheme, _, encoded = (header or "").partition(" ")
+    if scheme.lower() != "basic":
+        return False
+    try:
+        decoded = base64.b64decode(encoded, validate=True).decode("utf-8")
+    except (ValueError, UnicodeDecodeError):
+        return False
+    _, _, supplied = decoded.partition(":")
+    return secrets.compare_digest(supplied, password)
 
 
 def _public_source(source: dict[str, Any]) -> dict[str, Any]:
@@ -207,6 +231,22 @@ def create_app() -> FastAPI:
         if path == "/" or path.endswith(".html") or path.startswith("/data/"):
             response.headers["Cache-Control"] = "no-store"
         return response
+
+    password = _site_password()
+    if password:
+
+        # Registered after the cache middleware, so it wraps it and runs
+        # first. Nothing is exempt, /health included: this is the app's only
+        # access control, and every question it answers spends tokens.
+        @app.middleware("http")
+        async def require_password(request: Request, call_next):
+            if not _password_ok(request.headers.get("authorization"), password):
+                return JSONResponse(
+                    {"detail": "Not authenticated"},
+                    status_code=401,
+                    headers={"WWW-Authenticate": 'Basic realm="Change Tracker"'},
+                )
+            return await call_next(request)
 
     @app.get("/health")
     def health(request: Request):
@@ -392,6 +432,12 @@ def main(*, default_port: int = 8080) -> None:
 
     host = os.environ.get("HOST", "127.0.0.1").strip() or "127.0.0.1"
     port = int(os.environ.get("PORT", str(default_port)))
+    if host not in LOOPBACK_HOSTS and not _site_password():
+        raise SystemExit(
+            f"HOST={host} serves the network but SITE_PASSWORD is unset. Every "
+            "question answered spends Anthropic tokens, so refusing to start "
+            "unprotected. Set SITE_PASSWORD in .env, or bind HOST=127.0.0.1."
+        )
     uvicorn.run(
         "document_rag.api:app",
         host=host,

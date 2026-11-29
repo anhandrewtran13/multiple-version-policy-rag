@@ -62,18 +62,32 @@ DHCP can hand this Mac a different address after a reboot or a lease
 expiry. Reserve it in the router, or give the machine a static address,
 or users will find the link dead one morning.
 
-**The app has no authentication.** Anything that can open the port can
-ask questions, and every question spends your Anthropic key. Binding
-`0.0.0.0` therefore trusts every device on the network, which on a
-`/22` subnet is up to a thousand addresses, guest devices included. It
-also binds any VPN interface that happens to be up, so a corporate
-tunnel can carry the port further than the room. Decide that it is
-acceptable before sharing the link; `HOST=127.0.0.1` reverts it.
+### The password
 
-To narrow it without adding authentication, bind the one interface
-rather than all of them -- `HOST=192.168.x.y`, the address from
-`ipconfig` -- which keeps a VPN from reaching it. That address must
-then be static.
+`SITE_PASSWORD` in `.env` guards everything, `/health` and the PDFs
+included. It is checked as HTTP Basic auth, so browsers prompt for it
+and `curl -u` works; the username is ignored, so there is one secret to
+hand round rather than two.
+
+    curl -u any:"$SITE_PASSWORD" http://<this-mac>:8765/health
+
+The app **refuses to start** when `HOST` is anything but `127.0.0.1`
+and no password is set, rather than quietly serving the network: anyone
+who reaches the port spends the Anthropic key. Changing the password
+means editing `.env` and reloading the agent; there is one password for
+everyone, so a departing colleague means rotating it for all.
+
+What this does not defend against: the LAN carries plain HTTP, so the
+password crosses it base64-encoded, which is encoding and not
+encryption. Anyone positioned to watch the traffic can read both it and
+the questions asked. That is the accepted cost of skipping TLS on a
+network you trust; it is the reason not to reuse a password here that
+guards anything else.
+
+Binding `0.0.0.0` also exposes the port on any VPN interface that
+happens to be up, which can carry it well beyond the room. To bind just
+the one interface, pass that address instead -- `HOST=192.168.x.y`, from
+`ipconfig` -- which needs the address to be static.
 
 ## 4b. Or publish it with Cloudflare
 
@@ -91,7 +105,9 @@ domain registered elsewhere as a site and repoint its nameservers.
 
 Leave `HOST` at its `127.0.0.1` default for this route. The tunnel
 connects to the app locally, so binding `0.0.0.0` would expose it on
-the LAN outside of Access without gaining anything.
+the LAN outside of Access without gaining anything. `SITE_PASSWORD` is
+then optional, since Access authenticates ahead of the app; keeping it
+set does no harm beyond one more prompt.
 
     brew install cloudflared
     cloudflared tunnel login
@@ -115,10 +131,10 @@ Follow Cloudflare's current documentation for the dashboard steps.
 
 ## What this does not cover
 
-Authentication and rate limiting. On the LAN route there is neither:
-reaching the port is the only credential, and nothing caps how often
-anyone asks. The Cloudflare route adds the first through Access but not
-the second -- Access controls *who* can reach the app, not how often.
-Either way every ask spends Anthropic tokens on the key in `.env`. For a
-handful of colleagues on a trusted network that is usually fine; it is
-the thing to fix if usage grows or the audience widens.
+Per-user identity and rate limiting. The shared password says someone is
+allowed in, not who they are, so there is no audit trail and no way to
+revoke one person. Nothing caps how often anyone asks either, and every
+ask spends Anthropic tokens on the key in `.env`. Cloudflare Access
+fixes the first (real accounts, per-user revocation) but not the second.
+For a handful of colleagues both are usually fine; they are what to fix
+if usage grows or the audience widens.

@@ -372,3 +372,72 @@ def test_api_ask_rejects_a_document_id_outside_site_data(client):
         )
         assert response.status_code == 400, escape
         assert "document id" in response.json()["error"].casefold()
+
+
+def test_no_password_leaves_the_app_open(client):
+    """The default stays open so localhost development is unaffected."""
+    test_client, _ = client
+    assert test_client.get("/health").status_code == 200
+
+
+def test_password_gates_every_route(monkeypatch, tmp_path):
+    monkeypatch.setenv("SITE_PASSWORD", "shared-secret")
+
+    @api.asynccontextmanager
+    async def fake_lifespan(app):
+        app.state.index = None
+        app.state.index_error = "not loaded"
+        app.state.site_dir = tmp_path
+        app.state.site_data = tmp_path
+        yield
+
+    monkeypatch.setattr(api, "lifespan", fake_lifespan)
+    monkeypatch.setattr(api, "_site_dir", lambda: tmp_path)
+
+    with TestClient(api.create_app()) as test_client:
+        unauthenticated = test_client.get("/health")
+        assert unauthenticated.status_code == 401
+        # Without this header a browser shows an error page, not a prompt.
+        assert unauthenticated.headers["www-authenticate"].startswith("Basic ")
+
+        assert test_client.get("/health", auth=("anyone", "shared-secret")).status_code == 200
+        assert test_client.get("/health", auth=("anyone", "wrong")).status_code == 401
+        assert test_client.post("/v1/ask", json={"question": "hi"}).status_code == 401
+
+
+def test_password_header_parsing():
+    import base64
+
+    def header(raw: str) -> str:
+        return "Basic " + base64.b64encode(raw.encode()).decode()
+
+    assert api._password_ok(header("user:secret"), "secret")
+    assert api._password_ok(header(":secret"), "secret")
+    # A colon in the password survives the split on the first one.
+    assert api._password_ok(header("user:se:cret"), "se:cret")
+    assert not api._password_ok(header("user:secret"), "other")
+    assert not api._password_ok(None, "secret")
+    assert not api._password_ok("Bearer secret", "secret")
+    assert not api._password_ok("Basic not-base64!", "secret")
+    assert not api._password_ok("Basic " + base64.b64encode(b"\xff\xfe").decode(), "secret")
+
+
+def test_refuses_to_serve_the_network_without_a_password(monkeypatch):
+    monkeypatch.delenv("SITE_PASSWORD", raising=False)
+    monkeypatch.setenv("HOST", "0.0.0.0")
+    with pytest.raises(SystemExit) as caught:
+        api.main()
+    assert "SITE_PASSWORD" in str(caught.value)
+
+
+def test_loopback_needs_no_password(monkeypatch):
+    monkeypatch.delenv("SITE_PASSWORD", raising=False)
+    monkeypatch.setenv("HOST", "127.0.0.1")
+    started = {}
+    monkeypatch.setitem(
+        __import__("sys").modules,
+        "uvicorn",
+        type("FakeUvicorn", (), {"run": staticmethod(lambda *a, **k: started.update(k))}),
+    )
+    api.main()
+    assert started["host"] == "127.0.0.1"
